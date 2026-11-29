@@ -5584,10 +5584,10 @@
     "name": "ALI HUSSEIN ALZIMOUR",
     "position": "SECURITY GUARD",
     "project": "Scaffolding Services",
-    "completedCount": 11,
-    "missingCount": 3,
+    "completedCount": 13,
+    "missingCount": 1,
     "totalMandatory": 12,
-    "complianceRate": 75,
+    "complianceRate": 92,
     "courses": [
       {
         "sn": 1,
@@ -5599,8 +5599,8 @@
       {
         "sn": 2,
         "title": "Effective Communication",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Nov 18, 2026",
         "isMandatory": true
       },
       {
@@ -5627,8 +5627,8 @@
       {
         "sn": 6,
         "title": "Patrolling / Security Supervision",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Nov 16, 2026",
         "isMandatory": true
       },
       {
@@ -9056,10 +9056,10 @@
     "name": "ABDULLA IBRAHIM ALI AL SHANNAR",
     "position": "SECURITY GUARD",
     "project": "Plant, Machinery & Vehicles",
-    "completedCount": 13,
-    "missingCount": 1,
+    "completedCount": 14,
+    "missingCount": 0,
     "totalMandatory": 12,
-    "complianceRate": 92,
+    "complianceRate": 100,
     "courses": [
       {
         "sn": 1,
@@ -9099,8 +9099,8 @@
       {
         "sn": 6,
         "title": "Patrolling / Security Supervision",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Nov 16, 2026",
         "isMandatory": true
       },
       {
@@ -10792,10 +10792,10 @@
     "name": "MAJEED ALI ABDULMAJEED ALKHATER",
     "position": "SECURITY GUARD",
     "project": "Plant, Machinery & Vehicles",
-    "completedCount": 11,
-    "missingCount": 2,
+    "completedCount": 12,
+    "missingCount": 1,
     "totalMandatory": 12,
-    "complianceRate": 83,
+    "complianceRate": 92,
     "courses": [
       {
         "sn": 1,
@@ -10835,8 +10835,8 @@
       {
         "sn": 6,
         "title": "Patrolling / Security Supervision",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Nov 16, 2026",
         "isMandatory": true
       },
       {
@@ -12032,10 +12032,10 @@
     "name": "MAHDI ALI ALKHATER",
     "position": "SECURITY GUARD",
     "project": "Plant, Machinery & Vehicles",
-    "completedCount": 13,
-    "missingCount": 1,
+    "completedCount": 14,
+    "missingCount": 0,
     "totalMandatory": 12,
-    "complianceRate": 92,
+    "complianceRate": 100,
     "courses": [
       {
         "sn": 1,
@@ -12047,8 +12047,8 @@
       {
         "sn": 2,
         "title": "Effective Communication",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Nov 18, 2026",
         "isMandatory": true
       },
       {
@@ -24928,10 +24928,10 @@
     "name": "HASHIM ALI ABU AL REHI",
     "position": "SECURITY GUARD",
     "project": "Laydown Support Services",
-    "completedCount": 13,
-    "missingCount": 1,
+    "completedCount": 14,
+    "missingCount": 0,
     "totalMandatory": 12,
-    "complianceRate": 92,
+    "complianceRate": 100,
     "courses": [
       {
         "sn": 1,
@@ -24943,8 +24943,8 @@
       {
         "sn": 2,
         "title": "Effective Communication",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Nov 18, 2026",
         "isMandatory": true
       },
       {
@@ -38692,10 +38692,10 @@
     "name": "QUSAI MOHAMMED JAWAD ALMUSABEH",
     "position": "SHIFT SECURITY SUPERVISOR",
     "project": "KHURAIS CPF RESTORATION",
-    "completedCount": 13,
-    "missingCount": 3,
+    "completedCount": 14,
+    "missingCount": 2,
     "totalMandatory": 15,
-    "complianceRate": 80,
+    "complianceRate": 87,
     "courses": [
       {
         "sn": 1,
@@ -38707,8 +38707,8 @@
       {
         "sn": 2,
         "title": "Effective Communication",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Nov 23, 2026",
         "isMandatory": true
       },
       {
@@ -42164,10 +42164,10 @@
     "name": "NASSER MOHAMMED NASSER ALQAHTANI",
     "position": "SECURITY GUARD",
     "project": "Plant, Machinery & Vehicles",
-    "completedCount": 4,
-    "missingCount": 10,
+    "completedCount": 5,
+    "missingCount": 9,
     "totalMandatory": 12,
-    "complianceRate": 17,
+    "complianceRate": 25,
     "courses": [
       {
         "sn": 1,
@@ -42179,8 +42179,8 @@
       {
         "sn": 2,
         "title": "Effective Communication",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Nov 18, 2026",
         "isMandatory": true
       },
       {
@@ -65600,10 +65600,10 @@
     "name": "SHREEFAH SAEED MUSA ALSHAHRANY",
     "position": "SECURITY GUARD",
     "project": "Plant, Machinery & Vehicles",
-    "completedCount": 13,
-    "missingCount": 1,
+    "completedCount": 14,
+    "missingCount": 0,
     "totalMandatory": 12,
-    "complianceRate": 92,
+    "complianceRate": 100,
     "courses": [
       {
         "sn": 1,
@@ -65643,8 +65643,8 @@
       {
         "sn": 6,
         "title": "Patrolling / Security Supervision",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Nov 16, 2026",
         "isMandatory": true
       },
       {
@@ -71924,10 +71924,10 @@
     "name": "SAUD SALEM SALEH ALNAWMASI",
     "position": "SECURITY GUARD",
     "project": "Plant, Machinery & Vehicles",
-    "completedCount": 13,
-    "missingCount": 1,
+    "completedCount": 14,
+    "missingCount": 0,
     "totalMandatory": 12,
-    "complianceRate": 92,
+    "complianceRate": 100,
     "courses": [
       {
         "sn": 1,
@@ -71939,8 +71939,8 @@
       {
         "sn": 2,
         "title": "Effective Communication",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Nov 18, 2026",
         "isMandatory": true
       },
       {
@@ -90151,7 +90151,7 @@
     "empId": "161222",
     "name": "YOUSEF MUTIQ SALIMAN ALAMRANI",
     "position": "SECURITY GUARD",
-    "project": "Fadhili Gas PKg6 UpdownStream",
+    "project": "MGS3 Package 10/14 Secondment",
     "completedCount": 2,
     "missingCount": 11,
     "totalMandatory": 12,
@@ -93624,10 +93624,10 @@
     "name": "WAIL ALI GHANAM ALENZY",
     "position": "SECURITY GUARD",
     "project": "Plant, Machinery & Vehicles",
-    "completedCount": 11,
-    "missingCount": 2,
+    "completedCount": 12,
+    "missingCount": 1,
     "totalMandatory": 12,
-    "complianceRate": 83,
+    "complianceRate": 92,
     "courses": [
       {
         "sn": 1,
@@ -93667,8 +93667,8 @@
       {
         "sn": 6,
         "title": "Patrolling / Security Supervision",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Nov 16, 2026",
         "isMandatory": true
       },
       {
@@ -97964,10 +97964,10 @@
     "name": "MOHAND YOUSIF AHMED ALMOHANNA",
     "position": "SECURITY GUARD",
     "project": "Plant, Machinery & Vehicles",
-    "completedCount": 13,
-    "missingCount": 1,
+    "completedCount": 14,
+    "missingCount": 0,
     "totalMandatory": 12,
-    "complianceRate": 92,
+    "complianceRate": 100,
     "courses": [
       {
         "sn": 1,
@@ -98007,8 +98007,8 @@
       {
         "sn": 6,
         "title": "Patrolling / Security Supervision",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Nov 16, 2026",
         "isMandatory": true
       },
       {
