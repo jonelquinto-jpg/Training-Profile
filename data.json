@@ -748,16 +748,16 @@
     "name": "JAFFER AHMED YOUSEF AL MAHFOUDH",
     "position": "SECURITY GUARD",
     "project": "OMPP2- NA2 WUR",
-    "completedCount": 9,
-    "missingCount": 3,
+    "completedCount": 10,
+    "missingCount": 2,
     "totalMandatory": 12,
-    "complianceRate": 75,
+    "complianceRate": 83,
     "courses": [
       {
         "sn": 1,
         "title": "Basic Principles of Security",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Nov 29, 2026",
         "isMandatory": true
       },
       {
@@ -1740,10 +1740,10 @@
     "name": "KHALED ABAILEK EID AL RWAILI",
     "position": "SECURITY TEAM LEADER",
     "project": "Fadhili Gas PKg6 UpdownStream",
-    "completedCount": 10,
-    "missingCount": 5,
+    "completedCount": 11,
+    "missingCount": 4,
     "totalMandatory": 14,
-    "complianceRate": 64,
+    "complianceRate": 71,
     "courses": [
       {
         "sn": 1,
@@ -1755,8 +1755,8 @@
       {
         "sn": 2,
         "title": "Effective Communication",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Nov 26, 2026",
         "isMandatory": true
       },
       {
@@ -2360,10 +2360,10 @@
     "name": "TURKI ALI FAZAA ALOTAIBI",
     "position": "SECURITY GUARD",
     "project": "Fadhili Gas PKg6 UpdownStream",
-    "completedCount": 10,
-    "missingCount": 3,
+    "completedCount": 11,
+    "missingCount": 2,
     "totalMandatory": 12,
-    "complianceRate": 75,
+    "complianceRate": 83,
     "courses": [
       {
         "sn": 1,
@@ -2375,8 +2375,8 @@
       {
         "sn": 2,
         "title": "Effective Communication",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Nov 26, 2026",
         "isMandatory": true
       },
       {
@@ -7940,16 +7940,16 @@
     "name": "MOHAMMED ALI ABDULMAJEED AL KHATER",
     "position": "SECURITY GUARD",
     "project": "OMPP2- NA2 WUR",
-    "completedCount": 10,
-    "missingCount": 3,
+    "completedCount": 11,
+    "missingCount": 2,
     "totalMandatory": 12,
-    "complianceRate": 75,
+    "complianceRate": 83,
     "courses": [
       {
         "sn": 1,
         "title": "Basic Principles of Security",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Nov 29, 2026",
         "isMandatory": true
       },
       {
@@ -9180,16 +9180,16 @@
     "name": "NAIF ALI FARJ ALABSI",
     "position": "SECURITY GUARD",
     "project": "OMPP2- NA2 WUR",
-    "completedCount": 9,
-    "missingCount": 3,
+    "completedCount": 10,
+    "missingCount": 2,
     "totalMandatory": 12,
-    "complianceRate": 75,
+    "complianceRate": 83,
     "courses": [
       {
         "sn": 1,
         "title": "Basic Principles of Security",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Nov 29, 2026",
         "isMandatory": true
       },
       {
@@ -13148,16 +13148,16 @@
     "name": "HASSAN SHAKER TAHIR ALROWAISHID",
     "position": "SECURITY GUARD",
     "project": "Central Laydown - Dhahran",
-    "completedCount": 14,
-    "missingCount": 1,
+    "completedCount": 15,
+    "missingCount": 0,
     "totalMandatory": 12,
-    "complianceRate": 92,
+    "complianceRate": 100,
     "courses": [
       {
         "sn": 1,
         "title": "Basic Principles of Security",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Nov 29, 2026",
         "isMandatory": true
       },
       {
@@ -14512,16 +14512,16 @@
     "name": "NAYEF KHALID SALEH ALKHADER",
     "position": "SECURITY GUARD",
     "project": "Central Laydown - Dhahran",
-    "completedCount": 10,
-    "missingCount": 4,
+    "completedCount": 11,
+    "missingCount": 3,
     "totalMandatory": 12,
-    "complianceRate": 67,
+    "complianceRate": 75,
     "courses": [
       {
         "sn": 1,
         "title": "Basic Principles of Security",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Nov 29, 2026",
         "isMandatory": true
       },
       {
@@ -15752,10 +15752,10 @@
     "name": "ABDULRAHMAN MUAIDH ABDULRAHMAN ALOTAIBI",
     "position": "SECURITY GUARD",
     "project": "Fadhili Gas PKg6 UpdownStream",
-    "completedCount": 12,
-    "missingCount": 1,
+    "completedCount": 13,
+    "missingCount": 0,
     "totalMandatory": 12,
-    "complianceRate": 92,
+    "complianceRate": 100,
     "courses": [
       {
         "sn": 1,
@@ -15767,8 +15767,8 @@
       {
         "sn": 2,
         "title": "Effective Communication",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Nov 26, 2026",
         "isMandatory": true
       },
       {
@@ -20836,10 +20836,10 @@
     "name": "BANDAR ALHOMAIDI AAID ALENZI",
     "position": "SECURITY GUARD",
     "project": "Fadhili Gas PKg6 UpdownStream",
-    "completedCount": 11,
-    "missingCount": 2,
+    "completedCount": 12,
+    "missingCount": 1,
     "totalMandatory": 12,
-    "complianceRate": 83,
+    "complianceRate": 92,
     "courses": [
       {
         "sn": 1,
@@ -20851,8 +20851,8 @@
       {
         "sn": 2,
         "title": "Effective Communication",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Nov 26, 2026",
         "isMandatory": true
       },
       {
@@ -32120,16 +32120,16 @@
     "name": "HUSSAIN AHMED SALEH ALAQREEN",
     "position": "SECURITY GUARD",
     "project": "OMPP2- NA2 WUR",
-    "completedCount": 10,
-    "missingCount": 3,
+    "completedCount": 11,
+    "missingCount": 2,
     "totalMandatory": 12,
-    "complianceRate": 75,
+    "complianceRate": 83,
     "courses": [
       {
         "sn": 1,
         "title": "Basic Principles of Security",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Nov 29, 2026",
         "isMandatory": true
       },
       {
@@ -34972,10 +34972,10 @@
     "name": "AHMED DUEEJ KHALIFAH ALFAISAL",
     "position": "SHIFT SECURITY SUPERVISOR",
     "project": "Fadhili Gas PKg6 UpdownStream",
-    "completedCount": 14,
-    "missingCount": 2,
+    "completedCount": 15,
+    "missingCount": 1,
     "totalMandatory": 15,
-    "complianceRate": 87,
+    "complianceRate": 93,
     "courses": [
       {
         "sn": 1,
@@ -34987,8 +34987,8 @@
       {
         "sn": 2,
         "title": "Effective Communication",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Nov 26, 2026",
         "isMandatory": true
       },
       {
@@ -40924,16 +40924,16 @@
     "name": "SULTAN MOHAMMED SAEED ALKHALDY",
     "position": "SECURITY GUARD",
     "project": "OMPP2- NA2 WUR",
-    "completedCount": 9,
-    "missingCount": 3,
+    "completedCount": 10,
+    "missingCount": 2,
     "totalMandatory": 12,
-    "complianceRate": 75,
+    "complianceRate": 83,
     "courses": [
       {
         "sn": 1,
         "title": "Basic Principles of Security",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Nov 29, 2026",
         "isMandatory": true
       },
       {
@@ -43404,16 +43404,16 @@
     "name": "HAZA NJER HAZA ALDOSSARI",
     "position": "SECURITY GUARD",
     "project": "OMPP2- NA2 WUR",
-    "completedCount": 11,
-    "missingCount": 3,
+    "completedCount": 12,
+    "missingCount": 2,
     "totalMandatory": 12,
-    "complianceRate": 75,
+    "complianceRate": 83,
     "courses": [
       {
         "sn": 1,
         "title": "Basic Principles of Security",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Nov 29, 2026",
         "isMandatory": true
       },
       {
@@ -44024,10 +44024,10 @@
     "name": "JABR SAAD JABR ALOSAIMI",
     "position": "SECURITY GUARD",
     "project": "Fadhili Gas PKg6 UpdownStream",
-    "completedCount": 11,
-    "missingCount": 1,
+    "completedCount": 12,
+    "missingCount": 0,
     "totalMandatory": 12,
-    "complianceRate": 92,
+    "complianceRate": 100,
     "courses": [
       {
         "sn": 1,
@@ -44039,8 +44039,8 @@
       {
         "sn": 2,
         "title": "Effective Communication",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Nov 26, 2026",
         "isMandatory": true
       },
       {
@@ -44396,10 +44396,10 @@
     "name": "NAWAF AWAD AMISH ALOTAIBI",
     "position": "SECURITY GUARD",
     "project": "Fadhili Gas PKg6 UpdownStream",
-    "completedCount": 13,
-    "missingCount": 1,
+    "completedCount": 14,
+    "missingCount": 0,
     "totalMandatory": 12,
-    "complianceRate": 92,
+    "complianceRate": 100,
     "courses": [
       {
         "sn": 1,
@@ -44411,8 +44411,8 @@
       {
         "sn": 2,
         "title": "Effective Communication",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Nov 26, 2026",
         "isMandatory": true
       },
       {
@@ -45388,10 +45388,10 @@
     "name": "MAZEN AABDULAZIZ SAUD ALSAUD",
     "position": "SECURITY GUARD",
     "project": "Fadhili Gas PKg6 UpdownStream",
-    "completedCount": 13,
-    "missingCount": 1,
+    "completedCount": 14,
+    "missingCount": 0,
     "totalMandatory": 12,
-    "complianceRate": 92,
+    "complianceRate": 100,
     "courses": [
       {
         "sn": 1,
@@ -45403,8 +45403,8 @@
       {
         "sn": 2,
         "title": "Effective Communication",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Nov 26, 2026",
         "isMandatory": true
       },
       {
@@ -48612,10 +48612,10 @@
     "name": "MUKHLID NAIF AUDAH ALANAZI",
     "position": "SECURITY GUARD",
     "project": "Fadhili Gas PKg6 UpdownStream",
-    "completedCount": 12,
-    "missingCount": 1,
+    "completedCount": 13,
+    "missingCount": 0,
     "totalMandatory": 12,
-    "complianceRate": 92,
+    "complianceRate": 100,
     "courses": [
       {
         "sn": 1,
@@ -48627,8 +48627,8 @@
       {
         "sn": 2,
         "title": "Effective Communication",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Nov 26, 2026",
         "isMandatory": true
       },
       {
@@ -51216,16 +51216,16 @@
     "name": "ALI MOHAMMED MUBARAK ALSHUWAYKHAT",
     "position": "SECURITY GUARD",
     "project": "OMPP2- NA2 WUR",
-    "completedCount": 11,
-    "missingCount": 2,
+    "completedCount": 12,
+    "missingCount": 1,
     "totalMandatory": 12,
-    "complianceRate": 83,
+    "complianceRate": 92,
     "courses": [
       {
         "sn": 1,
         "title": "Basic Principles of Security",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Nov 29, 2026",
         "isMandatory": true
       },
       {
@@ -62252,16 +62252,16 @@
     "name": "MOHAMMED ABDULLAH ABDULLAH ALDAKHEL",
     "position": "SECURITY GUARD",
     "project": "OMPP2- NA2 WUR",
-    "completedCount": 10,
-    "missingCount": 3,
+    "completedCount": 11,
+    "missingCount": 2,
     "totalMandatory": 12,
-    "complianceRate": 75,
+    "complianceRate": 83,
     "courses": [
       {
         "sn": 1,
         "title": "Basic Principles of Security",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Nov 29, 2026",
         "isMandatory": true
       },
       {
@@ -65352,10 +65352,10 @@
     "name": "YASIR HUSSAIN ALI ALSHAMMARI",
     "position": "SECURITY GUARD",
     "project": "Fadhili Gas PKg6 UpdownStream",
-    "completedCount": 12,
-    "missingCount": 2,
+    "completedCount": 13,
+    "missingCount": 1,
     "totalMandatory": 12,
-    "complianceRate": 83,
+    "complianceRate": 92,
     "courses": [
       {
         "sn": 1,
@@ -65367,8 +65367,8 @@
       {
         "sn": 2,
         "title": "Effective Communication",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Nov 26, 2026",
         "isMandatory": true
       },
       {
@@ -66840,16 +66840,16 @@
     "name": "MAHER HASSAN MOHAMMED ALFAREED",
     "position": "SECURITY GUARD",
     "project": "OMPP2- NA2 WUR",
-    "completedCount": 10,
-    "missingCount": 3,
+    "completedCount": 11,
+    "missingCount": 2,
     "totalMandatory": 12,
-    "complianceRate": 75,
+    "complianceRate": 83,
     "courses": [
       {
         "sn": 1,
         "title": "Basic Principles of Security",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Nov 29, 2026",
         "isMandatory": true
       },
       {
@@ -67584,10 +67584,10 @@
     "name": "MOHAMMED KHALAF NAZAL ALSHAMMARI",
     "position": "SECURITY GUARD",
     "project": "Fadhili Gas PKg6 UpdownStream",
-    "completedCount": 10,
-    "missingCount": 3,
+    "completedCount": 11,
+    "missingCount": 2,
     "totalMandatory": 12,
-    "complianceRate": 75,
+    "complianceRate": 83,
     "courses": [
       {
         "sn": 1,
@@ -67599,8 +67599,8 @@
       {
         "sn": 2,
         "title": "Effective Communication",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Nov 26, 2026",
         "isMandatory": true
       },
       {
@@ -69816,10 +69816,10 @@
     "name": "MOHAMMED FAHAD AHMED ALMAJARI",
     "position": "SECURITY GUARD",
     "project": "Fadhili Gas PKg6 UpdownStream",
-    "completedCount": 7,
-    "missingCount": 5,
+    "completedCount": 8,
+    "missingCount": 4,
     "totalMandatory": 12,
-    "complianceRate": 58,
+    "complianceRate": 67,
     "courses": [
       {
         "sn": 1,
@@ -69831,8 +69831,8 @@
       {
         "sn": 2,
         "title": "Effective Communication",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Nov 26, 2026",
         "isMandatory": true
       },
       {
@@ -72677,7 +72677,7 @@
         "sn": 1,
         "title": "Basic Principles of Security",
         "status": "Completed",
-        "date": "Aug 26, 2026",
+        "date": "Nov 29, 2026",
         "isMandatory": true
       },
       {
@@ -84820,10 +84820,10 @@
     "name": "EID SANAD FAYZ ALDOSARI",
     "position": "SECURITY GUARD",
     "project": "Fadhili Gas PKg6 UpdownStream",
-    "completedCount": 8,
-    "missingCount": 5,
+    "completedCount": 9,
+    "missingCount": 4,
     "totalMandatory": 12,
-    "complianceRate": 58,
+    "complianceRate": 67,
     "courses": [
       {
         "sn": 1,
@@ -84835,8 +84835,8 @@
       {
         "sn": 2,
         "title": "Effective Communication",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Nov 26, 2026",
         "isMandatory": true
       },
       {
@@ -85068,10 +85068,10 @@
     "name": "ALI AHMED ALI ALZAHRANI",
     "position": "SECURITY GUARD",
     "project": "Fadhili Gas PKg6 UpdownStream",
-    "completedCount": 12,
-    "missingCount": 2,
+    "completedCount": 13,
+    "missingCount": 1,
     "totalMandatory": 12,
-    "complianceRate": 83,
+    "complianceRate": 92,
     "courses": [
       {
         "sn": 1,
@@ -85083,8 +85083,8 @@
       {
         "sn": 2,
         "title": "Effective Communication",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Nov 26, 2026",
         "isMandatory": true
       },
       {
@@ -90524,10 +90524,10 @@
     "name": "IBRAHIM MOHAMMED IBRAHIM ALHAWITI",
     "position": "SECURITY GUARD",
     "project": "Fadhili Gas PKg6 UpdownStream",
-    "completedCount": 8,
-    "missingCount": 4,
+    "completedCount": 9,
+    "missingCount": 3,
     "totalMandatory": 12,
-    "complianceRate": 67,
+    "complianceRate": 75,
     "courses": [
       {
         "sn": 1,
@@ -90539,8 +90539,8 @@
       {
         "sn": 2,
         "title": "Effective Communication",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Nov 26, 2026",
         "isMandatory": true
       },
       {
@@ -96476,10 +96476,10 @@
     "name": "SAIF FALAH HEEAA ALRASHIDI",
     "position": "SECURITY GUARD",
     "project": "Fadhili Gas PKg6 UpdownStream",
-    "completedCount": 11,
-    "missingCount": 1,
+    "completedCount": 12,
+    "missingCount": 0,
     "totalMandatory": 12,
-    "complianceRate": 92,
+    "complianceRate": 100,
     "courses": [
       {
         "sn": 1,
@@ -96491,8 +96491,8 @@
       {
         "sn": 2,
         "title": "Effective Communication",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Nov 26, 2026",
         "isMandatory": true
       },
       {
@@ -97840,10 +97840,10 @@
     "name": "MOHAMMED ABDULLAH SALEM SHAIBAN",
     "position": "SECURITY GUARD",
     "project": "Fadhili Gas PKg6 UpdownStream",
-    "completedCount": 10,
-    "missingCount": 3,
+    "completedCount": 11,
+    "missingCount": 2,
     "totalMandatory": 12,
-    "complianceRate": 75,
+    "complianceRate": 83,
     "courses": [
       {
         "sn": 1,
@@ -97855,8 +97855,8 @@
       {
         "sn": 2,
         "title": "Effective Communication",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Nov 26, 2026",
         "isMandatory": true
       },
       {
