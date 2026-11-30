@@ -12280,16 +12280,16 @@
     "name": "MOQBEL SULTAN SAAD ALBESHI",
     "position": "SITE SECURITY SUPERVISOR",
     "project": "Camp 2 - Jubail",
-    "completedCount": 14,
-    "missingCount": 2,
+    "completedCount": 15,
+    "missingCount": 1,
     "totalMandatory": 16,
-    "complianceRate": 88,
+    "complianceRate": 94,
     "courses": [
       {
         "sn": 1,
         "title": "Basic Principles of Security",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Nov 29, 2026",
         "isMandatory": true
       },
       {
@@ -25548,10 +25548,10 @@
     "name": "NASSER HAMED AL QURANI",
     "position": "SHIFT SECURITY SUPERVISOR",
     "project": "SINDAHLAVILLAGE WO22-ASSETS1&2",
-    "completedCount": 12,
-    "missingCount": 4,
+    "completedCount": 13,
+    "missingCount": 3,
     "totalMandatory": 15,
-    "complianceRate": 73,
+    "complianceRate": 80,
     "courses": [
       {
         "sn": 1,
@@ -25563,8 +25563,8 @@
       {
         "sn": 2,
         "title": "Effective Communication",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Nov 25, 2026",
         "isMandatory": true
       },
       {
@@ -29284,7 +29284,7 @@
         "sn": 2,
         "title": "Effective Communication",
         "status": "Completed",
-        "date": "Nov 18, 2026",
+        "date": "Nov 25, 2026",
         "isMandatory": true
       },
       {
@@ -29904,7 +29904,7 @@
         "sn": 2,
         "title": "Effective Communication",
         "status": "Completed",
-        "date": "Jun 11, 2026",
+        "date": "Nov 25, 2026",
         "isMandatory": true
       },
       {
@@ -48504,7 +48504,7 @@
         "sn": 2,
         "title": "Effective Communication",
         "status": "Completed",
-        "date": "Nov 18, 2026",
+        "date": "Nov 25, 2026",
         "isMandatory": true
       },
       {
@@ -50224,10 +50224,10 @@
     "name": "RAAD AHMED ALI ALATAWI",
     "position": "SECURITY GUARD",
     "project": "SINDAHLAVILLAGE WO22-ASSETS1&2",
-    "completedCount": 6,
-    "missingCount": 6,
+    "completedCount": 7,
+    "missingCount": 5,
     "totalMandatory": 12,
-    "complianceRate": 50,
+    "complianceRate": 58,
     "courses": [
       {
         "sn": 1,
@@ -50239,8 +50239,8 @@
       {
         "sn": 2,
         "title": "Effective Communication",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Nov 25, 2026",
         "isMandatory": true
       },
       {
@@ -50364,7 +50364,7 @@
         "sn": 2,
         "title": "Effective Communication",
         "status": "Completed",
-        "date": "Nov 18, 2026",
+        "date": "Nov 25, 2026",
         "isMandatory": true
       },
       {
@@ -58796,7 +58796,7 @@
         "sn": 2,
         "title": "Effective Communication",
         "status": "Completed",
-        "date": "Nov 18, 2026",
+        "date": "Nov 25, 2026",
         "isMandatory": true
       },
       {
@@ -60284,7 +60284,7 @@
         "sn": 2,
         "title": "Effective Communication",
         "status": "Completed",
-        "date": "Jun 11, 2026",
+        "date": "Nov 25, 2026",
         "isMandatory": true
       },
       {
@@ -64376,7 +64376,7 @@
         "sn": 2,
         "title": "Effective Communication",
         "status": "Completed",
-        "date": "Nov 18, 2026",
+        "date": "Nov 25, 2026",
         "isMandatory": true
       },
       {
@@ -64748,7 +64748,7 @@
         "sn": 2,
         "title": "Effective Communication",
         "status": "Completed",
-        "date": "Jun 11, 2026",
+        "date": "Nov 25, 2026",
         "isMandatory": true
       },
       {
@@ -64872,7 +64872,7 @@
         "sn": 2,
         "title": "Effective Communication",
         "status": "Completed",
-        "date": "Nov 18, 2026",
+        "date": "Nov 25, 2026",
         "isMandatory": true
       },
       {
@@ -68344,7 +68344,7 @@
         "sn": 2,
         "title": "Effective Communication",
         "status": "Completed",
-        "date": "Nov 18, 2026",
+        "date": "Nov 25, 2026",
         "isMandatory": true
       },
       {
@@ -69584,7 +69584,7 @@
         "sn": 2,
         "title": "Effective Communication",
         "status": "Completed",
-        "date": "Nov 18, 2026",
+        "date": "Nov 25, 2026",
         "isMandatory": true
       },
       {
@@ -75644,10 +75644,10 @@
     "name": "ALI MOHAMMED MOHOUD ALQASIR",
     "position": "SECURITY GUARD",
     "project": "SINDAHLAVILLAGE WO22-ASSETS1&2",
-    "completedCount": 12,
-    "missingCount": 2,
+    "completedCount": 13,
+    "missingCount": 1,
     "totalMandatory": 12,
-    "complianceRate": 83,
+    "complianceRate": 92,
     "courses": [
       {
         "sn": 1,
@@ -75659,8 +75659,8 @@
       {
         "sn": 2,
         "title": "Effective Communication",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Nov 25, 2026",
         "isMandatory": true
       },
       {
@@ -76512,10 +76512,10 @@
     "name": "MOHAMOUD SALEM SALIMAN ALMASOUD",
     "position": "SECURITY GUARD",
     "project": "SINDAHLAVILLAGE WO22-ASSETS1&2",
-    "completedCount": 12,
-    "missingCount": 2,
+    "completedCount": 13,
+    "missingCount": 1,
     "totalMandatory": 12,
-    "complianceRate": 83,
+    "complianceRate": 92,
     "courses": [
       {
         "sn": 1,
@@ -76527,8 +76527,8 @@
       {
         "sn": 2,
         "title": "Effective Communication",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Nov 25, 2026",
         "isMandatory": true
       },
       {
@@ -80744,7 +80744,7 @@
         "sn": 2,
         "title": "Effective Communication",
         "status": "Completed",
-        "date": "Nov 18, 2026",
+        "date": "Nov 25, 2026",
         "isMandatory": true
       },
       {
@@ -82108,7 +82108,7 @@
         "sn": 2,
         "title": "Effective Communication",
         "status": "Completed",
-        "date": "Nov 18, 2026",
+        "date": "Nov 25, 2026",
         "isMandatory": true
       },
       {
@@ -90416,7 +90416,7 @@
         "sn": 2,
         "title": "Effective Communication",
         "status": "Completed",
-        "date": "Jun 11, 2026",
+        "date": "Nov 25, 2026",
         "isMandatory": true
       },
       {
@@ -93764,7 +93764,7 @@
         "sn": 2,
         "title": "Effective Communication",
         "status": "Completed",
-        "date": "Nov 18, 2026",
+        "date": "Nov 25, 2026",
         "isMandatory": true
       },
       {
@@ -96120,7 +96120,7 @@
         "sn": 2,
         "title": "Effective Communication",
         "status": "Completed",
-        "date": "Nov 18, 2026",
+        "date": "Nov 25, 2026",
         "isMandatory": true
       },
       {
