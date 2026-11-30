@@ -872,10 +872,10 @@
     "name": "ALI HUSSAIN SHAYEA MOWASHIR",
     "position": "SECURITY GUARD",
     "project": "OMPP2- SA2",
-    "completedCount": 11,
-    "missingCount": 2,
+    "completedCount": 12,
+    "missingCount": 1,
     "totalMandatory": 12,
-    "complianceRate": 83,
+    "complianceRate": 92,
     "courses": [
       {
         "sn": 1,
@@ -887,8 +887,8 @@
       {
         "sn": 2,
         "title": "Effective Communication",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Nov 23, 2026",
         "isMandatory": true
       },
       {
@@ -1632,7 +1632,7 @@
         "sn": 2,
         "title": "Effective Communication",
         "status": "Completed",
-        "date": "Jul 12, 2026",
+        "date": "Nov 18, 2026",
         "isMandatory": true
       },
       {
@@ -4468,10 +4468,10 @@
     "name": "MOHAMMED HAMAD HUSSAIN AL DOSSARI",
     "position": "SHIFT SECURITY SUPERVISOR",
     "project": "OMPP2- SA2",
-    "completedCount": 13,
-    "missingCount": 3,
+    "completedCount": 14,
+    "missingCount": 2,
     "totalMandatory": 15,
-    "complianceRate": 80,
+    "complianceRate": 87,
     "courses": [
       {
         "sn": 1,
@@ -4483,8 +4483,8 @@
       {
         "sn": 2,
         "title": "Effective Communication",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Nov 23, 2026",
         "isMandatory": true
       },
       {
@@ -11784,10 +11784,10 @@
     "name": "MOHAMMED HUSSAIN ALI AL ALI",
     "position": "SECURITY GUARD",
     "project": "OMPP2- SA4",
-    "completedCount": 12,
-    "missingCount": 2,
+    "completedCount": 13,
+    "missingCount": 1,
     "totalMandatory": 12,
-    "complianceRate": 83,
+    "complianceRate": 92,
     "courses": [
       {
         "sn": 1,
@@ -11799,8 +11799,8 @@
       {
         "sn": 2,
         "title": "Effective Communication",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Nov 18, 2026",
         "isMandatory": true
       },
       {
@@ -14016,10 +14016,10 @@
     "name": "SADEK ALI YOUSSEF ALHAJI",
     "position": "SECURITY GUARD",
     "project": "OMPP2- NA2 WUR",
-    "completedCount": 11,
-    "missingCount": 2,
+    "completedCount": 12,
+    "missingCount": 1,
     "totalMandatory": 12,
-    "complianceRate": 83,
+    "complianceRate": 92,
     "courses": [
       {
         "sn": 1,
@@ -14031,8 +14031,8 @@
       {
         "sn": 2,
         "title": "Effective Communication",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Nov 23, 2026",
         "isMandatory": true
       },
       {
@@ -17860,10 +17860,10 @@
     "name": "ABDULRAHMN TAHER HUSSAIN ALAMRI",
     "position": "SHIFT SECURITY SUPERVISOR",
     "project": "OMPP2- SA2",
-    "completedCount": 12,
-    "missingCount": 3,
+    "completedCount": 13,
+    "missingCount": 2,
     "totalMandatory": 15,
-    "complianceRate": 80,
+    "complianceRate": 87,
     "courses": [
       {
         "sn": 1,
@@ -17875,8 +17875,8 @@
       {
         "sn": 2,
         "title": "Effective Communication",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Nov 23, 2026",
         "isMandatory": true
       },
       {
@@ -18232,10 +18232,10 @@
     "name": "MOHAMMED HUSSAIN MOHAMMED ALKHAMIS",
     "position": "SECURITY GUARD",
     "project": "OMPP2- SA4",
-    "completedCount": 9,
-    "missingCount": 3,
+    "completedCount": 10,
+    "missingCount": 2,
     "totalMandatory": 12,
-    "complianceRate": 75,
+    "complianceRate": 83,
     "courses": [
       {
         "sn": 1,
@@ -18275,8 +18275,8 @@
       {
         "sn": 6,
         "title": "Patrolling / Security Supervision",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Nov 16, 2026",
         "isMandatory": true
       },
       {
@@ -19472,10 +19472,10 @@
     "name": "YASSER AHMED KHALIFA ALREWISHED",
     "position": "SECURITY GUARD",
     "project": "OMPP2- SA4",
-    "completedCount": 10,
-    "missingCount": 2,
+    "completedCount": 11,
+    "missingCount": 1,
     "totalMandatory": 12,
-    "complianceRate": 83,
+    "complianceRate": 92,
     "courses": [
       {
         "sn": 1,
@@ -19515,8 +19515,8 @@
       {
         "sn": 6,
         "title": "Patrolling / Security Supervision",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Nov 16, 2026",
         "isMandatory": true
       },
       {
@@ -19968,10 +19968,10 @@
     "name": "MOHAMMED HANI MASLIM ALMOUSA",
     "position": "SHIFT SECURITY SUPERVISOR",
     "project": "OMPP2- SA2",
-    "completedCount": 11,
-    "missingCount": 4,
+    "completedCount": 12,
+    "missingCount": 3,
     "totalMandatory": 15,
-    "complianceRate": 73,
+    "complianceRate": 80,
     "courses": [
       {
         "sn": 1,
@@ -19983,8 +19983,8 @@
       {
         "sn": 2,
         "title": "Effective Communication",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Nov 23, 2026",
         "isMandatory": true
       },
       {
@@ -20216,10 +20216,10 @@
     "name": "ABDULQADER SHAKER TAHIR ALREWAISHED",
     "position": "SECURITY GUARD",
     "project": "OMPP2- SA4",
-    "completedCount": 9,
-    "missingCount": 3,
+    "completedCount": 11,
+    "missingCount": 1,
     "totalMandatory": 12,
-    "complianceRate": 75,
+    "complianceRate": 92,
     "courses": [
       {
         "sn": 1,
@@ -20231,8 +20231,8 @@
       {
         "sn": 2,
         "title": "Effective Communication",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Nov 18, 2026",
         "isMandatory": true
       },
       {
@@ -20259,8 +20259,8 @@
       {
         "sn": 6,
         "title": "Patrolling / Security Supervision",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Nov 16, 2026",
         "isMandatory": true
       },
       {
@@ -21952,10 +21952,10 @@
     "name": "ZAKARIA HUSSAIN MOHAMMED ALQATTAN",
     "position": "SECURITY GUARD",
     "project": "OMPP2- SA4",
-    "completedCount": 11,
-    "missingCount": 2,
+    "completedCount": 12,
+    "missingCount": 1,
     "totalMandatory": 12,
-    "complianceRate": 83,
+    "complianceRate": 92,
     "courses": [
       {
         "sn": 1,
@@ -21995,8 +21995,8 @@
       {
         "sn": 6,
         "title": "Patrolling / Security Supervision",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Nov 16, 2026",
         "isMandatory": true
       },
       {
@@ -22076,10 +22076,10 @@
     "name": "JAFAR MOHAMMED KHALIFAH ALHOWAISHEL",
     "position": "SECURITY GUARD",
     "project": "OMPP2- SA4",
-    "completedCount": 10,
-    "missingCount": 2,
+    "completedCount": 11,
+    "missingCount": 1,
     "totalMandatory": 12,
-    "complianceRate": 83,
+    "complianceRate": 92,
     "courses": [
       {
         "sn": 1,
@@ -22119,8 +22119,8 @@
       {
         "sn": 6,
         "title": "Patrolling / Security Supervision",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Nov 16, 2026",
         "isMandatory": true
       },
       {
@@ -24308,10 +24308,10 @@
     "name": "HUSSAIN MARZOUQ ALDELAIM",
     "position": "SECURITY GUARD",
     "project": "OMPP2- SA4",
-    "completedCount": 9,
-    "missingCount": 3,
+    "completedCount": 10,
+    "missingCount": 2,
     "totalMandatory": 12,
-    "complianceRate": 75,
+    "complianceRate": 83,
     "courses": [
       {
         "sn": 1,
@@ -24351,8 +24351,8 @@
       {
         "sn": 6,
         "title": "Patrolling / Security Supervision",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Nov 16, 2026",
         "isMandatory": true
       },
       {
@@ -25176,10 +25176,10 @@
     "name": "SALEH ALI AL ATHEM",
     "position": "SECURITY GUARD",
     "project": "OMPP2- SA4",
-    "completedCount": 8,
-    "missingCount": 5,
+    "completedCount": 9,
+    "missingCount": 4,
     "totalMandatory": 12,
-    "complianceRate": 58,
+    "complianceRate": 67,
     "courses": [
       {
         "sn": 1,
@@ -25191,8 +25191,8 @@
       {
         "sn": 2,
         "title": "Effective Communication",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Nov 18, 2026",
         "isMandatory": true
       },
       {
@@ -25424,10 +25424,10 @@
     "name": "SALEM DAKEELE AL MARRI",
     "position": "SECURITY GUARD",
     "project": "OMPP2- SA4",
-    "completedCount": 8,
-    "missingCount": 4,
+    "completedCount": 9,
+    "missingCount": 3,
     "totalMandatory": 12,
-    "complianceRate": 67,
+    "complianceRate": 75,
     "courses": [
       {
         "sn": 1,
@@ -25467,8 +25467,8 @@
       {
         "sn": 6,
         "title": "Patrolling / Security Supervision",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Nov 16, 2026",
         "isMandatory": true
       },
       {
@@ -26044,10 +26044,10 @@
     "name": "SAEED SALEH KHAMIS ALFARHAN",
     "position": "SECURITY GUARD",
     "project": "OMPP2- SA4",
-    "completedCount": 11,
-    "missingCount": 2,
+    "completedCount": 12,
+    "missingCount": 1,
     "totalMandatory": 12,
-    "complianceRate": 83,
+    "complianceRate": 92,
     "courses": [
       {
         "sn": 1,
@@ -26059,8 +26059,8 @@
       {
         "sn": 2,
         "title": "Effective Communication",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Nov 18, 2026",
         "isMandatory": true
       },
       {
@@ -26292,10 +26292,10 @@
     "name": "ALI HAMAD AL MARRI",
     "position": "SECURITY GUARD",
     "project": "OMPP2- SA4",
-    "completedCount": 12,
-    "missingCount": 2,
+    "completedCount": 13,
+    "missingCount": 1,
     "totalMandatory": 12,
-    "complianceRate": 83,
+    "complianceRate": 92,
     "courses": [
       {
         "sn": 1,
@@ -26307,8 +26307,8 @@
       {
         "sn": 2,
         "title": "Effective Communication",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Nov 18, 2026",
         "isMandatory": true
       },
       {
@@ -27532,10 +27532,10 @@
     "name": "MEDKER OMAIR MAFRAH ALBISHI",
     "position": "SECURITY GUARD",
     "project": "KBP Building Office Setup",
-    "completedCount": 7,
-    "missingCount": 6,
+    "completedCount": 8,
+    "missingCount": 5,
     "totalMandatory": 12,
-    "complianceRate": 50,
+    "complianceRate": 58,
     "courses": [
       {
         "sn": 1,
@@ -27547,8 +27547,8 @@
       {
         "sn": 2,
         "title": "Effective Communication",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Nov 18, 2026",
         "isMandatory": true
       },
       {
@@ -27904,10 +27904,10 @@
     "name": "ABDULLAH NASSER ABDULLAH ALEID",
     "position": "SECURITY GUARD",
     "project": "OMPP2- SA4",
-    "completedCount": 8,
-    "missingCount": 4,
+    "completedCount": 9,
+    "missingCount": 3,
     "totalMandatory": 12,
-    "complianceRate": 67,
+    "complianceRate": 75,
     "courses": [
       {
         "sn": 1,
@@ -27947,8 +27947,8 @@
       {
         "sn": 6,
         "title": "Patrolling / Security Supervision",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Nov 16, 2026",
         "isMandatory": true
       },
       {
@@ -28400,10 +28400,10 @@
     "name": "ABDULAZIZ AHMED TAHAR ALMALAK",
     "position": "SECURITY GUARD",
     "project": "Camp 2 - Jubail",
-    "completedCount": 11,
-    "missingCount": 2,
+    "completedCount": 12,
+    "missingCount": 1,
     "totalMandatory": 12,
-    "complianceRate": 83,
+    "complianceRate": 92,
     "courses": [
       {
         "sn": 1,
@@ -28415,8 +28415,8 @@
       {
         "sn": 2,
         "title": "Effective Communication",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Nov 18, 2026",
         "isMandatory": true
       },
       {
@@ -29516,10 +29516,10 @@
     "name": "OBAID MOHASEN NASSER ALMARRI",
     "position": "SECURITY GUARD",
     "project": "OMPP2- SA4",
-    "completedCount": 10,
-    "missingCount": 2,
+    "completedCount": 11,
+    "missingCount": 1,
     "totalMandatory": 12,
-    "complianceRate": 83,
+    "complianceRate": 92,
     "courses": [
       {
         "sn": 1,
@@ -29559,8 +29559,8 @@
       {
         "sn": 6,
         "title": "Patrolling / Security Supervision",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Nov 16, 2026",
         "isMandatory": true
       },
       {
@@ -30012,10 +30012,10 @@
     "name": "BASSEM ABDELMONEIM HABIB ALSAEED",
     "position": "SECURITY GUARD",
     "project": "OMPP2- SA4",
-    "completedCount": 10,
-    "missingCount": 2,
+    "completedCount": 11,
+    "missingCount": 1,
     "totalMandatory": 12,
-    "complianceRate": 83,
+    "complianceRate": 92,
     "courses": [
       {
         "sn": 1,
@@ -30055,8 +30055,8 @@
       {
         "sn": 6,
         "title": "Patrolling / Security Supervision",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Nov 16, 2026",
         "isMandatory": true
       },
       {
@@ -33732,10 +33732,10 @@
     "name": "MOHAMMED ALI YASIN ALDULAIM",
     "position": "SECURITY GUARD",
     "project": "OMPP2- SA4",
-    "completedCount": 11,
-    "missingCount": 2,
+    "completedCount": 12,
+    "missingCount": 1,
     "totalMandatory": 12,
-    "complianceRate": 83,
+    "complianceRate": 92,
     "courses": [
       {
         "sn": 1,
@@ -33775,8 +33775,8 @@
       {
         "sn": 6,
         "title": "Patrolling / Security Supervision",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Nov 16, 2026",
         "isMandatory": true
       },
       {
@@ -39064,10 +39064,10 @@
     "name": "FAHAD ABDULRAHMAN MOHAMMED ALMUFARFISH",
     "position": "SECURITY GUARD",
     "project": "OMPP2- SA4",
-    "completedCount": 12,
-    "missingCount": 2,
+    "completedCount": 13,
+    "missingCount": 1,
     "totalMandatory": 12,
-    "complianceRate": 83,
+    "complianceRate": 92,
     "courses": [
       {
         "sn": 1,
@@ -39079,8 +39079,8 @@
       {
         "sn": 2,
         "title": "Effective Communication",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Nov 18, 2026",
         "isMandatory": true
       },
       {
@@ -39808,10 +39808,10 @@
     "name": "MUBARAK ALI MUBARAK ALMUTIRI",
     "position": "SECURITY GUARD",
     "project": "Camp 2 - Jubail",
-    "completedCount": 10,
-    "missingCount": 3,
+    "completedCount": 11,
+    "missingCount": 2,
     "totalMandatory": 12,
-    "complianceRate": 75,
+    "complianceRate": 83,
     "courses": [
       {
         "sn": 1,
@@ -39823,8 +39823,8 @@
       {
         "sn": 2,
         "title": "Effective Communication",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Nov 18, 2026",
         "isMandatory": true
       },
       {
@@ -39932,10 +39932,10 @@
     "name": "JABER MOHAMMED JABER ALMARRI",
     "position": "SECURITY GUARD",
     "project": "OMPP2- SA4",
-    "completedCount": 8,
-    "missingCount": 5,
+    "completedCount": 9,
+    "missingCount": 4,
     "totalMandatory": 12,
-    "complianceRate": 58,
+    "complianceRate": 67,
     "courses": [
       {
         "sn": 1,
@@ -39947,8 +39947,8 @@
       {
         "sn": 2,
         "title": "Effective Communication",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Nov 18, 2026",
         "isMandatory": true
       },
       {
@@ -40552,10 +40552,10 @@
     "name": "BADER SAHAL AHMED ALSUWAILEM",
     "position": "SECURITY GUARD",
     "project": "OMPP2- SA4",
-    "completedCount": 10,
-    "missingCount": 2,
+    "completedCount": 11,
+    "missingCount": 1,
     "totalMandatory": 12,
-    "complianceRate": 83,
+    "complianceRate": 92,
     "courses": [
       {
         "sn": 1,
@@ -40595,8 +40595,8 @@
       {
         "sn": 6,
         "title": "Patrolling / Security Supervision",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Nov 16, 2026",
         "isMandatory": true
       },
       {
@@ -41544,10 +41544,10 @@
     "name": "ALI HASSAN ALI ALBASRI",
     "position": "SECURITY GUARD",
     "project": "OMPP2- SA2",
-    "completedCount": 12,
-    "missingCount": 1,
+    "completedCount": 13,
+    "missingCount": 0,
     "totalMandatory": 12,
-    "complianceRate": 92,
+    "complianceRate": 100,
     "courses": [
       {
         "sn": 1,
@@ -41559,8 +41559,8 @@
       {
         "sn": 2,
         "title": "Effective Communication",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Nov 23, 2026",
         "isMandatory": true
       },
       {
@@ -42412,10 +42412,10 @@
     "name": "BANDER SALEH ALI ALSUBH",
     "position": "SECURITY GUARD",
     "project": "OMPP2- SA4",
-    "completedCount": 11,
-    "missingCount": 2,
+    "completedCount": 12,
+    "missingCount": 1,
     "totalMandatory": 12,
-    "complianceRate": 83,
+    "complianceRate": 92,
     "courses": [
       {
         "sn": 1,
@@ -42427,8 +42427,8 @@
       {
         "sn": 2,
         "title": "Effective Communication",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Nov 18, 2026",
         "isMandatory": true
       },
       {
@@ -42908,10 +42908,10 @@
     "name": "NASSER MOHAMMED JABER ALMARI",
     "position": "SECURITY GUARD",
     "project": "OMPP2- SA4",
-    "completedCount": 12,
-    "missingCount": 2,
+    "completedCount": 13,
+    "missingCount": 1,
     "totalMandatory": 12,
-    "complianceRate": 83,
+    "complianceRate": 92,
     "courses": [
       {
         "sn": 1,
@@ -42923,8 +42923,8 @@
       {
         "sn": 2,
         "title": "Effective Communication",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Nov 18, 2026",
         "isMandatory": true
       },
       {
@@ -43296,7 +43296,7 @@
         "sn": 2,
         "title": "Effective Communication",
         "status": "Completed",
-        "date": "Jun 08, 2026",
+        "date": "Nov 18, 2026",
         "isMandatory": true
       },
       {
@@ -43404,10 +43404,10 @@
     "name": "HAZA NJER HAZA ALDOSSARI",
     "position": "SECURITY GUARD",
     "project": "OMPP2- NA2 WUR",
-    "completedCount": 10,
-    "missingCount": 4,
+    "completedCount": 11,
+    "missingCount": 3,
     "totalMandatory": 12,
-    "complianceRate": 67,
+    "complianceRate": 75,
     "courses": [
       {
         "sn": 1,
@@ -43419,8 +43419,8 @@
       {
         "sn": 2,
         "title": "Effective Communication",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Nov 23, 2026",
         "isMandatory": true
       },
       {
@@ -44272,10 +44272,10 @@
     "name": "MURTADA ALI KHALIFAH ALMUSSA",
     "position": "SECURITY GUARD",
     "project": "OMPP2- SA4",
-    "completedCount": 8,
-    "missingCount": 4,
+    "completedCount": 9,
+    "missingCount": 3,
     "totalMandatory": 12,
-    "complianceRate": 67,
+    "complianceRate": 75,
     "courses": [
       {
         "sn": 1,
@@ -44315,8 +44315,8 @@
       {
         "sn": 6,
         "title": "Patrolling / Security Supervision",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Nov 16, 2026",
         "isMandatory": true
       },
       {
@@ -46504,10 +46504,10 @@
     "name": "HASSAN RIDHA TAHER ALAWADH",
     "position": "SECURITY GUARD",
     "project": "OMPP2- SA4",
-    "completedCount": 10,
-    "missingCount": 2,
+    "completedCount": 11,
+    "missingCount": 1,
     "totalMandatory": 12,
-    "complianceRate": 83,
+    "complianceRate": 92,
     "courses": [
       {
         "sn": 1,
@@ -46547,8 +46547,8 @@
       {
         "sn": 6,
         "title": "Patrolling / Security Supervision",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Nov 16, 2026",
         "isMandatory": true
       },
       {
@@ -47496,10 +47496,10 @@
     "name": "ZUHAIR AHMED SALMAN ALOUFI",
     "position": "SECURITY GUARD",
     "project": "OMPP2- SA4",
-    "completedCount": 12,
-    "missingCount": 2,
+    "completedCount": 13,
+    "missingCount": 1,
     "totalMandatory": 12,
-    "complianceRate": 83,
+    "complianceRate": 92,
     "courses": [
       {
         "sn": 1,
@@ -47511,8 +47511,8 @@
       {
         "sn": 2,
         "title": "Effective Communication",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Nov 18, 2026",
         "isMandatory": true
       },
       {
@@ -48736,10 +48736,10 @@
     "name": "RASHED IBRAHIM SAAD ALAQAR",
     "position": "SECURITY GUARD",
     "project": "OMPP2- SA4",
-    "completedCount": 7,
-    "missingCount": 6,
+    "completedCount": 9,
+    "missingCount": 4,
     "totalMandatory": 12,
-    "complianceRate": 50,
+    "complianceRate": 67,
     "courses": [
       {
         "sn": 1,
@@ -48751,8 +48751,8 @@
       {
         "sn": 2,
         "title": "Effective Communication",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Nov 18, 2026",
         "isMandatory": true
       },
       {
@@ -48779,8 +48779,8 @@
       {
         "sn": 6,
         "title": "Patrolling / Security Supervision",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Nov 16, 2026",
         "isMandatory": true
       },
       {
@@ -50968,10 +50968,10 @@
     "name": "ATEEQ SALEH ATEEQ ALSAAD",
     "position": "SECURITY GUARD",
     "project": "OMPP2- SA4",
-    "completedCount": 11,
-    "missingCount": 2,
+    "completedCount": 12,
+    "missingCount": 1,
     "totalMandatory": 12,
-    "complianceRate": 83,
+    "complianceRate": 92,
     "courses": [
       {
         "sn": 1,
@@ -50983,8 +50983,8 @@
       {
         "sn": 2,
         "title": "Effective Communication",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Nov 18, 2026",
         "isMandatory": true
       },
       {
@@ -51092,10 +51092,10 @@
     "name": "ALI ABDRABALNABI HUSSAIN ALHAJJI",
     "position": "SECURITY GUARD",
     "project": "OMPP2- SA4",
-    "completedCount": 12,
-    "missingCount": 2,
+    "completedCount": 13,
+    "missingCount": 1,
     "totalMandatory": 12,
-    "complianceRate": 83,
+    "complianceRate": 92,
     "courses": [
       {
         "sn": 1,
@@ -51107,8 +51107,8 @@
       {
         "sn": 2,
         "title": "Effective Communication",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Nov 18, 2026",
         "isMandatory": true
       },
       {
@@ -52456,10 +52456,10 @@
     "name": "ABDULMOHSEN MOHAMMED MOHSEN ALMARRI",
     "position": "SECURITY GUARD",
     "project": "OMPP2- SA4",
-    "completedCount": 9,
-    "missingCount": 3,
+    "completedCount": 11,
+    "missingCount": 1,
     "totalMandatory": 12,
-    "complianceRate": 75,
+    "complianceRate": 92,
     "courses": [
       {
         "sn": 1,
@@ -52471,8 +52471,8 @@
       {
         "sn": 2,
         "title": "Effective Communication",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Nov 18, 2026",
         "isMandatory": true
       },
       {
@@ -52499,8 +52499,8 @@
       {
         "sn": 6,
         "title": "Patrolling / Security Supervision",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Nov 16, 2026",
         "isMandatory": true
       },
       {
@@ -53200,10 +53200,10 @@
     "name": "HUSSAIN MARZUQ ALI ALSIYAHI",
     "position": "SECURITY GUARD",
     "project": "OMPP2- SA4",
-    "completedCount": 11,
-    "missingCount": 2,
+    "completedCount": 12,
+    "missingCount": 1,
     "totalMandatory": 12,
-    "complianceRate": 83,
+    "complianceRate": 92,
     "courses": [
       {
         "sn": 1,
@@ -53215,8 +53215,8 @@
       {
         "sn": 2,
         "title": "Effective Communication",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Nov 18, 2026",
         "isMandatory": true
       },
       {
@@ -54704,7 +54704,7 @@
         "sn": 2,
         "title": "Effective Communication",
         "status": "Completed",
-        "date": "Jun 07, 2026",
+        "date": "Nov 18, 2026",
         "isMandatory": true
       },
       {
@@ -61028,7 +61028,7 @@
         "sn": 2,
         "title": "Effective Communication",
         "status": "Completed",
-        "date": "Jul 05, 2026",
+        "date": "Nov 18, 2026",
         "isMandatory": true
       },
       {
@@ -66840,10 +66840,10 @@
     "name": "MAHER HASSAN MOHAMMED ALFAREED",
     "position": "SECURITY GUARD",
     "project": "OMPP2- NA2 WUR",
-    "completedCount": 9,
-    "missingCount": 4,
+    "completedCount": 10,
+    "missingCount": 3,
     "totalMandatory": 12,
-    "complianceRate": 67,
+    "complianceRate": 75,
     "courses": [
       {
         "sn": 1,
@@ -66855,8 +66855,8 @@
       {
         "sn": 2,
         "title": "Effective Communication",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Nov 23, 2026",
         "isMandatory": true
       },
       {
@@ -69956,7 +69956,7 @@
         "sn": 2,
         "title": "Effective Communication",
         "status": "Completed",
-        "date": "Jun 07, 2026",
+        "date": "Nov 18, 2026",
         "isMandatory": true
       },
       {
@@ -73676,7 +73676,7 @@
         "sn": 2,
         "title": "Effective Communication",
         "status": "Completed",
-        "date": "Jun 07, 2026",
+        "date": "Nov 18, 2026",
         "isMandatory": true
       },
       {
@@ -74032,10 +74032,10 @@
     "name": "NIZAR MAHDI ALI ALALWIYAT",
     "position": "SECURITY GUARD",
     "project": "KBP Building Office Setup",
-    "completedCount": 6,
-    "missingCount": 7,
+    "completedCount": 7,
+    "missingCount": 6,
     "totalMandatory": 12,
-    "complianceRate": 42,
+    "complianceRate": 50,
     "courses": [
       {
         "sn": 1,
@@ -74047,8 +74047,8 @@
       {
         "sn": 2,
         "title": "Effective Communication",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Nov 18, 2026",
         "isMandatory": true
       },
       {
@@ -77024,7 +77024,7 @@
         "sn": 2,
         "title": "Effective Communication",
         "status": "Completed",
-        "date": "Jul 05, 2026",
+        "date": "Nov 18, 2026",
         "isMandatory": true
       },
       {
@@ -82588,10 +82588,10 @@
     "name": "NASSER ALI MOHSEN ALMARRI",
     "position": "SECURITY GUARD",
     "project": "OMPP2- SA4",
-    "completedCount": 11,
-    "missingCount": 2,
+    "completedCount": 12,
+    "missingCount": 1,
     "totalMandatory": 12,
-    "complianceRate": 83,
+    "complianceRate": 92,
     "courses": [
       {
         "sn": 1,
@@ -82603,8 +82603,8 @@
       {
         "sn": 2,
         "title": "Effective Communication",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Nov 18, 2026",
         "isMandatory": true
       },
       {
@@ -83456,10 +83456,10 @@
     "name": "ABDULRAHMAN MOHAMMED FAHAD ALHAJRI",
     "position": "SECURITY GUARD",
     "project": "OMPP2- SA4",
-    "completedCount": 10,
-    "missingCount": 3,
+    "completedCount": 12,
+    "missingCount": 1,
     "totalMandatory": 12,
-    "complianceRate": 75,
+    "complianceRate": 92,
     "courses": [
       {
         "sn": 1,
@@ -83471,8 +83471,8 @@
       {
         "sn": 2,
         "title": "Effective Communication",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Nov 18, 2026",
         "isMandatory": true
       },
       {
@@ -83499,8 +83499,8 @@
       {
         "sn": 6,
         "title": "Patrolling / Security Supervision",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Nov 16, 2026",
         "isMandatory": true
       },
       {
@@ -88928,7 +88928,7 @@
         "sn": 2,
         "title": "Effective Communication",
         "status": "Completed",
-        "date": "Jul 09, 2026",
+        "date": "Nov 18, 2026",
         "isMandatory": true
       },
       {
@@ -89656,10 +89656,10 @@
     "name": "MUWAFIQ MOHAMMED AMER ALDAWSARI",
     "position": "SECURITY GUARD",
     "project": "OMPP2- SA4",
-    "completedCount": 10,
-    "missingCount": 3,
+    "completedCount": 12,
+    "missingCount": 1,
     "totalMandatory": 12,
-    "complianceRate": 75,
+    "complianceRate": 92,
     "courses": [
       {
         "sn": 1,
@@ -89671,8 +89671,8 @@
       {
         "sn": 2,
         "title": "Effective Communication",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Nov 18, 2026",
         "isMandatory": true
       },
       {
@@ -89699,8 +89699,8 @@
       {
         "sn": 6,
         "title": "Patrolling / Security Supervision",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Nov 16, 2026",
         "isMandatory": true
       },
       {
@@ -90912,7 +90912,7 @@
         "sn": 2,
         "title": "Effective Communication",
         "status": "Completed",
-        "date": "Jul 05, 2026",
+        "date": "Nov 18, 2026",
         "isMandatory": true
       },
       {
@@ -91532,7 +91532,7 @@
         "sn": 2,
         "title": "Effective Communication",
         "status": "Completed",
-        "date": "Jul 05, 2026",
+        "date": "Nov 18, 2026",
         "isMandatory": true
       },
       {
@@ -97592,10 +97592,10 @@
     "name": "HUSSAIN MOHAMMED AYED ALFARWAN",
     "position": "SECURITY GUARD",
     "project": "OMPP2- SA4",
-    "completedCount": 11,
-    "missingCount": 2,
+    "completedCount": 12,
+    "missingCount": 1,
     "totalMandatory": 12,
-    "complianceRate": 83,
+    "complianceRate": 92,
     "courses": [
       {
         "sn": 1,
@@ -97635,8 +97635,8 @@
       {
         "sn": 6,
         "title": "Patrolling / Security Supervision",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Nov 16, 2026",
         "isMandatory": true
       },
       {
@@ -98956,10 +98956,10 @@
     "name": "ABDULLAH MUBARAK AMASH ALSAWSARI",
     "position": "SECURITY GUARD",
     "project": "OMPP2- SA4",
-    "completedCount": 12,
-    "missingCount": 2,
+    "completedCount": 13,
+    "missingCount": 1,
     "totalMandatory": 12,
-    "complianceRate": 83,
+    "complianceRate": 92,
     "courses": [
       {
         "sn": 1,
@@ -98971,8 +98971,8 @@
       {
         "sn": 2,
         "title": "Effective Communication",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Nov 18, 2026",
         "isMandatory": true
       },
       {
@@ -99204,10 +99204,10 @@
     "name": "NASSER RASHED HAMAD ALMARRI",
     "position": "SECURITY GUARD",
     "project": "OMPP2- SA4",
-    "completedCount": 9,
-    "missingCount": 3,
+    "completedCount": 11,
+    "missingCount": 1,
     "totalMandatory": 12,
-    "complianceRate": 75,
+    "complianceRate": 92,
     "courses": [
       {
         "sn": 1,
@@ -99219,8 +99219,8 @@
       {
         "sn": 2,
         "title": "Effective Communication",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Nov 18, 2026",
         "isMandatory": true
       },
       {
@@ -99247,8 +99247,8 @@
       {
         "sn": 6,
         "title": "Patrolling / Security Supervision",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Nov 16, 2026",
         "isMandatory": true
       },
       {
@@ -100072,10 +100072,10 @@
     "name": "AHMED ALI HABIB ALDERWASH",
     "position": "SECURITY GUARD",
     "project": "Security",
-    "completedCount": 11,
-    "missingCount": 3,
+    "completedCount": 12,
+    "missingCount": 2,
     "totalMandatory": 12,
-    "complianceRate": 75,
+    "complianceRate": 83,
     "courses": [
       {
         "sn": 1,
@@ -100087,8 +100087,8 @@
       {
         "sn": 2,
         "title": "Effective Communication",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Nov 18, 2026",
         "isMandatory": true
       },
       {
@@ -102056,10 +102056,10 @@
     "name": "ALI HUSSAIN ABDULLAH ALGUAIDAN",
     "position": "SECURITY GUARD",
     "project": "OMPP2- SA4",
-    "completedCount": 6,
-    "missingCount": 6,
+    "completedCount": 7,
+    "missingCount": 5,
     "totalMandatory": 12,
-    "complianceRate": 50,
+    "complianceRate": 58,
     "courses": [
       {
         "sn": 1,
@@ -102099,8 +102099,8 @@
       {
         "sn": 6,
         "title": "Patrolling / Security Supervision",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Nov 16, 2026",
         "isMandatory": true
       },
       {
