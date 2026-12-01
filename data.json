@@ -11800,7 +11800,7 @@
         "sn": 2,
         "title": "Effective Communication",
         "status": "Completed",
-        "date": "Nov 18, 2026",
+        "date": "Nov 23, 2026",
         "isMandatory": true
       },
       {
@@ -17860,10 +17860,10 @@
     "name": "ABDULRAHMN TAHER HUSSAIN ALAMRI",
     "position": "SHIFT SECURITY SUPERVISOR",
     "project": "OMPP2- SA2",
-    "completedCount": 13,
-    "missingCount": 2,
+    "completedCount": 14,
+    "missingCount": 1,
     "totalMandatory": 15,
-    "complianceRate": 87,
+    "complianceRate": 93,
     "courses": [
       {
         "sn": 1,
@@ -17973,8 +17973,8 @@
       {
         "sn": 16,
         "title": "Security Sense & Body Language",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Nov 30, 2026",
         "isMandatory": true
       }
     ]
@@ -19968,10 +19968,10 @@
     "name": "MOHAMMED HANI MASLIM ALMOUSA",
     "position": "SHIFT SECURITY SUPERVISOR",
     "project": "OMPP2- SA2",
-    "completedCount": 12,
-    "missingCount": 3,
+    "completedCount": 13,
+    "missingCount": 2,
     "totalMandatory": 15,
-    "complianceRate": 80,
+    "complianceRate": 87,
     "courses": [
       {
         "sn": 1,
@@ -20081,8 +20081,8 @@
       {
         "sn": 16,
         "title": "Security Sense & Body Language",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Nov 30, 2026",
         "isMandatory": true
       }
     ]
@@ -20232,7 +20232,7 @@
         "sn": 2,
         "title": "Effective Communication",
         "status": "Completed",
-        "date": "Nov 18, 2026",
+        "date": "Nov 23, 2026",
         "isMandatory": true
       },
       {
@@ -21332,10 +21332,10 @@
     "name": "ALI IBRAHIM HASSAN ALKHALIF",
     "position": "SECURITY GUARD",
     "project": "OMPP2- SA2",
-    "completedCount": 12,
-    "missingCount": 1,
+    "completedCount": 13,
+    "missingCount": 0,
     "totalMandatory": 12,
-    "complianceRate": 92,
+    "complianceRate": 100,
     "courses": [
       {
         "sn": 1,
@@ -21445,8 +21445,8 @@
       {
         "sn": 16,
         "title": "Security Sense & Body Language",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Nov 30, 2026",
         "isMandatory": true
       }
     ]
@@ -25192,7 +25192,7 @@
         "sn": 2,
         "title": "Effective Communication",
         "status": "Completed",
-        "date": "Nov 18, 2026",
+        "date": "Nov 23, 2026",
         "isMandatory": true
       },
       {
@@ -26060,7 +26060,7 @@
         "sn": 2,
         "title": "Effective Communication",
         "status": "Completed",
-        "date": "Nov 18, 2026",
+        "date": "Nov 23, 2026",
         "isMandatory": true
       },
       {
@@ -26308,7 +26308,7 @@
         "sn": 2,
         "title": "Effective Communication",
         "status": "Completed",
-        "date": "Nov 18, 2026",
+        "date": "Nov 23, 2026",
         "isMandatory": true
       },
       {
@@ -30507,7 +30507,7 @@
     "empId": "74751",
     "name": "SAAD SALEH SAAD ALSAHOOD",
     "position": "SECURITY GUARD",
-    "project": "KHURAIS CPF RESTORATION",
+    "project": "OMPP2- SA2",
     "completedCount": 13,
     "missingCount": 1,
     "totalMandatory": 12,
@@ -30622,7 +30622,7 @@
         "sn": 16,
         "title": "Security Sense & Body Language",
         "status": "Completed",
-        "date": "Nov 04, 2026",
+        "date": "Nov 30, 2026",
         "isMandatory": true
       }
     ]
@@ -32864,10 +32864,10 @@
     "name": "ABDULLAH ALI MOHAMMED ALHAJI",
     "position": "SECURITY GUARD",
     "project": "OMPP2- SA2",
-    "completedCount": 12,
-    "missingCount": 2,
+    "completedCount": 13,
+    "missingCount": 1,
     "totalMandatory": 12,
-    "complianceRate": 83,
+    "complianceRate": 92,
     "courses": [
       {
         "sn": 1,
@@ -32977,8 +32977,8 @@
       {
         "sn": 16,
         "title": "Security Sense & Body Language",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Nov 30, 2026",
         "isMandatory": true
       }
     ]
@@ -34228,10 +34228,10 @@
     "name": "HASSAN ABDULAZIZ ABDULLAH ALJAMAAN",
     "position": "SECURITY GUARD",
     "project": "OMPP2- SA2",
-    "completedCount": 12,
-    "missingCount": 2,
+    "completedCount": 13,
+    "missingCount": 1,
     "totalMandatory": 12,
-    "complianceRate": 83,
+    "complianceRate": 92,
     "courses": [
       {
         "sn": 1,
@@ -34341,8 +34341,8 @@
       {
         "sn": 16,
         "title": "Security Sense & Body Language",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Nov 30, 2026",
         "isMandatory": true
       }
     ]
@@ -39080,7 +39080,7 @@
         "sn": 2,
         "title": "Effective Communication",
         "status": "Completed",
-        "date": "Nov 18, 2026",
+        "date": "Nov 23, 2026",
         "isMandatory": true
       },
       {
@@ -39948,7 +39948,7 @@
         "sn": 2,
         "title": "Effective Communication",
         "status": "Completed",
-        "date": "Nov 18, 2026",
+        "date": "Nov 23, 2026",
         "isMandatory": true
       },
       {
@@ -42040,10 +42040,10 @@
     "name": "NASSER HASSAN NASSER ALKHALIFAH",
     "position": "SECURITY GUARD",
     "project": "OMPP2- SA2",
-    "completedCount": 13,
-    "missingCount": 1,
+    "completedCount": 14,
+    "missingCount": 0,
     "totalMandatory": 12,
-    "complianceRate": 92,
+    "complianceRate": 100,
     "courses": [
       {
         "sn": 1,
@@ -42153,8 +42153,8 @@
       {
         "sn": 16,
         "title": "Security Sense & Body Language",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Nov 30, 2026",
         "isMandatory": true
       }
     ]
@@ -42428,7 +42428,7 @@
         "sn": 2,
         "title": "Effective Communication",
         "status": "Completed",
-        "date": "Nov 18, 2026",
+        "date": "Nov 23, 2026",
         "isMandatory": true
       },
       {
@@ -42660,10 +42660,10 @@
     "name": "MARZOUQ HAMAD SALEM ALMARI",
     "position": "SECURITY GUARD",
     "project": "OMPP2- SA2",
-    "completedCount": 12,
-    "missingCount": 1,
+    "completedCount": 13,
+    "missingCount": 0,
     "totalMandatory": 12,
-    "complianceRate": 92,
+    "complianceRate": 100,
     "courses": [
       {
         "sn": 1,
@@ -42773,8 +42773,8 @@
       {
         "sn": 16,
         "title": "Security Sense & Body Language",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Nov 30, 2026",
         "isMandatory": true
       }
     ]
@@ -42784,10 +42784,10 @@
     "name": "ABDULLAH MOHAMMED KHALEFAH ALBAHRANI",
     "position": "SECURITY GUARD",
     "project": "OMPP2- SA2",
-    "completedCount": 12,
-    "missingCount": 1,
+    "completedCount": 13,
+    "missingCount": 0,
     "totalMandatory": 12,
-    "complianceRate": 92,
+    "complianceRate": 100,
     "courses": [
       {
         "sn": 1,
@@ -42897,8 +42897,8 @@
       {
         "sn": 16,
         "title": "Security Sense & Body Language",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Nov 30, 2026",
         "isMandatory": true
       }
     ]
@@ -42924,7 +42924,7 @@
         "sn": 2,
         "title": "Effective Communication",
         "status": "Completed",
-        "date": "Nov 18, 2026",
+        "date": "Nov 23, 2026",
         "isMandatory": true
       },
       {
@@ -43032,10 +43032,10 @@
     "name": "SALEH HAMAD SALEM ALMARI",
     "position": "SECURITY GUARD",
     "project": "OMPP2- SA2",
-    "completedCount": 12,
-    "missingCount": 1,
+    "completedCount": 13,
+    "missingCount": 0,
     "totalMandatory": 12,
-    "complianceRate": 92,
+    "complianceRate": 100,
     "courses": [
       {
         "sn": 1,
@@ -43145,8 +43145,8 @@
       {
         "sn": 16,
         "title": "Security Sense & Body Language",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Nov 30, 2026",
         "isMandatory": true
       }
     ]
@@ -44644,10 +44644,10 @@
     "name": "AHMED ALI HUSSAIN ALHELW",
     "position": "SHIFT SECURITY SUPERVISOR",
     "project": "OMPP2- SA4",
-    "completedCount": 11,
-    "missingCount": 5,
+    "completedCount": 12,
+    "missingCount": 4,
     "totalMandatory": 15,
-    "complianceRate": 67,
+    "complianceRate": 73,
     "courses": [
       {
         "sn": 1,
@@ -44659,8 +44659,8 @@
       {
         "sn": 2,
         "title": "Effective Communication",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Nov 23, 2026",
         "isMandatory": true
       },
       {
@@ -45140,10 +45140,10 @@
     "name": "ABDULLAH HAMDAN SALMAN ALMUHAISHEL",
     "position": "SECURITY GUARD",
     "project": "OMPP2- SA2",
-    "completedCount": 12,
-    "missingCount": 1,
+    "completedCount": 13,
+    "missingCount": 0,
     "totalMandatory": 12,
-    "complianceRate": 92,
+    "complianceRate": 100,
     "courses": [
       {
         "sn": 1,
@@ -45253,8 +45253,8 @@
       {
         "sn": 16,
         "title": "Security Sense & Body Language",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Nov 30, 2026",
         "isMandatory": true
       }
     ]
@@ -47000,10 +47000,10 @@
     "name": "YOUSEF ABDULLAH ABDULMOHSEN ALABDULLAH",
     "position": "SECURITY GUARD",
     "project": "OMPP2- SA2",
-    "completedCount": 12,
-    "missingCount": 1,
+    "completedCount": 13,
+    "missingCount": 0,
     "totalMandatory": 12,
-    "complianceRate": 92,
+    "complianceRate": 100,
     "courses": [
       {
         "sn": 1,
@@ -47113,8 +47113,8 @@
       {
         "sn": 16,
         "title": "Security Sense & Body Language",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Nov 30, 2026",
         "isMandatory": true
       }
     ]
@@ -47124,10 +47124,10 @@
     "name": "HAIDER HAJI HUSSAIN BU HAIMED",
     "position": "SECURITY GUARD",
     "project": "OMPP2- SA2",
-    "completedCount": 13,
-    "missingCount": 1,
+    "completedCount": 14,
+    "missingCount": 0,
     "totalMandatory": 12,
-    "complianceRate": 92,
+    "complianceRate": 100,
     "courses": [
       {
         "sn": 1,
@@ -47237,8 +47237,8 @@
       {
         "sn": 16,
         "title": "Security Sense & Body Language",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Nov 30, 2026",
         "isMandatory": true
       }
     ]
@@ -47512,7 +47512,7 @@
         "sn": 2,
         "title": "Effective Communication",
         "status": "Completed",
-        "date": "Nov 18, 2026",
+        "date": "Nov 23, 2026",
         "isMandatory": true
       },
       {
@@ -48752,7 +48752,7 @@
         "sn": 2,
         "title": "Effective Communication",
         "status": "Completed",
-        "date": "Nov 18, 2026",
+        "date": "Nov 23, 2026",
         "isMandatory": true
       },
       {
@@ -49728,10 +49728,10 @@
     "name": "NASSER RASHID SALEH ALMARI",
     "position": "SECURITY GUARD",
     "project": "OMPP2- SA2",
-    "completedCount": 12,
-    "missingCount": 2,
+    "completedCount": 13,
+    "missingCount": 1,
     "totalMandatory": 12,
-    "complianceRate": 83,
+    "complianceRate": 92,
     "courses": [
       {
         "sn": 1,
@@ -49841,8 +49841,8 @@
       {
         "sn": 16,
         "title": "Security Sense & Body Language",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Nov 30, 2026",
         "isMandatory": true
       }
     ]
@@ -49976,10 +49976,10 @@
     "name": "HAMAD ALI ABDULHADI ALMARRI",
     "position": "SECURITY GUARD",
     "project": "OMPP2- SA2",
-    "completedCount": 13,
-    "missingCount": 1,
+    "completedCount": 14,
+    "missingCount": 0,
     "totalMandatory": 12,
-    "complianceRate": 92,
+    "complianceRate": 100,
     "courses": [
       {
         "sn": 1,
@@ -50089,8 +50089,8 @@
       {
         "sn": 16,
         "title": "Security Sense & Body Language",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Nov 30, 2026",
         "isMandatory": true
       }
     ]
@@ -50720,10 +50720,10 @@
     "name": "MAHER YOUNES ABDULLAH ALKHALAF",
     "position": "SECURITY GUARD",
     "project": "OMPP2- SA2",
-    "completedCount": 13,
-    "missingCount": 1,
+    "completedCount": 14,
+    "missingCount": 0,
     "totalMandatory": 12,
-    "complianceRate": 92,
+    "complianceRate": 100,
     "courses": [
       {
         "sn": 1,
@@ -50833,8 +50833,8 @@
       {
         "sn": 16,
         "title": "Security Sense & Body Language",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Nov 30, 2026",
         "isMandatory": true
       }
     ]
@@ -50984,7 +50984,7 @@
         "sn": 2,
         "title": "Effective Communication",
         "status": "Completed",
-        "date": "Nov 18, 2026",
+        "date": "Nov 23, 2026",
         "isMandatory": true
       },
       {
@@ -51108,7 +51108,7 @@
         "sn": 2,
         "title": "Effective Communication",
         "status": "Completed",
-        "date": "Nov 18, 2026",
+        "date": "Nov 23, 2026",
         "isMandatory": true
       },
       {
@@ -52208,10 +52208,10 @@
     "name": "HAMAD FAHAD MOHAMMED ALMARI",
     "position": "SECURITY GUARD",
     "project": "OMPP2- SA2",
-    "completedCount": 13,
-    "missingCount": 1,
+    "completedCount": 14,
+    "missingCount": 0,
     "totalMandatory": 12,
-    "complianceRate": 92,
+    "complianceRate": 100,
     "courses": [
       {
         "sn": 1,
@@ -52321,8 +52321,8 @@
       {
         "sn": 16,
         "title": "Security Sense & Body Language",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Nov 30, 2026",
         "isMandatory": true
       }
     ]
@@ -52472,7 +52472,7 @@
         "sn": 2,
         "title": "Effective Communication",
         "status": "Completed",
-        "date": "Nov 18, 2026",
+        "date": "Nov 23, 2026",
         "isMandatory": true
       },
       {
@@ -53216,7 +53216,7 @@
         "sn": 2,
         "title": "Effective Communication",
         "status": "Completed",
-        "date": "Nov 18, 2026",
+        "date": "Nov 23, 2026",
         "isMandatory": true
       },
       {
@@ -55804,10 +55804,10 @@
     "name": "HANI SHAKRI ALI ALSHAWAY",
     "position": "SECURITY GUARD",
     "project": "OMPP2- SA2",
-    "completedCount": 11,
-    "missingCount": 2,
+    "completedCount": 12,
+    "missingCount": 1,
     "totalMandatory": 12,
-    "complianceRate": 83,
+    "complianceRate": 92,
     "courses": [
       {
         "sn": 1,
@@ -55917,8 +55917,8 @@
       {
         "sn": 16,
         "title": "Security Sense & Body Language",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Nov 30, 2026",
         "isMandatory": true
       }
     ]
@@ -55928,10 +55928,10 @@
     "name": "TURKI ABDULAZIZ ABDULHADI ALMARRI",
     "position": "SECURITY GUARD",
     "project": "OMPP2- SA2",
-    "completedCount": 12,
-    "missingCount": 2,
+    "completedCount": 13,
+    "missingCount": 1,
     "totalMandatory": 12,
-    "complianceRate": 83,
+    "complianceRate": 92,
     "courses": [
       {
         "sn": 1,
@@ -56041,8 +56041,8 @@
       {
         "sn": 16,
         "title": "Security Sense & Body Language",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Nov 30, 2026",
         "isMandatory": true
       }
     ]
@@ -62624,10 +62624,10 @@
     "name": "SAEED OBAID MOHSEN ALMARRI",
     "position": "SECURITY GUARD",
     "project": "OMPP2- SA2",
-    "completedCount": 12,
-    "missingCount": 1,
+    "completedCount": 13,
+    "missingCount": 0,
     "totalMandatory": 12,
-    "complianceRate": 92,
+    "complianceRate": 100,
     "courses": [
       {
         "sn": 1,
@@ -62737,8 +62737,8 @@
       {
         "sn": 16,
         "title": "Security Sense & Body Language",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Nov 30, 2026",
         "isMandatory": true
       }
     ]
@@ -62748,10 +62748,10 @@
     "name": "MOHAMMED ABDULLAH AHMED ALSAHIB",
     "position": "SECURITY GUARD",
     "project": "OMPP2- SA2",
-    "completedCount": 12,
-    "missingCount": 1,
+    "completedCount": 13,
+    "missingCount": 0,
     "totalMandatory": 12,
-    "complianceRate": 92,
+    "complianceRate": 100,
     "courses": [
       {
         "sn": 1,
@@ -62861,8 +62861,8 @@
       {
         "sn": 16,
         "title": "Security Sense & Body Language",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Nov 30, 2026",
         "isMandatory": true
       }
     ]
@@ -63120,10 +63120,10 @@
     "name": "MUKHTAR MOHAMMED ALI ALMUKHTAR",
     "position": "SECURITY GUARD",
     "project": "OMPP2- SA2",
-    "completedCount": 13,
-    "missingCount": 1,
+    "completedCount": 14,
+    "missingCount": 0,
     "totalMandatory": 12,
-    "complianceRate": 92,
+    "complianceRate": 100,
     "courses": [
       {
         "sn": 1,
@@ -63233,8 +63233,8 @@
       {
         "sn": 16,
         "title": "Security Sense & Body Language",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Nov 30, 2026",
         "isMandatory": true
       }
     ]
@@ -66468,10 +66468,10 @@
     "name": "AHMED MAHFOUD SALEH ALIBRAHIM",
     "position": "SECURITY GUARD",
     "project": "OMPP2- SA2",
-    "completedCount": 13,
-    "missingCount": 1,
+    "completedCount": 14,
+    "missingCount": 0,
     "totalMandatory": 12,
-    "complianceRate": 92,
+    "complianceRate": 100,
     "courses": [
       {
         "sn": 1,
@@ -66581,8 +66581,8 @@
       {
         "sn": 16,
         "title": "Security Sense & Body Language",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Nov 30, 2026",
         "isMandatory": true
       }
     ]
@@ -68204,10 +68204,10 @@
     "name": "SALEM RASHED MAFLH ALDAWSARI",
     "position": "SECURITY GUARD",
     "project": "OMPP2- SA2",
-    "completedCount": 12,
-    "missingCount": 1,
+    "completedCount": 13,
+    "missingCount": 0,
     "totalMandatory": 12,
-    "complianceRate": 92,
+    "complianceRate": 100,
     "courses": [
       {
         "sn": 1,
@@ -68317,8 +68317,8 @@
       {
         "sn": 16,
         "title": "Security Sense & Body Language",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Nov 30, 2026",
         "isMandatory": true
       }
     ]
@@ -71676,10 +71676,10 @@
     "name": "ABDULMOHSEN ABDULLAH SALEH ALHUSSAIN",
     "position": "SECURITY GUARD",
     "project": "OMPP2- SA2",
-    "completedCount": 12,
-    "missingCount": 1,
+    "completedCount": 13,
+    "missingCount": 0,
     "totalMandatory": 12,
-    "complianceRate": 92,
+    "complianceRate": 100,
     "courses": [
       {
         "sn": 1,
@@ -71789,8 +71789,8 @@
       {
         "sn": 16,
         "title": "Security Sense & Body Language",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Nov 30, 2026",
         "isMandatory": true
       }
     ]
@@ -72668,10 +72668,10 @@
     "name": "SAAD SALEM RASHED ALDOSSARI",
     "position": "SECURITY GUARD",
     "project": "OMPP2- SA2",
-    "completedCount": 11,
-    "missingCount": 2,
+    "completedCount": 12,
+    "missingCount": 1,
     "totalMandatory": 12,
-    "complianceRate": 83,
+    "complianceRate": 92,
     "courses": [
       {
         "sn": 1,
@@ -72781,8 +72781,8 @@
       {
         "sn": 16,
         "title": "Security Sense & Body Language",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Nov 30, 2026",
         "isMandatory": true
       }
     ]
@@ -73908,10 +73908,10 @@
     "name": "ZUHAIR YOUSEF KHAMIS ALBAHRANI",
     "position": "SECURITY GUARD",
     "project": "OMPP2- SA2",
-    "completedCount": 12,
-    "missingCount": 1,
+    "completedCount": 13,
+    "missingCount": 0,
     "totalMandatory": 12,
-    "complianceRate": 92,
+    "complianceRate": 100,
     "courses": [
       {
         "sn": 1,
@@ -74021,8 +74021,8 @@
       {
         "sn": 16,
         "title": "Security Sense & Body Language",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Nov 30, 2026",
         "isMandatory": true
       }
     ]
@@ -74280,10 +74280,10 @@
     "name": "BADER EID SALIM ALATWI",
     "position": "SECURITY GUARD",
     "project": "OMPP2- SA2",
-    "completedCount": 13,
-    "missingCount": 1,
+    "completedCount": 14,
+    "missingCount": 0,
     "totalMandatory": 12,
-    "complianceRate": 92,
+    "complianceRate": 100,
     "courses": [
       {
         "sn": 1,
@@ -74393,8 +74393,8 @@
       {
         "sn": 16,
         "title": "Security Sense & Body Language",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Nov 30, 2026",
         "isMandatory": true
       }
     ]
@@ -79116,10 +79116,10 @@
     "name": "MOHAMMED FARAJ MOHAMMED ALDAWSARI",
     "position": "SECURITY GUARD",
     "project": "OMPP2- SA2",
-    "completedCount": 12,
-    "missingCount": 1,
+    "completedCount": 13,
+    "missingCount": 0,
     "totalMandatory": 12,
-    "complianceRate": 92,
+    "complianceRate": 100,
     "courses": [
       {
         "sn": 1,
@@ -79229,8 +79229,8 @@
       {
         "sn": 16,
         "title": "Security Sense & Body Language",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Nov 30, 2026",
         "isMandatory": true
       }
     ]
@@ -79612,10 +79612,10 @@
     "name": "ABDULLAH FEHAID SALEM ALMARRI",
     "position": "SECURITY GUARD",
     "project": "OMPP2- SA2",
-    "completedCount": 13,
-    "missingCount": 1,
+    "completedCount": 14,
+    "missingCount": 0,
     "totalMandatory": 12,
-    "complianceRate": 92,
+    "complianceRate": 100,
     "courses": [
       {
         "sn": 1,
@@ -79725,8 +79725,8 @@
       {
         "sn": 16,
         "title": "Security Sense & Body Language",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Nov 30, 2026",
         "isMandatory": true
       }
     ]
@@ -82604,7 +82604,7 @@
         "sn": 2,
         "title": "Effective Communication",
         "status": "Completed",
-        "date": "Nov 18, 2026",
+        "date": "Nov 23, 2026",
         "isMandatory": true
       },
       {
@@ -83084,10 +83084,10 @@
     "name": "MOHAMMED SUBHA SALEM ALATAWI",
     "position": "SECURITY GUARD",
     "project": "OMPP2- SA2",
-    "completedCount": 12,
-    "missingCount": 1,
+    "completedCount": 13,
+    "missingCount": 0,
     "totalMandatory": 12,
-    "complianceRate": 92,
+    "complianceRate": 100,
     "courses": [
       {
         "sn": 1,
@@ -83197,8 +83197,8 @@
       {
         "sn": 16,
         "title": "Security Sense & Body Language",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Nov 30, 2026",
         "isMandatory": true
       }
     ]
@@ -83472,7 +83472,7 @@
         "sn": 2,
         "title": "Effective Communication",
         "status": "Completed",
-        "date": "Nov 18, 2026",
+        "date": "Nov 23, 2026",
         "isMandatory": true
       },
       {
@@ -83580,10 +83580,10 @@
     "name": "HUSSAIN NASER ALI ALMEZAIEI",
     "position": "SECURITY GUARD",
     "project": "OMPP2- SA2",
-    "completedCount": 13,
-    "missingCount": 1,
+    "completedCount": 14,
+    "missingCount": 0,
     "totalMandatory": 12,
-    "complianceRate": 92,
+    "complianceRate": 100,
     "courses": [
       {
         "sn": 1,
@@ -83693,8 +83693,8 @@
       {
         "sn": 16,
         "title": "Security Sense & Body Language",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Nov 30, 2026",
         "isMandatory": true
       }
     ]
@@ -84944,10 +84944,10 @@
     "name": "ALI SADIQ MATOOQ ALDALWI",
     "position": "SECURITY GUARD",
     "project": "OMPP2- SA2",
-    "completedCount": 12,
-    "missingCount": 1,
+    "completedCount": 13,
+    "missingCount": 0,
     "totalMandatory": 12,
-    "complianceRate": 92,
+    "complianceRate": 100,
     "courses": [
       {
         "sn": 1,
@@ -85057,8 +85057,8 @@
       {
         "sn": 16,
         "title": "Security Sense & Body Language",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Nov 30, 2026",
         "isMandatory": true
       }
     ]
@@ -85936,10 +85936,10 @@
     "name": "ALI TAHER HUSSAIN ALBELADI",
     "position": "SECURITY GUARD",
     "project": "OMPP2- SA2",
-    "completedCount": 12,
-    "missingCount": 1,
+    "completedCount": 13,
+    "missingCount": 0,
     "totalMandatory": 12,
-    "complianceRate": 92,
+    "complianceRate": 100,
     "courses": [
       {
         "sn": 1,
@@ -86049,8 +86049,8 @@
       {
         "sn": 16,
         "title": "Security Sense & Body Language",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Nov 30, 2026",
         "isMandatory": true
       }
     ]
@@ -88168,10 +88168,10 @@
     "name": "YAHYA AHMED MOHAMMED ALMAJRASHI",
     "position": "SECURITY GUARD",
     "project": "OMPP2- SA2",
-    "completedCount": 12,
-    "missingCount": 2,
+    "completedCount": 13,
+    "missingCount": 1,
     "totalMandatory": 12,
-    "complianceRate": 83,
+    "complianceRate": 92,
     "courses": [
       {
         "sn": 1,
@@ -88281,8 +88281,8 @@
       {
         "sn": 16,
         "title": "Security Sense & Body Language",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Nov 30, 2026",
         "isMandatory": true
       }
     ]
@@ -89672,7 +89672,7 @@
         "sn": 2,
         "title": "Effective Communication",
         "status": "Completed",
-        "date": "Nov 18, 2026",
+        "date": "Nov 23, 2026",
         "isMandatory": true
       },
       {
@@ -92136,10 +92136,10 @@
     "name": "FAHAD SAAD MOHAMMED ALAWAD",
     "position": "SECURITY GUARD",
     "project": "OMPP2- SA2",
-    "completedCount": 12,
-    "missingCount": 1,
+    "completedCount": 13,
+    "missingCount": 0,
     "totalMandatory": 12,
-    "complianceRate": 92,
+    "complianceRate": 100,
     "courses": [
       {
         "sn": 1,
@@ -92249,8 +92249,8 @@
       {
         "sn": 16,
         "title": "Security Sense & Body Language",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Nov 30, 2026",
         "isMandatory": true
       }
     ]
@@ -92260,10 +92260,10 @@
     "name": "GHAZI MOHAMMED NASER ELESSA",
     "position": "SECURITY GUARD",
     "project": "OMPP2- SA2",
-    "completedCount": 12,
-    "missingCount": 2,
+    "completedCount": 13,
+    "missingCount": 1,
     "totalMandatory": 12,
-    "complianceRate": 83,
+    "complianceRate": 92,
     "courses": [
       {
         "sn": 1,
@@ -92373,8 +92373,8 @@
       {
         "sn": 16,
         "title": "Security Sense & Body Language",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Nov 30, 2026",
         "isMandatory": true
       }
     ]
@@ -92756,10 +92756,10 @@
     "name": "FAHAD YAQOUB YOUSEF ALALI",
     "position": "SECURITY GUARD",
     "project": "OMPP2- SA2",
-    "completedCount": 12,
-    "missingCount": 1,
+    "completedCount": 13,
+    "missingCount": 0,
     "totalMandatory": 12,
-    "complianceRate": 92,
+    "complianceRate": 100,
     "courses": [
       {
         "sn": 1,
@@ -92869,8 +92869,8 @@
       {
         "sn": 16,
         "title": "Security Sense & Body Language",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Nov 30, 2026",
         "isMandatory": true
       }
     ]
@@ -93376,10 +93376,10 @@
     "name": "MOHAMMED YOUSEF HUSSAIN ALSHAYEB",
     "position": "SECURITY GUARD",
     "project": "OMPP2- SA2",
-    "completedCount": 11,
-    "missingCount": 2,
+    "completedCount": 12,
+    "missingCount": 1,
     "totalMandatory": 12,
-    "complianceRate": 83,
+    "complianceRate": 92,
     "courses": [
       {
         "sn": 1,
@@ -93489,8 +93489,8 @@
       {
         "sn": 16,
         "title": "Security Sense & Body Language",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Nov 30, 2026",
         "isMandatory": true
       }
     ]
@@ -94616,10 +94616,10 @@
     "name": "TAJ ABBAS ALI ALFADHLI",
     "position": "SECURITY GUARD",
     "project": "OMPP2- SA2",
-    "completedCount": 12,
-    "missingCount": 1,
+    "completedCount": 13,
+    "missingCount": 0,
     "totalMandatory": 12,
-    "complianceRate": 92,
+    "complianceRate": 100,
     "courses": [
       {
         "sn": 1,
@@ -94729,8 +94729,8 @@
       {
         "sn": 16,
         "title": "Security Sense & Body Language",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Nov 30, 2026",
         "isMandatory": true
       }
     ]
@@ -97344,10 +97344,10 @@
     "name": "MOHAMMED ABDULLAH MOHAMMED ALDOSSARI",
     "position": "SECURITY GUARD",
     "project": "OMPP2- SA2",
-    "completedCount": 12,
-    "missingCount": 2,
+    "completedCount": 13,
+    "missingCount": 1,
     "totalMandatory": 12,
-    "complianceRate": 83,
+    "complianceRate": 92,
     "courses": [
       {
         "sn": 1,
@@ -97457,8 +97457,8 @@
       {
         "sn": 16,
         "title": "Security Sense & Body Language",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Nov 30, 2026",
         "isMandatory": true
       }
     ]
@@ -98972,7 +98972,7 @@
         "sn": 2,
         "title": "Effective Communication",
         "status": "Completed",
-        "date": "Nov 18, 2026",
+        "date": "Nov 23, 2026",
         "isMandatory": true
       },
       {
@@ -99220,7 +99220,7 @@
         "sn": 2,
         "title": "Effective Communication",
         "status": "Completed",
-        "date": "Nov 18, 2026",
+        "date": "Nov 23, 2026",
         "isMandatory": true
       },
       {
@@ -101923,130 +101923,6 @@
         "title": "Security Sense & Body Language",
         "status": "Completed",
         "date": "Nov 04, 2026",
-        "isMandatory": true
-      }
-    ]
-  },
-  "161687": {
-    "empId": "161687",
-    "name": "SAIF AYIDH AWAD ALHARBI",
-    "position": "SECURITY GUARD",
-    "project": "OMPP2- SA2",
-    "completedCount": 10,
-    "missingCount": 4,
-    "totalMandatory": 12,
-    "complianceRate": 67,
-    "courses": [
-      {
-        "sn": 1,
-        "title": "Basic Principles of Security",
-        "status": "MISSING",
-        "date": "-",
-        "isMandatory": true
-      },
-      {
-        "sn": 2,
-        "title": "Effective Communication",
-        "status": "Completed",
-        "date": "Jul 14, 2026",
-        "isMandatory": true
-      },
-      {
-        "sn": 3,
-        "title": "Customer Services",
-        "status": "Completed",
-        "date": "Jul 14, 2026",
-        "isMandatory": true
-      },
-      {
-        "sn": 4,
-        "title": "Crowd Controls",
-        "status": "Optional / N/A",
-        "date": "-",
-        "isMandatory": false
-      },
-      {
-        "sn": 5,
-        "title": "Gate Duties",
-        "status": "Completed (Optional)",
-        "date": "Jul 14, 2026",
-        "isMandatory": false
-      },
-      {
-        "sn": 6,
-        "title": "Patrolling / Security Supervision",
-        "status": "Completed",
-        "date": "Jul 14, 2026",
-        "isMandatory": true
-      },
-      {
-        "sn": 7,
-        "title": "Alarm Systems",
-        "status": "Completed",
-        "date": "Sep 09, 2026",
-        "isMandatory": true
-      },
-      {
-        "sn": 8,
-        "title": "Response to Emergencies",
-        "status": "Completed (Optional)",
-        "date": "Jul 14, 2026",
-        "isMandatory": false
-      },
-      {
-        "sn": 9,
-        "title": "Fire Extinguishers / Fire-fighting",
-        "status": "Optional / N/A",
-        "date": "-",
-        "isMandatory": false
-      },
-      {
-        "sn": 10,
-        "title": "Writing Reports",
-        "status": "MISSING",
-        "date": "-",
-        "isMandatory": true
-      },
-      {
-        "sn": 11,
-        "title": "Search or Inspection",
-        "status": "Completed",
-        "date": "Sep 09, 2026",
-        "isMandatory": true
-      },
-      {
-        "sn": 12,
-        "title": "Seizure and Power of Arrest",
-        "status": "MISSING",
-        "date": "-",
-        "isMandatory": true
-      },
-      {
-        "sn": 13,
-        "title": "Traffic Control",
-        "status": "Completed",
-        "date": "Sep 09, 2026",
-        "isMandatory": true
-      },
-      {
-        "sn": 14,
-        "title": "Protecting a Crime Scene",
-        "status": "Completed",
-        "date": "Jul 14, 2026",
-        "isMandatory": true
-      },
-      {
-        "sn": 15,
-        "title": "Radio and Telephone Ethics",
-        "status": "Completed",
-        "date": "Jul 14, 2026",
-        "isMandatory": true
-      },
-      {
-        "sn": 16,
-        "title": "Security Sense & Body Language",
-        "status": "MISSING",
-        "date": "-",
         "isMandatory": true
       }
     ]
