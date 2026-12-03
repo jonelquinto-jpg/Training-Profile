@@ -1978,7 +1978,7 @@
         "sn": 16,
         "title": "Security Sense & Body Language",
         "status": "Completed",
-        "date": "Dec 30, 1899",
+        "date": "Nov 30, 2026",
         "isMandatory": true
       }
     ]
@@ -2369,7 +2369,7 @@
         "sn": 1,
         "title": "Basic Principles of Security",
         "status": "Completed",
-        "date": "Dec 30, 1899",
+        "date": "Nov 13, 2026",
         "isMandatory": true
       },
       {
@@ -11412,10 +11412,10 @@
     "name": "NASER MOHAMMED HADI ALQAHTANI",
     "position": "SECURITY GUARD",
     "project": "KAFD Camp - Riyadh",
-    "completedCount": 11,
-    "missingCount": 2,
+    "completedCount": 12,
+    "missingCount": 1,
     "totalMandatory": 12,
-    "complianceRate": 83,
+    "complianceRate": 92,
     "courses": [
       {
         "sn": 1,
@@ -11525,8 +11525,8 @@
       {
         "sn": 16,
         "title": "Security Sense & Body Language",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Nov 30, 2026",
         "isMandatory": true
       }
     ]
@@ -31500,10 +31500,10 @@
     "name": "ABDULHAMID SAWAB MAKHLF ALENZI",
     "position": "SECURITY GUARD",
     "project": "KAFD Camp - Riyadh",
-    "completedCount": 12,
-    "missingCount": 2,
+    "completedCount": 13,
+    "missingCount": 1,
     "totalMandatory": 12,
-    "complianceRate": 83,
+    "complianceRate": 92,
     "courses": [
       {
         "sn": 1,
@@ -31613,8 +31613,8 @@
       {
         "sn": 16,
         "title": "Security Sense & Body Language",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Nov 30, 2026",
         "isMandatory": true
       }
     ]
@@ -47372,16 +47372,16 @@
     "name": "KHALID MAHAL MOHAMMED ALBAQAMI",
     "position": "SECURITY GUARD",
     "project": "KSP CP6-Common Indirect Costs",
-    "completedCount": 9,
-    "missingCount": 4,
+    "completedCount": 10,
+    "missingCount": 3,
     "totalMandatory": 12,
-    "complianceRate": 67,
+    "complianceRate": 75,
     "courses": [
       {
         "sn": 1,
         "title": "Basic Principles of Security",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Nov 13, 2026",
         "isMandatory": true
       },
       {
@@ -47620,10 +47620,10 @@
     "name": "RASHED FAISAL KHASMAN ALBAQAMI",
     "position": "SECURITY GUARD",
     "project": "Qurain Culture Dist-Secondment",
-    "completedCount": 10,
-    "missingCount": 3,
+    "completedCount": 11,
+    "missingCount": 2,
     "totalMandatory": 12,
-    "complianceRate": 75,
+    "complianceRate": 83,
     "courses": [
       {
         "sn": 1,
@@ -47733,8 +47733,8 @@
       {
         "sn": 16,
         "title": "Security Sense & Body Language",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Nov 29, 2026",
         "isMandatory": true
       }
     ]
@@ -58541,7 +58541,7 @@
         "sn": 1,
         "title": "Basic Principles of Security",
         "status": "Completed",
-        "date": "Dec 30, 1899",
+        "date": "Nov 13, 2026",
         "isMandatory": true
       },
       {
@@ -70197,7 +70197,7 @@
         "sn": 1,
         "title": "Basic Principles of Security",
         "status": "Completed",
-        "date": "Dec 30, 1899",
+        "date": "Nov 13, 2026",
         "isMandatory": true
       },
       {
@@ -70684,10 +70684,10 @@
     "name": "MOHAMMED ABDULLAH ABDULALHADI ALQAHTANI",
     "position": "SECURITY GUARD",
     "project": "DGII - Infrastructure Package",
-    "completedCount": 11,
-    "missingCount": 3,
+    "completedCount": 12,
+    "missingCount": 2,
     "totalMandatory": 12,
-    "complianceRate": 75,
+    "complianceRate": 83,
     "courses": [
       {
         "sn": 1,
@@ -70797,8 +70797,8 @@
       {
         "sn": 16,
         "title": "Security Sense & Body Language",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Nov 30, 2026",
         "isMandatory": true
       }
     ]
@@ -70941,7 +70941,7 @@
         "sn": 1,
         "title": "Basic Principles of Security",
         "status": "Completed",
-        "date": "Dec 30, 1899",
+        "date": "Nov 13, 2026",
         "isMandatory": true
       },
       {
@@ -71437,7 +71437,7 @@
         "sn": 1,
         "title": "Basic Principles of Security",
         "status": "Completed",
-        "date": "Dec 30, 1899",
+        "date": "Nov 13, 2026",
         "isMandatory": true
       },
       {
@@ -72668,16 +72668,16 @@
     "name": "AHMED NAYIF ABDULLAH ALSHAMMARI",
     "position": "SECURITY GUARD",
     "project": "KSP CP6-Common Indirect Costs",
-    "completedCount": 7,
-    "missingCount": 6,
+    "completedCount": 8,
+    "missingCount": 5,
     "totalMandatory": 12,
-    "complianceRate": 50,
+    "complianceRate": 58,
     "courses": [
       {
         "sn": 1,
         "title": "Basic Principles of Security",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Nov 13, 2026",
         "isMandatory": true
       },
       {
@@ -73297,7 +73297,7 @@
         "sn": 1,
         "title": "Basic Principles of Security",
         "status": "Completed",
-        "date": "Dec 30, 1899",
+        "date": "Nov 13, 2026",
         "isMandatory": true
       },
       {
@@ -75405,7 +75405,7 @@
         "sn": 1,
         "title": "Basic Principles of Security",
         "status": "Completed",
-        "date": "Dec 30, 1899",
+        "date": "Nov 13, 2026",
         "isMandatory": true
       },
       {
@@ -79612,10 +79612,10 @@
     "name": "ABDULRAHMAN KHALID SALIMAN ALFAIFI",
     "position": "SECURITY GUARD",
     "project": "Nesma Riyadh Central Camp1",
-    "completedCount": 12,
-    "missingCount": 2,
+    "completedCount": 13,
+    "missingCount": 1,
     "totalMandatory": 12,
-    "complianceRate": 83,
+    "complianceRate": 92,
     "courses": [
       {
         "sn": 1,
@@ -79725,8 +79725,8 @@
       {
         "sn": 16,
         "title": "Security Sense & Body Language",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Nov 30, 2026",
         "isMandatory": true
       }
     ]
@@ -80241,7 +80241,7 @@
         "sn": 1,
         "title": "Basic Principles of Security",
         "status": "Completed",
-        "date": "Dec 30, 1899",
+        "date": "Nov 13, 2026",
         "isMandatory": true
       },
       {
@@ -82464,10 +82464,10 @@
     "name": "ABDULLAH SAEED MOHAMMED ALKAHTANI",
     "position": "SECURITY GUARD",
     "project": "Qurain Culture Dist-Secondment",
-    "completedCount": 9,
-    "missingCount": 4,
+    "completedCount": 10,
+    "missingCount": 3,
     "totalMandatory": 12,
-    "complianceRate": 67,
+    "complianceRate": 75,
     "courses": [
       {
         "sn": 1,
@@ -82577,8 +82577,8 @@
       {
         "sn": 16,
         "title": "Security Sense & Body Language",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Nov 29, 2026",
         "isMandatory": true
       }
     ]
@@ -85201,7 +85201,7 @@
         "sn": 1,
         "title": "Basic Principles of Security",
         "status": "Completed",
-        "date": "Dec 30, 1899",
+        "date": "Nov 13, 2026",
         "isMandatory": true
       },
       {
@@ -87557,7 +87557,7 @@
         "sn": 1,
         "title": "Basic Principles of Security",
         "status": "Completed",
-        "date": "Dec 30, 1899",
+        "date": "Nov 13, 2026",
         "isMandatory": true
       },
       {
@@ -89284,16 +89284,16 @@
     "name": "ABDULAZIZ ALI FUREEH ALSULAYMI",
     "position": "SECURITY GUARD",
     "project": "KSP CP6-Common Indirect Costs",
-    "completedCount": 5,
-    "missingCount": 8,
+    "completedCount": 6,
+    "missingCount": 7,
     "totalMandatory": 12,
-    "complianceRate": 33,
+    "complianceRate": 42,
     "courses": [
       {
         "sn": 1,
         "title": "Basic Principles of Security",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Nov 13, 2026",
         "isMandatory": true
       },
       {
@@ -89541,7 +89541,7 @@
         "sn": 1,
         "title": "Basic Principles of Security",
         "status": "Completed",
-        "date": "Dec 30, 1899",
+        "date": "Nov 13, 2026",
         "isMandatory": true
       },
       {
@@ -91897,7 +91897,7 @@
         "sn": 1,
         "title": "Basic Principles of Security",
         "status": "Completed",
-        "date": "Dec 30, 1899",
+        "date": "Nov 13, 2026",
         "isMandatory": true
       },
       {
@@ -92260,10 +92260,10 @@
     "name": "SAAD ALI HUSSAIN ALMOUSA",
     "position": "SECURITY GUARD",
     "project": "Nesma Riyadh Central Camp1",
-    "completedCount": 11,
-    "missingCount": 2,
+    "completedCount": 12,
+    "missingCount": 1,
     "totalMandatory": 12,
-    "complianceRate": 83,
+    "complianceRate": 92,
     "courses": [
       {
         "sn": 1,
@@ -92373,8 +92373,8 @@
       {
         "sn": 16,
         "title": "Security Sense & Body Language",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Nov 30, 2026",
         "isMandatory": true
       }
     ]
@@ -93633,7 +93633,7 @@
         "sn": 1,
         "title": "Basic Principles of Security",
         "status": "Completed",
-        "date": "Dec 30, 1899",
+        "date": "Nov 13, 2026",
         "isMandatory": true
       },
       {
@@ -95121,7 +95121,7 @@
         "sn": 1,
         "title": "Basic Principles of Security",
         "status": "Completed",
-        "date": "Dec 30, 1899",
+        "date": "Nov 13, 2026",
         "isMandatory": true
       },
       {
@@ -98965,7 +98965,7 @@
         "sn": 1,
         "title": "Basic Principles of Security",
         "status": "Completed",
-        "date": "Dec 30, 1899",
+        "date": "Nov 13, 2026",
         "isMandatory": true
       },
       {
