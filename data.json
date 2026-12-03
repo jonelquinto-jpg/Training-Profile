@@ -5584,10 +5584,10 @@
     "name": "SALEH MOHAMMED ALZAHRANI",
     "position": "SHIFT SECURITY SUPERVISOR",
     "project": "MGS3 Package 10/14 Secondment",
-    "completedCount": 10,
-    "missingCount": 6,
+    "completedCount": 11,
+    "missingCount": 5,
     "totalMandatory": 15,
-    "complianceRate": 60,
+    "complianceRate": 67,
     "courses": [
       {
         "sn": 1,
@@ -5599,8 +5599,8 @@
       {
         "sn": 2,
         "title": "Effective Communication",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Nov 26, 2026",
         "isMandatory": true
       },
       {
@@ -6452,10 +6452,10 @@
     "name": "OMAR MOHAMMED HASSAN HEBAH",
     "position": "SECURITY GUARD",
     "project": "MGS3 Package 10/14 Secondment",
-    "completedCount": 11,
-    "missingCount": 3,
+    "completedCount": 12,
+    "missingCount": 2,
     "totalMandatory": 12,
-    "complianceRate": 75,
+    "complianceRate": 83,
     "courses": [
       {
         "sn": 1,
@@ -6467,8 +6467,8 @@
       {
         "sn": 2,
         "title": "Effective Communication",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Nov 26, 2026",
         "isMandatory": true
       },
       {
@@ -6824,10 +6824,10 @@
     "name": "MOHAMMED AWAD ALQURASHI",
     "position": "SHIFT SECURITY SUPERVISOR",
     "project": "MGS3 Package 10/14 Secondment",
-    "completedCount": 15,
-    "missingCount": 1,
+    "completedCount": 16,
+    "missingCount": 0,
     "totalMandatory": 15,
-    "complianceRate": 93,
+    "complianceRate": 100,
     "courses": [
       {
         "sn": 1,
@@ -6839,8 +6839,8 @@
       {
         "sn": 2,
         "title": "Effective Communication",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Nov 26, 2026",
         "isMandatory": true
       },
       {
@@ -8312,10 +8312,10 @@
     "name": "MOTLAQ ZARIA ABDULGHANI ALQURASHI",
     "position": "SECURITY GUARD",
     "project": "MGS3 Package 10/14 Secondment",
-    "completedCount": 13,
-    "missingCount": 1,
+    "completedCount": 14,
+    "missingCount": 0,
     "totalMandatory": 12,
-    "complianceRate": 92,
+    "complianceRate": 100,
     "courses": [
       {
         "sn": 1,
@@ -8327,8 +8327,8 @@
       {
         "sn": 2,
         "title": "Effective Communication",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Nov 26, 2026",
         "isMandatory": true
       },
       {
@@ -9800,10 +9800,10 @@
     "name": "NAWAF SALEM MAQBUL ALJAHDALI",
     "position": "SECURITY GUARD",
     "project": "Shumayssi Camp - Makkah",
-    "completedCount": 13,
-    "missingCount": 1,
+    "completedCount": 14,
+    "missingCount": 0,
     "totalMandatory": 12,
-    "complianceRate": 92,
+    "complianceRate": 100,
     "courses": [
       {
         "sn": 1,
@@ -9815,8 +9815,8 @@
       {
         "sn": 2,
         "title": "Effective Communication",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Nov 26, 2026",
         "isMandatory": true
       },
       {
@@ -10188,7 +10188,7 @@
         "sn": 2,
         "title": "Effective Communication",
         "status": "Completed",
-        "date": "Jun 13, 2026",
+        "date": "Nov 26, 2026",
         "isMandatory": true
       },
       {
@@ -11056,7 +11056,7 @@
         "sn": 2,
         "title": "Effective Communication",
         "status": "Completed",
-        "date": "Jul 05, 2026",
+        "date": "Nov 26, 2026",
         "isMandatory": true
       },
       {
@@ -11288,10 +11288,10 @@
     "name": "RABEA HAMED MOHAMMED ALMOWALED",
     "position": "SECURITY GUARD",
     "project": "Shumayssi Camp - Makkah",
-    "completedCount": 13,
-    "missingCount": 1,
+    "completedCount": 14,
+    "missingCount": 0,
     "totalMandatory": 12,
-    "complianceRate": 92,
+    "complianceRate": 100,
     "courses": [
       {
         "sn": 1,
@@ -11303,8 +11303,8 @@
       {
         "sn": 2,
         "title": "Effective Communication",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Nov 26, 2026",
         "isMandatory": true
       },
       {
@@ -14264,10 +14264,10 @@
     "name": "RIZK MURAYZEY HAMED ALSUBHI",
     "position": "SECURITY GUARD",
     "project": "MGS3 Package 10/14 Secondment",
-    "completedCount": 7,
-    "missingCount": 6,
+    "completedCount": 8,
+    "missingCount": 5,
     "totalMandatory": 12,
-    "complianceRate": 50,
+    "complianceRate": 58,
     "courses": [
       {
         "sn": 1,
@@ -14279,8 +14279,8 @@
       {
         "sn": 2,
         "title": "Effective Communication",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Nov 26, 2026",
         "isMandatory": true
       },
       {
@@ -14760,10 +14760,10 @@
     "name": "KHALED MAHMOUD MOHAMMED FALLATAH",
     "position": "SHIFT SECURITY SUPERVISOR",
     "project": "Shumayssi Camp - Makkah",
-    "completedCount": 15,
-    "missingCount": 1,
+    "completedCount": 16,
+    "missingCount": 0,
     "totalMandatory": 15,
-    "complianceRate": 93,
+    "complianceRate": 100,
     "courses": [
       {
         "sn": 1,
@@ -14775,8 +14775,8 @@
       {
         "sn": 2,
         "title": "Effective Communication",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Nov 26, 2026",
         "isMandatory": true
       },
       {
@@ -15008,10 +15008,10 @@
     "name": "IBRAHIM ALI ABDU HARBOSH",
     "position": "SECURITY GUARD",
     "project": "MGS3 Package 10/14 Secondment",
-    "completedCount": 10,
-    "missingCount": 4,
+    "completedCount": 11,
+    "missingCount": 3,
     "totalMandatory": 12,
-    "complianceRate": 67,
+    "complianceRate": 75,
     "courses": [
       {
         "sn": 1,
@@ -15023,8 +15023,8 @@
       {
         "sn": 2,
         "title": "Effective Communication",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Nov 26, 2026",
         "isMandatory": true
       },
       {
@@ -15256,10 +15256,10 @@
     "name": "NABIL SAEED ABDULRASHID EMAM",
     "position": "SECURITY GUARD",
     "project": "MGS3 Package 10/14 Secondment",
-    "completedCount": 10,
-    "missingCount": 4,
+    "completedCount": 11,
+    "missingCount": 3,
     "totalMandatory": 12,
-    "complianceRate": 67,
+    "complianceRate": 75,
     "courses": [
       {
         "sn": 1,
@@ -15271,8 +15271,8 @@
       {
         "sn": 2,
         "title": "Effective Communication",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Nov 26, 2026",
         "isMandatory": true
       },
       {
@@ -16000,10 +16000,10 @@
     "name": "ABDULRAHIM MOHAMMED F YOUSEF",
     "position": "SECURITY GUARD",
     "project": "Shumayssi Camp - Makkah",
-    "completedCount": 10,
-    "missingCount": 4,
+    "completedCount": 11,
+    "missingCount": 3,
     "totalMandatory": 12,
-    "complianceRate": 67,
+    "complianceRate": 75,
     "courses": [
       {
         "sn": 1,
@@ -16015,8 +16015,8 @@
       {
         "sn": 2,
         "title": "Effective Communication",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Nov 26, 2026",
         "isMandatory": true
       },
       {
@@ -16992,10 +16992,10 @@
     "name": "SUAD ALI MOHAMMED MADKHALI",
     "position": "SECURITY GUARD",
     "project": "MGS3 Package 10/14 Secondment",
-    "completedCount": 9,
-    "missingCount": 5,
+    "completedCount": 10,
+    "missingCount": 4,
     "totalMandatory": 12,
-    "complianceRate": 58,
+    "complianceRate": 67,
     "courses": [
       {
         "sn": 1,
@@ -17007,8 +17007,8 @@
       {
         "sn": 2,
         "title": "Effective Communication",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Nov 26, 2026",
         "isMandatory": true
       },
       {
@@ -22324,10 +22324,10 @@
     "name": "ABDULAZIZ MUBARAK AL ZAHRANI",
     "position": "SECURITY GUARD",
     "project": "MGS3 Package 10/14 Secondment",
-    "completedCount": 11,
-    "missingCount": 3,
+    "completedCount": 12,
+    "missingCount": 2,
     "totalMandatory": 12,
-    "complianceRate": 75,
+    "complianceRate": 83,
     "courses": [
       {
         "sn": 1,
@@ -22339,8 +22339,8 @@
       {
         "sn": 2,
         "title": "Effective Communication",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Nov 26, 2026",
         "isMandatory": true
       },
       {
@@ -22820,10 +22820,10 @@
     "name": "ALI IBRAHIM AL MASOUDI",
     "position": "SHIFT SECURITY SUPERVISOR",
     "project": "MGS3 Package 10/14 Secondment",
-    "completedCount": 12,
-    "missingCount": 4,
+    "completedCount": 13,
+    "missingCount": 3,
     "totalMandatory": 15,
-    "complianceRate": 73,
+    "complianceRate": 80,
     "courses": [
       {
         "sn": 1,
@@ -22835,8 +22835,8 @@
       {
         "sn": 2,
         "title": "Effective Communication",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Nov 26, 2026",
         "isMandatory": true
       },
       {
@@ -23812,10 +23812,10 @@
     "name": "ALI ATTIEH MAEANAF ALFAHMI",
     "position": "SECURITY GUARD",
     "project": "MASAR - DEDICATED TO MAKKAH",
-    "completedCount": 11,
-    "missingCount": 3,
+    "completedCount": 12,
+    "missingCount": 2,
     "totalMandatory": 12,
-    "complianceRate": 75,
+    "complianceRate": 83,
     "courses": [
       {
         "sn": 1,
@@ -23827,8 +23827,8 @@
       {
         "sn": 2,
         "title": "Effective Communication",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Nov 26, 2026",
         "isMandatory": true
       },
       {
@@ -25548,10 +25548,10 @@
     "name": "MANSOUR SUWAYLIM ALHEWAITY",
     "position": "SECURITY GUARD",
     "project": "MGS3 Package 10/14 Secondment",
-    "completedCount": 9,
-    "missingCount": 4,
+    "completedCount": 10,
+    "missingCount": 3,
     "totalMandatory": 12,
-    "complianceRate": 67,
+    "complianceRate": 75,
     "courses": [
       {
         "sn": 1,
@@ -25563,8 +25563,8 @@
       {
         "sn": 2,
         "title": "Effective Communication",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Nov 26, 2026",
         "isMandatory": true
       },
       {
@@ -26416,10 +26416,10 @@
     "name": "SAMI HASSAN ALSHARIF",
     "position": "SECURITY GUARD",
     "project": "MGS3 Package 10/14 Secondment",
-    "completedCount": 7,
-    "missingCount": 6,
+    "completedCount": 8,
+    "missingCount": 5,
     "totalMandatory": 12,
-    "complianceRate": 50,
+    "complianceRate": 58,
     "courses": [
       {
         "sn": 1,
@@ -26431,8 +26431,8 @@
       {
         "sn": 2,
         "title": "Effective Communication",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Nov 26, 2026",
         "isMandatory": true
       },
       {
@@ -42180,7 +42180,7 @@
         "sn": 2,
         "title": "Effective Communication",
         "status": "Completed",
-        "date": "Jun 10, 2026",
+        "date": "Nov 26, 2026",
         "isMandatory": true
       },
       {
@@ -43544,7 +43544,7 @@
         "sn": 2,
         "title": "Effective Communication",
         "status": "Completed",
-        "date": "Jul 11, 2026",
+        "date": "Nov 26, 2026",
         "isMandatory": true
       },
       {
@@ -43652,10 +43652,10 @@
     "name": "ABDULRAHMAN HILAL ASEFF ALOTAIBI",
     "position": "SECURITY GUARD",
     "project": "MGS3 Package 10/14 Secondment",
-    "completedCount": 9,
-    "missingCount": 5,
+    "completedCount": 10,
+    "missingCount": 4,
     "totalMandatory": 12,
-    "complianceRate": 58,
+    "complianceRate": 67,
     "courses": [
       {
         "sn": 1,
@@ -43667,8 +43667,8 @@
       {
         "sn": 2,
         "title": "Effective Communication",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Nov 26, 2026",
         "isMandatory": true
       },
       {
@@ -47000,10 +47000,10 @@
     "name": "SALIM SULAIMAN AWAD LHOWAITI",
     "position": "SECURITY GUARD",
     "project": "MGS3 Package 10/14 Secondment",
-    "completedCount": 6,
-    "missingCount": 7,
+    "completedCount": 7,
+    "missingCount": 6,
     "totalMandatory": 12,
-    "complianceRate": 42,
+    "complianceRate": 50,
     "courses": [
       {
         "sn": 1,
@@ -47015,8 +47015,8 @@
       {
         "sn": 2,
         "title": "Effective Communication",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Nov 26, 2026",
         "isMandatory": true
       },
       {
@@ -53076,10 +53076,10 @@
     "name": "SAIF MOHAMMAD HUSSAIN DAGHRIR",
     "position": "SECURITY GUARD",
     "project": "MGS3 Package 10/14 Secondment",
-    "completedCount": 7,
-    "missingCount": 6,
+    "completedCount": 8,
+    "missingCount": 5,
     "totalMandatory": 12,
-    "complianceRate": 50,
+    "complianceRate": 58,
     "courses": [
       {
         "sn": 1,
@@ -53091,8 +53091,8 @@
       {
         "sn": 2,
         "title": "Effective Communication",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Nov 26, 2026",
         "isMandatory": true
       },
       {
@@ -55928,10 +55928,10 @@
     "name": "FAHAD ESSA MAZRAQ ALMUTAIRI",
     "position": "SECURITY GUARD",
     "project": "Shumayssi Camp - Makkah",
-    "completedCount": 13,
-    "missingCount": 1,
+    "completedCount": 14,
+    "missingCount": 0,
     "totalMandatory": 12,
-    "complianceRate": 92,
+    "complianceRate": 100,
     "courses": [
       {
         "sn": 1,
@@ -55943,8 +55943,8 @@
       {
         "sn": 2,
         "title": "Effective Communication",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Nov 26, 2026",
         "isMandatory": true
       },
       {
@@ -62624,10 +62624,10 @@
     "name": "NASHI OWAID HADEED ALZULAMI",
     "position": "SECURITY GUARD",
     "project": "MGS3 Package 10/14 Secondment",
-    "completedCount": 7,
-    "missingCount": 7,
+    "completedCount": 8,
+    "missingCount": 6,
     "totalMandatory": 12,
-    "complianceRate": 42,
+    "complianceRate": 50,
     "courses": [
       {
         "sn": 1,
@@ -62639,8 +62639,8 @@
       {
         "sn": 2,
         "title": "Effective Communication",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Nov 26, 2026",
         "isMandatory": true
       },
       {
@@ -66716,10 +66716,10 @@
     "name": "ZAYED SALAMAH SHAEN ALOMIRI",
     "position": "SECURITY GUARD",
     "project": "MGS3 Package 10/14 Secondment",
-    "completedCount": 8,
-    "missingCount": 6,
+    "completedCount": 9,
+    "missingCount": 5,
     "totalMandatory": 12,
-    "complianceRate": 50,
+    "complianceRate": 58,
     "courses": [
       {
         "sn": 1,
@@ -66731,8 +66731,8 @@
       {
         "sn": 2,
         "title": "Effective Communication",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Nov 26, 2026",
         "isMandatory": true
       },
       {
@@ -73056,7 +73056,7 @@
         "sn": 2,
         "title": "Effective Communication",
         "status": "Completed",
-        "date": "Jul 04, 2026",
+        "date": "Nov 26, 2026",
         "isMandatory": true
       },
       {
@@ -73180,7 +73180,7 @@
         "sn": 2,
         "title": "Effective Communication",
         "status": "Completed",
-        "date": "Jul 04, 2026",
+        "date": "Nov 26, 2026",
         "isMandatory": true
       },
       {
@@ -78264,7 +78264,7 @@
         "sn": 2,
         "title": "Effective Communication",
         "status": "Completed",
-        "date": "Jun 13, 2026",
+        "date": "Nov 26, 2026",
         "isMandatory": true
       },
       {
@@ -86308,10 +86308,10 @@
     "name": "YAHYA HASSAN AHMED KHASHURI",
     "position": "SECURITY GUARD",
     "project": "MGS3 Package 10/14 Secondment",
-    "completedCount": 11,
-    "missingCount": 3,
+    "completedCount": 12,
+    "missingCount": 2,
     "totalMandatory": 12,
-    "complianceRate": 75,
+    "complianceRate": 83,
     "courses": [
       {
         "sn": 1,
@@ -86323,8 +86323,8 @@
       {
         "sn": 2,
         "title": "Effective Communication",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Nov 26, 2026",
         "isMandatory": true
       },
       {
@@ -90152,10 +90152,10 @@
     "name": "MOHAMMED ALI MOHAMMED ALASIRI",
     "position": "SECURITY GUARD",
     "project": "MGS3 Package 10/14 Secondment",
-    "completedCount": 9,
-    "missingCount": 5,
+    "completedCount": 10,
+    "missingCount": 4,
     "totalMandatory": 12,
-    "complianceRate": 58,
+    "complianceRate": 67,
     "courses": [
       {
         "sn": 1,
@@ -90167,8 +90167,8 @@
       {
         "sn": 2,
         "title": "Effective Communication",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Nov 26, 2026",
         "isMandatory": true
       },
       {
@@ -96228,10 +96228,10 @@
     "name": "MESHARI MOHAMMED KHLEWI ALSUWAT",
     "position": "SECURITY GUARD",
     "project": "MGS3 Package 10/14 Secondment",
-    "completedCount": 8,
-    "missingCount": 6,
+    "completedCount": 9,
+    "missingCount": 5,
     "totalMandatory": 12,
-    "complianceRate": 50,
+    "complianceRate": 58,
     "courses": [
       {
         "sn": 1,
@@ -96243,8 +96243,8 @@
       {
         "sn": 2,
         "title": "Effective Communication",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Nov 26, 2026",
         "isMandatory": true
       },
       {
@@ -97112,7 +97112,7 @@
         "sn": 2,
         "title": "Effective Communication",
         "status": "Completed",
-        "date": "Jun 10, 2026",
+        "date": "Nov 26, 2026",
         "isMandatory": true
       },
       {
