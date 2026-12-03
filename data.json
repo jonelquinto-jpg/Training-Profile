@@ -60640,10 +60640,10 @@
     "name": "SAUAD IBRAHEM HAMAD ALGRER",
     "position": "SECURITY GUARD",
     "project": "KAEC IV Phase 2.2 & 2.3 Infras",
-    "completedCount": 12,
-    "missingCount": 2,
+    "completedCount": 13,
+    "missingCount": 1,
     "totalMandatory": 12,
-    "complianceRate": 83,
+    "complianceRate": 92,
     "courses": [
       {
         "sn": 1,
@@ -60655,8 +60655,8 @@
       {
         "sn": 2,
         "title": "Effective Communication",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Nov 26, 2026",
         "isMandatory": true
       },
       {
@@ -87920,10 +87920,10 @@
     "name": "YOUSEF MUTIQ SALIMAN ALAMRANI",
     "position": "SECURITY GUARD",
     "project": "MGS3 Package 10/14 Secondment",
-    "completedCount": 2,
-    "missingCount": 11,
+    "completedCount": 3,
+    "missingCount": 10,
     "totalMandatory": 12,
-    "complianceRate": 8,
+    "complianceRate": 17,
     "courses": [
       {
         "sn": 1,
@@ -87935,8 +87935,8 @@
       {
         "sn": 2,
         "title": "Effective Communication",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Nov 25, 2026",
         "isMandatory": true
       },
       {
