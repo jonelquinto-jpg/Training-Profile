@@ -27775,130 +27775,6 @@
       }
     ]
   },
-  "74438": {
-    "empId": "74438",
-    "name": "ABDULLAH NASSER ABDULLAH ALEID",
-    "position": "SECURITY GUARD",
-    "project": "OMPP2- SA4",
-    "completedCount": 9,
-    "missingCount": 3,
-    "totalMandatory": 12,
-    "complianceRate": 75,
-    "courses": [
-      {
-        "sn": 1,
-        "title": "Basic Principles of Security",
-        "status": "MISSING",
-        "date": "-",
-        "isMandatory": true
-      },
-      {
-        "sn": 2,
-        "title": "Effective Communication",
-        "status": "Completed",
-        "date": "Jun 14, 2026",
-        "isMandatory": true
-      },
-      {
-        "sn": 3,
-        "title": "Customer Services",
-        "status": "Completed",
-        "date": "Jun 14, 2026",
-        "isMandatory": true
-      },
-      {
-        "sn": 4,
-        "title": "Crowd Controls",
-        "status": "Optional / N/A",
-        "date": "-",
-        "isMandatory": false
-      },
-      {
-        "sn": 5,
-        "title": "Gate Duties",
-        "status": "Optional / N/A",
-        "date": "-",
-        "isMandatory": false
-      },
-      {
-        "sn": 6,
-        "title": "Patrolling / Security Supervision",
-        "status": "Completed",
-        "date": "Nov 16, 2026",
-        "isMandatory": true
-      },
-      {
-        "sn": 7,
-        "title": "Alarm Systems",
-        "status": "MISSING",
-        "date": "-",
-        "isMandatory": true
-      },
-      {
-        "sn": 8,
-        "title": "Response to Emergencies",
-        "status": "Optional / N/A",
-        "date": "-",
-        "isMandatory": false
-      },
-      {
-        "sn": 9,
-        "title": "Fire Extinguishers / Fire-fighting",
-        "status": "Optional / N/A",
-        "date": "-",
-        "isMandatory": false
-      },
-      {
-        "sn": 10,
-        "title": "Writing Reports",
-        "status": "MISSING",
-        "date": "-",
-        "isMandatory": true
-      },
-      {
-        "sn": 11,
-        "title": "Search or Inspection",
-        "status": "Completed",
-        "date": "Jun 14, 2026",
-        "isMandatory": true
-      },
-      {
-        "sn": 12,
-        "title": "Seizure and Power of Arrest",
-        "status": "Completed",
-        "date": "Feb 07, 2026",
-        "isMandatory": true
-      },
-      {
-        "sn": 13,
-        "title": "Traffic Control",
-        "status": "Completed",
-        "date": "Feb 07, 2026",
-        "isMandatory": true
-      },
-      {
-        "sn": 14,
-        "title": "Protecting a Crime Scene",
-        "status": "Completed",
-        "date": "Oct 21, 2026",
-        "isMandatory": true
-      },
-      {
-        "sn": 15,
-        "title": "Radio and Telephone Ethics",
-        "status": "Completed",
-        "date": "Oct 21, 2026",
-        "isMandatory": true
-      },
-      {
-        "sn": 16,
-        "title": "Security Sense & Body Language",
-        "status": "Completed",
-        "date": "Nov 04, 2026",
-        "isMandatory": true
-      }
-    ]
-  },
   "74439": {
     "empId": "74439",
     "name": "AQEEL NAJI TAHER ALHIDAN",
@@ -29160,7 +29036,7 @@
         "sn": 2,
         "title": "Effective Communication",
         "status": "Completed",
-        "date": "Nov 25, 2026",
+        "date": "Dec 06, 2026",
         "isMandatory": true
       },
       {
@@ -34475,7 +34351,7 @@
     "empId": "75243",
     "name": "AHMED NASSER MOHAMMED ALJAZIRI",
     "position": "SECURITY GUARD",
-    "project": "OMPP2- SA4",
+    "project": "OMPP2- SA1",
     "completedCount": 6,
     "missingCount": 8,
     "totalMandatory": 12,
@@ -45884,10 +45760,10 @@
     "name": "DAIFALLAH SALAMA SALMAN ALHOWAITI",
     "position": "SECURITY GUARD",
     "project": "SINDAHLAVILLAGE WO22-ASSETS1&2",
-    "completedCount": 10,
-    "missingCount": 3,
+    "completedCount": 11,
+    "missingCount": 2,
     "totalMandatory": 12,
-    "complianceRate": 75,
+    "complianceRate": 83,
     "courses": [
       {
         "sn": 1,
@@ -45899,8 +45775,8 @@
       {
         "sn": 2,
         "title": "Effective Communication",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Dec 06, 2026",
         "isMandatory": true
       },
       {
@@ -46007,7 +45883,7 @@
     "empId": "76672",
     "name": "MOHAMMED KHALIL IBRAHIM ALAWWAS",
     "position": "SECURITY GUARD",
-    "project": "OMPP2- SA4",
+    "project": "OMPP2- SA2",
     "completedCount": 7,
     "missingCount": 7,
     "totalMandatory": 12,
@@ -65351,7 +65227,7 @@
     "empId": "160015",
     "name": "ABDULRAHMAN AYIDH ABDULRAHMAN BINATEEQ",
     "position": "SECURITY GUARD",
-    "project": "OMPP2- SA4",
+    "project": "OMPP2- SA1",
     "completedCount": 2,
     "missingCount": 11,
     "totalMandatory": 12,
@@ -85687,7 +85563,7 @@
     "empId": "161044",
     "name": "ABDULLAH MOUSA IBRAHIM ALALYANI",
     "position": "SECURITY GUARD",
-    "project": "Lower Plateau Site Preparation",
+    "project": "PMBS-P3 East Stand Superstruct",
     "completedCount": 9,
     "missingCount": 4,
     "totalMandatory": 12,
@@ -85812,10 +85688,10 @@
     "name": "ABDULAZIZ IBRAHIM NAHADH ALBALAWI",
     "position": "SITE SECURITY SUPERVISOR",
     "project": "SINDAHLAVILLAGE WO22-ASSETS1&2",
-    "completedCount": 14,
-    "missingCount": 2,
+    "completedCount": 15,
+    "missingCount": 1,
     "totalMandatory": 16,
-    "complianceRate": 88,
+    "complianceRate": 94,
     "courses": [
       {
         "sn": 1,
@@ -85834,8 +85710,8 @@
       {
         "sn": 3,
         "title": "Customer Services",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Dec 01, 2026",
         "isMandatory": true
       },
       {
@@ -88416,10 +88292,10 @@
     "name": "ABDULLAH MORAYA FAHED ALJILDAH",
     "position": "SECURITY GUARD",
     "project": "SINDAHLAVILLAGE WO22-ASSETS1&2",
-    "completedCount": 12,
-    "missingCount": 2,
+    "completedCount": 13,
+    "missingCount": 1,
     "totalMandatory": 12,
-    "complianceRate": 83,
+    "complianceRate": 92,
     "courses": [
       {
         "sn": 1,
@@ -88431,8 +88307,8 @@
       {
         "sn": 2,
         "title": "Effective Communication",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Dec 06, 2026",
         "isMandatory": true
       },
       {
