@@ -144,7 +144,7 @@
         "sn": 2,
         "title": "Effective Communication",
         "status": "Completed",
-        "date": "Jun 07, 2026",
+        "date": "Dec 06, 2026",
         "isMandatory": true
       },
       {
@@ -5956,10 +5956,10 @@
     "name": "HASSAN ALI ALQATTAN",
     "position": "SHIFT SECURITY SUPERVISOR",
     "project": "Security",
-    "completedCount": 14,
-    "missingCount": 2,
+    "completedCount": 15,
+    "missingCount": 1,
     "totalMandatory": 15,
-    "complianceRate": 87,
+    "complianceRate": 93,
     "courses": [
       {
         "sn": 1,
@@ -5971,8 +5971,8 @@
       {
         "sn": 2,
         "title": "Effective Communication",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Dec 06, 2026",
         "isMandatory": true
       },
       {
@@ -51216,10 +51216,10 @@
     "name": "BANDER MOHAMMED SROOR ALMWALLED",
     "position": "SHIFT SECURITY SUPERVISOR",
     "project": "Security",
-    "completedCount": 15,
-    "missingCount": 1,
+    "completedCount": 16,
+    "missingCount": 0,
     "totalMandatory": 15,
-    "complianceRate": 93,
+    "complianceRate": 100,
     "courses": [
       {
         "sn": 1,
@@ -51231,8 +51231,8 @@
       {
         "sn": 2,
         "title": "Effective Communication",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Dec 06, 2026",
         "isMandatory": true
       },
       {
@@ -88680,7 +88680,7 @@
         "sn": 2,
         "title": "Effective Communication",
         "status": "Completed",
-        "date": "Nov 18, 2026",
+        "date": "Dec 06, 2026",
         "isMandatory": true
       },
       {
@@ -97484,7 +97484,7 @@
         "sn": 2,
         "title": "Effective Communication",
         "status": "Completed",
-        "date": "Nov 18, 2026",
+        "date": "Dec 06, 2026",
         "isMandatory": true
       },
       {
