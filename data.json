@@ -2411,7 +2411,7 @@
         "sn": 7,
         "title": "Alarm Systems",
         "status": "Completed",
-        "date": "Aug 24, 2026",
+        "date": "Dec 02, 2026",
         "isMandatory": true
       },
       {
@@ -20960,10 +20960,10 @@
     "name": "TURKI SAID AWIDH ALHARBI",
     "position": "SHIFT SECURITY SUPERVISOR",
     "project": "PMBS-P3 East Stand Superstruct",
-    "completedCount": 11,
-    "missingCount": 4,
+    "completedCount": 12,
+    "missingCount": 3,
     "totalMandatory": 15,
-    "complianceRate": 73,
+    "complianceRate": 80,
     "courses": [
       {
         "sn": 1,
@@ -21010,8 +21010,8 @@
       {
         "sn": 7,
         "title": "Alarm Systems",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Dec 02, 2026",
         "isMandatory": true
       },
       {
@@ -45512,10 +45512,10 @@
     "name": "RAKAN MOHAMMED OBAID ALHARBI",
     "position": "SECURITY GUARD",
     "project": "KSP CP6-Common Indirect Costs",
-    "completedCount": 9,
-    "missingCount": 5,
+    "completedCount": 10,
+    "missingCount": 4,
     "totalMandatory": 12,
-    "complianceRate": 58,
+    "complianceRate": 67,
     "courses": [
       {
         "sn": 1,
@@ -45562,8 +45562,8 @@
       {
         "sn": 7,
         "title": "Alarm Systems",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Dec 02, 2026",
         "isMandatory": true
       },
       {
@@ -51836,10 +51836,10 @@
     "name": "KHALID ABDULLAH AQEL ALRESHIDI",
     "position": "SECURITY GUARD",
     "project": "KSP CP6-Common Indirect Costs",
-    "completedCount": 10,
-    "missingCount": 3,
+    "completedCount": 11,
+    "missingCount": 2,
     "totalMandatory": 12,
-    "complianceRate": 75,
+    "complianceRate": 83,
     "courses": [
       {
         "sn": 1,
@@ -51886,8 +51886,8 @@
       {
         "sn": 7,
         "title": "Alarm Systems",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Dec 02, 2026",
         "isMandatory": true
       },
       {
@@ -52456,10 +52456,10 @@
     "name": "MAJED FUDHAYL ASHAWI ALANAZI",
     "position": "SECURITY GUARD",
     "project": "CONSTWESTRENRINGRDGYRATORY&TUN",
-    "completedCount": 7,
-    "missingCount": 6,
+    "completedCount": 8,
+    "missingCount": 5,
     "totalMandatory": 12,
-    "complianceRate": 50,
+    "complianceRate": 58,
     "courses": [
       {
         "sn": 1,
@@ -52506,8 +52506,8 @@
       {
         "sn": 7,
         "title": "Alarm Systems",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Dec 02, 2026",
         "isMandatory": true
       },
       {
@@ -54316,10 +54316,10 @@
     "name": "SULTAN MOUSA IBRAHIM ALALYANI",
     "position": "SECURITY GUARD",
     "project": "CONSTWESTRENRINGRDGYRATORY&TUN",
-    "completedCount": 7,
-    "missingCount": 6,
+    "completedCount": 8,
+    "missingCount": 5,
     "totalMandatory": 12,
-    "complianceRate": 50,
+    "complianceRate": 58,
     "courses": [
       {
         "sn": 1,
@@ -54366,8 +54366,8 @@
       {
         "sn": 7,
         "title": "Alarm Systems",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Dec 02, 2026",
         "isMandatory": true
       },
       {
@@ -54987,7 +54987,7 @@
         "sn": 7,
         "title": "Alarm Systems",
         "status": "Completed",
-        "date": "Oct 14, 2026",
+        "date": "Dec 02, 2026",
         "isMandatory": true
       },
       {
@@ -55060,10 +55060,10 @@
     "name": "MOHAMMED MAJED FAHAD ALQAHTANI",
     "position": "SECURITY GUARD",
     "project": "CONSTWESTRENRINGRDGYRATORY&TUN",
-    "completedCount": 7,
-    "missingCount": 6,
+    "completedCount": 8,
+    "missingCount": 5,
     "totalMandatory": 12,
-    "complianceRate": 50,
+    "complianceRate": 58,
     "courses": [
       {
         "sn": 1,
@@ -55110,8 +55110,8 @@
       {
         "sn": 7,
         "title": "Alarm Systems",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Dec 02, 2026",
         "isMandatory": true
       },
       {
@@ -56052,10 +56052,10 @@
     "name": "KHALID SALAH OTHMAN ALHZANY",
     "position": "SECURITY GUARD",
     "project": "THE AVENUES RIYADH PH-1 MALL",
-    "completedCount": 3,
-    "missingCount": 9,
+    "completedCount": 4,
+    "missingCount": 8,
     "totalMandatory": 12,
-    "complianceRate": 25,
+    "complianceRate": 33,
     "courses": [
       {
         "sn": 1,
@@ -56102,8 +56102,8 @@
       {
         "sn": 7,
         "title": "Alarm Systems",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Dec 02, 2026",
         "isMandatory": true
       },
       {
@@ -58459,7 +58459,7 @@
         "sn": 7,
         "title": "Alarm Systems",
         "status": "Completed",
-        "date": "Aug 24, 2026",
+        "date": "Dec 02, 2026",
         "isMandatory": true
       },
       {
@@ -58707,7 +58707,7 @@
         "sn": 7,
         "title": "Alarm Systems",
         "status": "Completed",
-        "date": "Aug 30, 2026",
+        "date": "Dec 02, 2026",
         "isMandatory": true
       },
       {
@@ -59028,10 +59028,10 @@
     "name": "HEZAM MOHSEN SAAD ALZUHAYRI",
     "position": "SECURITY GUARD",
     "project": "PMBS-P3 East Stand Superstruct",
-    "completedCount": 11,
-    "missingCount": 3,
+    "completedCount": 12,
+    "missingCount": 2,
     "totalMandatory": 12,
-    "complianceRate": 75,
+    "complianceRate": 83,
     "courses": [
       {
         "sn": 1,
@@ -59078,8 +59078,8 @@
       {
         "sn": 7,
         "title": "Alarm Systems",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Dec 02, 2026",
         "isMandatory": true
       },
       {
@@ -59400,10 +59400,10 @@
     "name": "SALMAN SHUBAT NAJR ALBAQAMI",
     "position": "SECURITY GUARD",
     "project": "CONSTWESTRENRINGRDGYRATORY&TUN",
-    "completedCount": 6,
-    "missingCount": 7,
+    "completedCount": 7,
+    "missingCount": 6,
     "totalMandatory": 12,
-    "complianceRate": 42,
+    "complianceRate": 50,
     "courses": [
       {
         "sn": 1,
@@ -59450,8 +59450,8 @@
       {
         "sn": 7,
         "title": "Alarm Systems",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Dec 02, 2026",
         "isMandatory": true
       },
       {
@@ -64608,10 +64608,10 @@
     "name": "AMAL MOHAMMED MAQBOL ALAMRANI",
     "position": "SECURITY COORDINATOR",
     "project": "Qiddiya Performing Arts Center",
-    "completedCount": 3,
-    "missingCount": 7,
+    "completedCount": 4,
+    "missingCount": 6,
     "totalMandatory": 8,
-    "complianceRate": 13,
+    "complianceRate": 25,
     "courses": [
       {
         "sn": 1,
@@ -64624,7 +64624,7 @@
         "sn": 2,
         "title": "Effective Communication",
         "status": "Completed",
-        "date": "Jul 04, 2026",
+        "date": "Dec 06, 2026",
         "isMandatory": true
       },
       {
@@ -64658,8 +64658,8 @@
       {
         "sn": 7,
         "title": "Alarm Systems",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Dec 02, 2026",
         "isMandatory": true
       },
       {
@@ -66096,10 +66096,10 @@
     "name": "MUAATH MAJED ABDULAZIZ ALSUMARI",
     "position": "SECURITY GUARD",
     "project": "CONSTWESTRENRINGRDGYRATORY&TUN",
-    "completedCount": 7,
-    "missingCount": 6,
+    "completedCount": 8,
+    "missingCount": 5,
     "totalMandatory": 12,
-    "complianceRate": 50,
+    "complianceRate": 58,
     "courses": [
       {
         "sn": 1,
@@ -66146,8 +66146,8 @@
       {
         "sn": 7,
         "title": "Alarm Systems",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Dec 02, 2026",
         "isMandatory": true
       },
       {
@@ -66964,10 +66964,10 @@
     "name": "FADEL ABBAS MOHAMMED ALHELAL",
     "position": "SITE SECURITY SUPERVISOR",
     "project": "Lower Plateau Site Preparation",
-    "completedCount": 7,
-    "missingCount": 9,
+    "completedCount": 8,
+    "missingCount": 8,
     "totalMandatory": 16,
-    "complianceRate": 44,
+    "complianceRate": 50,
     "courses": [
       {
         "sn": 1,
@@ -67014,8 +67014,8 @@
       {
         "sn": 7,
         "title": "Alarm Systems",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Dec 02, 2026",
         "isMandatory": true
       },
       {
@@ -71428,10 +71428,10 @@
     "name": "MOHAMMED NAZAL MANQL ALENEZI",
     "position": "SECURITY GUARD",
     "project": "KSP CP6-Common Indirect Costs",
-    "completedCount": 10,
-    "missingCount": 3,
+    "completedCount": 11,
+    "missingCount": 2,
     "totalMandatory": 12,
-    "complianceRate": 75,
+    "complianceRate": 83,
     "courses": [
       {
         "sn": 1,
@@ -71478,8 +71478,8 @@
       {
         "sn": 7,
         "title": "Alarm Systems",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Dec 02, 2026",
         "isMandatory": true
       },
       {
@@ -73536,10 +73536,10 @@
     "name": "NAWAF KHLEEF MANA ALANAZI",
     "position": "SECURITY GUARD",
     "project": "KSP CP6-Common Indirect Costs",
-    "completedCount": 11,
-    "missingCount": 3,
+    "completedCount": 12,
+    "missingCount": 2,
     "totalMandatory": 12,
-    "complianceRate": 75,
+    "complianceRate": 83,
     "courses": [
       {
         "sn": 1,
@@ -73586,8 +73586,8 @@
       {
         "sn": 7,
         "title": "Alarm Systems",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Dec 02, 2026",
         "isMandatory": true
       },
       {
@@ -75768,10 +75768,10 @@
     "name": "ABDULLAH KHALAF AWDH ALOTAIBI",
     "position": "SECURITY GUARD",
     "project": "Lower Plateau Site Preparation",
-    "completedCount": 8,
-    "missingCount": 5,
+    "completedCount": 10,
+    "missingCount": 3,
     "totalMandatory": 12,
-    "complianceRate": 58,
+    "complianceRate": 75,
     "courses": [
       {
         "sn": 1,
@@ -75783,8 +75783,8 @@
       {
         "sn": 2,
         "title": "Effective Communication",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Dec 06, 2026",
         "isMandatory": true
       },
       {
@@ -75818,8 +75818,8 @@
       {
         "sn": 7,
         "title": "Alarm Systems",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Dec 02, 2026",
         "isMandatory": true
       },
       {
@@ -76264,10 +76264,10 @@
     "name": "ABDULLAH IBRAHIM JABREEL JAAFARI",
     "position": "SECURITY GUARD",
     "project": "PMBS-P3 East Stand Superstruct",
-    "completedCount": 9,
-    "missingCount": 5,
+    "completedCount": 10,
+    "missingCount": 4,
     "totalMandatory": 12,
-    "complianceRate": 58,
+    "complianceRate": 67,
     "courses": [
       {
         "sn": 1,
@@ -76314,8 +76314,8 @@
       {
         "sn": 7,
         "title": "Alarm Systems",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Dec 02, 2026",
         "isMandatory": true
       },
       {
@@ -77927,7 +77927,7 @@
         "sn": 7,
         "title": "Alarm Systems",
         "status": "Completed",
-        "date": "Aug 30, 2026",
+        "date": "Dec 02, 2026",
         "isMandatory": true
       },
       {
@@ -78000,10 +78000,10 @@
     "name": "KHALID NASSER ALI BENMUHAISEN",
     "position": "SECURITY GUARD",
     "project": "KSP CP6-Common Indirect Costs",
-    "completedCount": 7,
-    "missingCount": 6,
+    "completedCount": 8,
+    "missingCount": 5,
     "totalMandatory": 12,
-    "complianceRate": 50,
+    "complianceRate": 58,
     "courses": [
       {
         "sn": 1,
@@ -78050,8 +78050,8 @@
       {
         "sn": 7,
         "title": "Alarm Systems",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Dec 02, 2026",
         "isMandatory": true
       },
       {
@@ -82340,10 +82340,10 @@
     "name": "ABDULLAH SAEED MOHAMMED ALKAHTANI",
     "position": "SECURITY GUARD",
     "project": "Qurain Culture Dist-Secondment",
-    "completedCount": 10,
-    "missingCount": 3,
+    "completedCount": 11,
+    "missingCount": 2,
     "totalMandatory": 12,
-    "complianceRate": 75,
+    "complianceRate": 83,
     "courses": [
       {
         "sn": 1,
@@ -82355,8 +82355,8 @@
       {
         "sn": 2,
         "title": "Effective Communication",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Dec 06, 2026",
         "isMandatory": true
       },
       {
@@ -83332,10 +83332,10 @@
     "name": "MANSOUR NASSAR ABDULLAH ALOTAIBI",
     "position": "SECURITY GUARD",
     "project": "KSP CP6-Common Indirect Costs",
-    "completedCount": 9,
-    "missingCount": 4,
+    "completedCount": 10,
+    "missingCount": 3,
     "totalMandatory": 12,
-    "complianceRate": 67,
+    "complianceRate": 75,
     "courses": [
       {
         "sn": 1,
@@ -83382,8 +83382,8 @@
       {
         "sn": 7,
         "title": "Alarm Systems",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Dec 02, 2026",
         "isMandatory": true
       },
       {
@@ -84448,10 +84448,10 @@
     "name": "ABDULLAH HASSAN ABDULLAH ALAMRI",
     "position": "SECURITY GUARD",
     "project": "KSP CP6-Common Indirect Costs",
-    "completedCount": 8,
-    "missingCount": 5,
+    "completedCount": 9,
+    "missingCount": 4,
     "totalMandatory": 12,
-    "complianceRate": 58,
+    "complianceRate": 67,
     "courses": [
       {
         "sn": 1,
@@ -84498,8 +84498,8 @@
       {
         "sn": 7,
         "title": "Alarm Systems",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Dec 02, 2026",
         "isMandatory": true
       },
       {
@@ -85564,10 +85564,10 @@
     "name": "ABDULLAH MOUSA IBRAHIM ALALYANI",
     "position": "SECURITY GUARD",
     "project": "PMBS-P3 East Stand Superstruct",
-    "completedCount": 9,
-    "missingCount": 4,
+    "completedCount": 10,
+    "missingCount": 3,
     "totalMandatory": 12,
-    "complianceRate": 67,
+    "complianceRate": 75,
     "courses": [
       {
         "sn": 1,
@@ -85614,8 +85614,8 @@
       {
         "sn": 7,
         "title": "Alarm Systems",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Dec 02, 2026",
         "isMandatory": true
       },
       {
@@ -87424,10 +87424,10 @@
     "name": "FAISAL MASTOUR SAEED ASIRI",
     "position": "SECURITY GUARD",
     "project": "KSP CP6-Common Indirect Costs",
-    "completedCount": 9,
-    "missingCount": 5,
+    "completedCount": 10,
+    "missingCount": 4,
     "totalMandatory": 12,
-    "complianceRate": 58,
+    "complianceRate": 67,
     "courses": [
       {
         "sn": 1,
@@ -87474,8 +87474,8 @@
       {
         "sn": 7,
         "title": "Alarm Systems",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Dec 02, 2026",
         "isMandatory": true
       },
       {
@@ -92260,10 +92260,10 @@
     "name": "KHALID SUGHAYIR KHALIF ALENEZI",
     "position": "SECURITY GUARD",
     "project": "CONSTWESTRENRINGRDGYRATORY&TUN",
-    "completedCount": 7,
-    "missingCount": 6,
+    "completedCount": 8,
+    "missingCount": 5,
     "totalMandatory": 12,
-    "complianceRate": 50,
+    "complianceRate": 58,
     "courses": [
       {
         "sn": 1,
@@ -92310,8 +92310,8 @@
       {
         "sn": 7,
         "title": "Alarm Systems",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Dec 02, 2026",
         "isMandatory": true
       },
       {
@@ -92384,10 +92384,10 @@
     "name": "SALMAN ATEEQ EID ALRASHIDI",
     "position": "SECURITY GUARD",
     "project": "KSP CP6-Common Indirect Costs",
-    "completedCount": 8,
-    "missingCount": 5,
+    "completedCount": 9,
+    "missingCount": 4,
     "totalMandatory": 12,
-    "complianceRate": 58,
+    "complianceRate": 67,
     "courses": [
       {
         "sn": 1,
@@ -92434,8 +92434,8 @@
       {
         "sn": 7,
         "title": "Alarm Systems",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Dec 02, 2026",
         "isMandatory": true
       },
       {
@@ -93500,10 +93500,10 @@
     "name": "MESHAL ABDULLAH MOHAMMED BIN HELAL",
     "position": "SECURITY GUARD",
     "project": "KSP CP6-Common Indirect Costs",
-    "completedCount": 5,
-    "missingCount": 7,
+    "completedCount": 6,
+    "missingCount": 6,
     "totalMandatory": 12,
-    "complianceRate": 42,
+    "complianceRate": 50,
     "courses": [
       {
         "sn": 1,
@@ -93550,8 +93550,8 @@
       {
         "sn": 7,
         "title": "Alarm Systems",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Dec 02, 2026",
         "isMandatory": true
       },
       {
@@ -96775,7 +96775,7 @@
         "sn": 7,
         "title": "Alarm Systems",
         "status": "Completed",
-        "date": "Aug 24, 2026",
+        "date": "Dec 02, 2026",
         "isMandatory": true
       },
       {
