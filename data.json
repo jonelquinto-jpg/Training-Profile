@@ -2111,7 +2111,7 @@
     "empId": "70997",
     "name": "ABDALAZIZ MANWER MAZI AL ANIZI",
     "position": "SITE SECURITY SUPERVISOR",
-    "project": "CONSTWESTRENRINGRDGYRATORY&TUN",
+    "project": "DGII - Infrastructure Package",
     "completedCount": 10,
     "missingCount": 6,
     "totalMandatory": 16,
@@ -2484,10 +2484,10 @@
     "name": "ABDULLAH AHMED MOHAMMED SAAD",
     "position": "SECURITY GUARD",
     "project": "Plant, Machinery & Vehicles",
-    "completedCount": 11,
-    "missingCount": 2,
+    "completedCount": 12,
+    "missingCount": 1,
     "totalMandatory": 12,
-    "complianceRate": 83,
+    "complianceRate": 92,
     "courses": [
       {
         "sn": 1,
@@ -2534,8 +2534,8 @@
       {
         "sn": 7,
         "title": "Alarm Systems",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Dec 02, 2026",
         "isMandatory": true
       },
       {
@@ -3103,7 +3103,7 @@
     "empId": "71410",
     "name": "MUZIL JADA KHALAF ALSHAMMARI",
     "position": "SHIFT SECURITY SUPERVISOR",
-    "project": "CONSTWESTRENRINGRDGYRATORY&TUN",
+    "project": "DGII - Infrastructure Package",
     "completedCount": 10,
     "missingCount": 6,
     "totalMandatory": 15,
@@ -5832,10 +5832,10 @@
     "name": "MOUSA ALI ALQATAN",
     "position": "SECURITY GUARD",
     "project": "Nesma Training Institute",
-    "completedCount": 13,
-    "missingCount": 1,
+    "completedCount": 14,
+    "missingCount": 0,
     "totalMandatory": 12,
-    "complianceRate": 92,
+    "complianceRate": 100,
     "courses": [
       {
         "sn": 1,
@@ -5945,8 +5945,8 @@
       {
         "sn": 16,
         "title": "Security Sense & Body Language",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Nov 30, 2026",
         "isMandatory": true
       }
     ]
@@ -10668,10 +10668,10 @@
     "name": "MAJEED ALI ABDULMAJEED ALKHATER",
     "position": "SECURITY GUARD",
     "project": "Plant, Machinery & Vehicles",
-    "completedCount": 12,
-    "missingCount": 1,
+    "completedCount": 13,
+    "missingCount": 0,
     "totalMandatory": 12,
-    "complianceRate": 92,
+    "complianceRate": 100,
     "courses": [
       {
         "sn": 1,
@@ -10781,8 +10781,8 @@
       {
         "sn": 16,
         "title": "Security Sense & Body Language",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Nov 30, 2026",
         "isMandatory": true
       }
     ]
@@ -12032,10 +12032,10 @@
     "name": "ALI SALMAN AHMED ALMAEL",
     "position": "SHIFT SECURITY SUPERVISOR",
     "project": "UPGRADE TANK DEWATERING RASTNU",
-    "completedCount": 11,
-    "missingCount": 5,
+    "completedCount": 12,
+    "missingCount": 4,
     "totalMandatory": 15,
-    "complianceRate": 67,
+    "complianceRate": 73,
     "courses": [
       {
         "sn": 1,
@@ -12103,8 +12103,8 @@
       {
         "sn": 10,
         "title": "Writing Reports",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Dec 07, 2026",
         "isMandatory": true
       },
       {
@@ -12652,10 +12652,10 @@
     "name": "IBRAHEM HASSAN SALMAN ALBANDARI",
     "position": "SECURITY GUARD",
     "project": "Scaffolding Services",
-    "completedCount": 13,
-    "missingCount": 1,
+    "completedCount": 14,
+    "missingCount": 0,
     "totalMandatory": 12,
-    "complianceRate": 92,
+    "complianceRate": 100,
     "courses": [
       {
         "sn": 1,
@@ -12765,8 +12765,8 @@
       {
         "sn": 16,
         "title": "Security Sense & Body Language",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Nov 30, 2026",
         "isMandatory": true
       }
     ]
@@ -14388,10 +14388,10 @@
     "name": "NAYEF KHALID SALEH ALKHADER",
     "position": "SECURITY GUARD",
     "project": "Central Laydown - Dhahran",
-    "completedCount": 11,
-    "missingCount": 3,
+    "completedCount": 12,
+    "missingCount": 2,
     "totalMandatory": 12,
-    "complianceRate": 75,
+    "complianceRate": 83,
     "courses": [
       {
         "sn": 1,
@@ -14438,8 +14438,8 @@
       {
         "sn": 7,
         "title": "Alarm Systems",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Dec 02, 2026",
         "isMandatory": true
       },
       {
@@ -24059,7 +24059,7 @@
     "empId": "74129",
     "name": "IBRAHIM MOHAMMED HASSAN MAEDI",
     "position": "SHIFT SECURITY SUPERVISOR",
-    "project": "CONSTWESTRENRINGRDGYRATORY&TUN",
+    "project": "DGII - Infrastructure Package",
     "completedCount": 10,
     "missingCount": 6,
     "totalMandatory": 15,
@@ -26044,10 +26044,10 @@
     "name": "FAHAD NASSER AZMAH",
     "position": "SECURITY GUARD",
     "project": "Scaffolding Services",
-    "completedCount": 13,
-    "missingCount": 1,
+    "completedCount": 14,
+    "missingCount": 0,
     "totalMandatory": 12,
-    "complianceRate": 92,
+    "complianceRate": 100,
     "courses": [
       {
         "sn": 1,
@@ -26157,8 +26157,8 @@
       {
         "sn": 16,
         "title": "Security Sense & Body Language",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Nov 30, 2026",
         "isMandatory": true
       }
     ]
@@ -52455,7 +52455,7 @@
     "empId": "77970",
     "name": "MAJED FUDHAYL ASHAWI ALANAZI",
     "position": "SECURITY GUARD",
-    "project": "CONSTWESTRENRINGRDGYRATORY&TUN",
+    "project": "DGII - Infrastructure Package",
     "completedCount": 8,
     "missingCount": 5,
     "totalMandatory": 12,
@@ -54315,7 +54315,7 @@
     "empId": "78271",
     "name": "SULTAN MOUSA IBRAHIM ALALYANI",
     "position": "SECURITY GUARD",
-    "project": "CONSTWESTRENRINGRDGYRATORY&TUN",
+    "project": "DGII - Infrastructure Package",
     "completedCount": 8,
     "missingCount": 5,
     "totalMandatory": 12,
@@ -55059,7 +55059,7 @@
     "empId": "78330",
     "name": "MOHAMMED MAJED FAHAD ALQAHTANI",
     "position": "SECURITY GUARD",
-    "project": "CONSTWESTRENRINGRDGYRATORY&TUN",
+    "project": "DGII - Infrastructure Package",
     "completedCount": 8,
     "missingCount": 5,
     "totalMandatory": 12,
@@ -59399,7 +59399,7 @@
     "empId": "79443",
     "name": "SALMAN SHUBAT NAJR ALBAQAMI",
     "position": "SECURITY GUARD",
-    "project": "CONSTWESTRENRINGRDGYRATORY&TUN",
+    "project": "DGII - Infrastructure Package",
     "completedCount": 7,
     "missingCount": 6,
     "totalMandatory": 12,
@@ -59896,10 +59896,10 @@
     "name": "ALI SAEED ALI ALDOSSARY",
     "position": "SECURITY GUARD",
     "project": "Central Laydown - Dhahran",
-    "completedCount": 13,
-    "missingCount": 1,
+    "completedCount": 14,
+    "missingCount": 0,
     "totalMandatory": 12,
-    "complianceRate": 92,
+    "complianceRate": 100,
     "courses": [
       {
         "sn": 1,
@@ -60009,8 +60009,8 @@
       {
         "sn": 16,
         "title": "Security Sense & Body Language",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Nov 30, 2026",
         "isMandatory": true
       }
     ]
@@ -63864,10 +63864,10 @@
     "name": "ABDULLAH IBRAHIM HAMAD ALHAQBANI",
     "position": "SECURITY GUARD",
     "project": "Nesma Training Institute",
-    "completedCount": 13,
-    "missingCount": 1,
+    "completedCount": 14,
+    "missingCount": 0,
     "totalMandatory": 12,
-    "complianceRate": 92,
+    "complianceRate": 100,
     "courses": [
       {
         "sn": 1,
@@ -63977,8 +63977,8 @@
       {
         "sn": 16,
         "title": "Security Sense & Body Language",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Nov 30, 2026",
         "isMandatory": true
       }
     ]
@@ -66095,7 +66095,7 @@
     "empId": "160055",
     "name": "MUAATH MAJED ABDULAZIZ ALSUMARI",
     "position": "SECURITY GUARD",
-    "project": "CONSTWESTRENRINGRDGYRATORY&TUN",
+    "project": "DGII - Infrastructure Package",
     "completedCount": 8,
     "missingCount": 5,
     "totalMandatory": 12,
@@ -91020,10 +91020,10 @@
     "name": "WAIL ALI GHANAM ALENZY",
     "position": "SECURITY GUARD",
     "project": "Plant, Machinery & Vehicles",
-    "completedCount": 12,
-    "missingCount": 1,
+    "completedCount": 13,
+    "missingCount": 0,
     "totalMandatory": 12,
-    "complianceRate": 92,
+    "complianceRate": 100,
     "courses": [
       {
         "sn": 1,
@@ -91133,8 +91133,8 @@
       {
         "sn": 16,
         "title": "Security Sense & Body Language",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Nov 30, 2026",
         "isMandatory": true
       }
     ]
@@ -92259,7 +92259,7 @@
     "empId": "161388",
     "name": "KHALID SUGHAYIR KHALIF ALENEZI",
     "position": "SECURITY GUARD",
-    "project": "CONSTWESTRENRINGRDGYRATORY&TUN",
+    "project": "DGII - Infrastructure Package",
     "completedCount": 8,
     "missingCount": 5,
     "totalMandatory": 12,
