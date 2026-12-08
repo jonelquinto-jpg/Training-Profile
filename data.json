@@ -2732,10 +2732,10 @@
     "name": "NAIF MAHDI ALBOQAMI",
     "position": "SECURITY GUARD",
     "project": "MGS3 Package 10/14 Secondment",
-    "completedCount": 8,
-    "missingCount": 6,
+    "completedCount": 9,
+    "missingCount": 5,
     "totalMandatory": 12,
-    "complianceRate": 50,
+    "complianceRate": 58,
     "courses": [
       {
         "sn": 1,
@@ -2747,8 +2747,8 @@
       {
         "sn": 2,
         "title": "Effective Communication",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Dec 06, 2026",
         "isMandatory": true
       },
       {
@@ -6468,7 +6468,7 @@
         "sn": 2,
         "title": "Effective Communication",
         "status": "Completed",
-        "date": "Nov 26, 2026",
+        "date": "Dec 06, 2026",
         "isMandatory": true
       },
       {
@@ -7336,7 +7336,7 @@
         "sn": 2,
         "title": "Effective Communication",
         "status": "Completed",
-        "date": "Jul 11, 2026",
+        "date": "Dec 06, 2026",
         "isMandatory": true
       },
       {
@@ -10188,7 +10188,7 @@
         "sn": 2,
         "title": "Effective Communication",
         "status": "Completed",
-        "date": "Nov 26, 2026",
+        "date": "Dec 06, 2026",
         "isMandatory": true
       },
       {
@@ -14280,7 +14280,7 @@
         "sn": 2,
         "title": "Effective Communication",
         "status": "Completed",
-        "date": "Nov 26, 2026",
+        "date": "Dec 06, 2026",
         "isMandatory": true
       },
       {
@@ -15024,7 +15024,7 @@
         "sn": 2,
         "title": "Effective Communication",
         "status": "Completed",
-        "date": "Nov 26, 2026",
+        "date": "Dec 06, 2026",
         "isMandatory": true
       },
       {
@@ -22836,7 +22836,7 @@
         "sn": 2,
         "title": "Effective Communication",
         "status": "Completed",
-        "date": "Nov 26, 2026",
+        "date": "Dec 06, 2026",
         "isMandatory": true
       },
       {
@@ -25564,7 +25564,7 @@
         "sn": 2,
         "title": "Effective Communication",
         "status": "Completed",
-        "date": "Nov 26, 2026",
+        "date": "Dec 06, 2026",
         "isMandatory": true
       },
       {
@@ -27284,10 +27284,10 @@
     "name": "SAMI AHMED MAYLY ALTHOAILMY",
     "position": "SECURITY GUARD",
     "project": "MGS3 Package 10/14 Secondment",
-    "completedCount": 13,
-    "missingCount": 1,
+    "completedCount": 14,
+    "missingCount": 0,
     "totalMandatory": 12,
-    "complianceRate": 92,
+    "complianceRate": 100,
     "courses": [
       {
         "sn": 1,
@@ -27299,8 +27299,8 @@
       {
         "sn": 2,
         "title": "Effective Communication",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Dec 06, 2026",
         "isMandatory": true
       },
       {
@@ -42056,7 +42056,7 @@
         "sn": 2,
         "title": "Effective Communication",
         "status": "Completed",
-        "date": "Nov 26, 2026",
+        "date": "Dec 06, 2026",
         "isMandatory": true
       },
       {
@@ -43544,7 +43544,7 @@
         "sn": 2,
         "title": "Effective Communication",
         "status": "Completed",
-        "date": "Nov 26, 2026",
+        "date": "Dec 06, 2026",
         "isMandatory": true
       },
       {
@@ -52968,7 +52968,7 @@
         "sn": 2,
         "title": "Effective Communication",
         "status": "Completed",
-        "date": "Nov 26, 2026",
+        "date": "Dec 06, 2026",
         "isMandatory": true
       },
       {
@@ -73800,7 +73800,7 @@
         "sn": 2,
         "title": "Effective Communication",
         "status": "Completed",
-        "date": "Jul 11, 2026",
+        "date": "Dec 06, 2026",
         "isMandatory": true
       },
       {
@@ -86200,7 +86200,7 @@
         "sn": 2,
         "title": "Effective Communication",
         "status": "Completed",
-        "date": "Nov 26, 2026",
+        "date": "Dec 06, 2026",
         "isMandatory": true
       },
       {
@@ -90044,7 +90044,7 @@
         "sn": 2,
         "title": "Effective Communication",
         "status": "Completed",
-        "date": "Nov 26, 2026",
+        "date": "Dec 06, 2026",
         "isMandatory": true
       },
       {
@@ -97112,7 +97112,7 @@
         "sn": 2,
         "title": "Effective Communication",
         "status": "Completed",
-        "date": "Jun 13, 2026",
+        "date": "Dec 06, 2026",
         "isMandatory": true
       },
       {
@@ -100444,10 +100444,10 @@
     "name": "ABDULMAJEED BAKHEET SAFEER ALTHIYABI",
     "position": "SECURITY GUARD",
     "project": "MGS3 Package 10/14 Secondment",
-    "completedCount": 0,
-    "missingCount": 12,
+    "completedCount": 1,
+    "missingCount": 11,
     "totalMandatory": 12,
-    "complianceRate": 0,
+    "complianceRate": 8,
     "courses": [
       {
         "sn": 1,
@@ -100459,8 +100459,8 @@
       {
         "sn": 2,
         "title": "Effective Communication",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Dec 06, 2026",
         "isMandatory": true
       },
       {
