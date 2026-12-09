@@ -128,10 +128,10 @@
     "name": "SALAH ABDUL ALI EASA AL MINSHAD",
     "position": "SITE SECURITY SUPERVISOR",
     "project": "Security",
-    "completedCount": 12,
-    "missingCount": 4,
+    "completedCount": 13,
+    "missingCount": 3,
     "totalMandatory": 16,
-    "complianceRate": 75,
+    "complianceRate": 81,
     "courses": [
       {
         "sn": 1,
@@ -199,8 +199,8 @@
       {
         "sn": 10,
         "title": "Writing Reports",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Dec 07, 2026",
         "isMandatory": true
       },
       {
@@ -748,10 +748,10 @@
     "name": "JAFFER AHMED YOUSEF AL MAHFOUDH",
     "position": "SECURITY GUARD",
     "project": "OMPP2- NA2 WUR",
-    "completedCount": 10,
-    "missingCount": 2,
+    "completedCount": 11,
+    "missingCount": 1,
     "totalMandatory": 12,
-    "complianceRate": 83,
+    "complianceRate": 92,
     "courses": [
       {
         "sn": 1,
@@ -819,8 +819,8 @@
       {
         "sn": 10,
         "title": "Writing Reports",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Dec 07, 2026",
         "isMandatory": true
       },
       {
@@ -2856,10 +2856,10 @@
     "name": "SALEM MOHAMMED SALEM ALHARTHI",
     "position": "SITE SECURITY SUPERVISOR",
     "project": "Security",
-    "completedCount": 11,
-    "missingCount": 5,
+    "completedCount": 12,
+    "missingCount": 4,
     "totalMandatory": 16,
-    "complianceRate": 69,
+    "complianceRate": 75,
     "courses": [
       {
         "sn": 1,
@@ -2927,8 +2927,8 @@
       {
         "sn": 10,
         "title": "Writing Reports",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Dec 07, 2026",
         "isMandatory": true
       },
       {
@@ -3352,10 +3352,10 @@
     "name": "WALID ABDULLAH ALMARJAN",
     "position": "SITE SECURITY SUPERVISOR",
     "project": "UPGRADE TANK DEWATERING RASTNU",
-    "completedCount": 14,
-    "missingCount": 2,
+    "completedCount": 15,
+    "missingCount": 1,
     "totalMandatory": 16,
-    "complianceRate": 88,
+    "complianceRate": 94,
     "courses": [
       {
         "sn": 1,
@@ -3430,8 +3430,8 @@
       {
         "sn": 11,
         "title": "Search or Inspection",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Dec 08, 2026",
         "isMandatory": true
       },
       {
@@ -3848,10 +3848,10 @@
     "name": "AIDHAH KHUDER ABDULLAH AL ZAHRANI",
     "position": "SHIFT SECURITY SUPERVISOR",
     "project": "UPGRADE TANK DEWATERING RASTNU",
-    "completedCount": 14,
-    "missingCount": 2,
+    "completedCount": 15,
+    "missingCount": 1,
     "totalMandatory": 15,
-    "complianceRate": 87,
+    "complianceRate": 93,
     "courses": [
       {
         "sn": 1,
@@ -3926,8 +3926,8 @@
       {
         "sn": 11,
         "title": "Search or Inspection",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Dec 08, 2026",
         "isMandatory": true
       },
       {
@@ -4664,7 +4664,7 @@
         "sn": 10,
         "title": "Writing Reports",
         "status": "Completed",
-        "date": "Aug 11, 2026",
+        "date": "Dec 07, 2026",
         "isMandatory": true
       },
       {
@@ -6028,7 +6028,7 @@
         "sn": 10,
         "title": "Writing Reports",
         "status": "Completed",
-        "date": "Sep 01, 2026",
+        "date": "Dec 07, 2026",
         "isMandatory": true
       },
       {
@@ -7816,10 +7816,10 @@
     "name": "MOHAMMED ALI ABDULMAJEED AL KHATER",
     "position": "SECURITY GUARD",
     "project": "OMPP2- NA2 WUR",
-    "completedCount": 12,
-    "missingCount": 1,
+    "completedCount": 13,
+    "missingCount": 0,
     "totalMandatory": 12,
-    "complianceRate": 92,
+    "complianceRate": 100,
     "courses": [
       {
         "sn": 1,
@@ -7887,8 +7887,8 @@
       {
         "sn": 10,
         "title": "Writing Reports",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Dec 07, 2026",
         "isMandatory": true
       },
       {
@@ -8756,7 +8756,7 @@
         "sn": 10,
         "title": "Writing Reports",
         "status": "Completed",
-        "date": "Aug 11, 2026",
+        "date": "Dec 07, 2026",
         "isMandatory": true
       },
       {
@@ -9056,10 +9056,10 @@
     "name": "NAIF ALI FARJ ALABSI",
     "position": "SECURITY GUARD",
     "project": "OMPP2- NA2 WUR",
-    "completedCount": 10,
-    "missingCount": 2,
+    "completedCount": 11,
+    "missingCount": 1,
     "totalMandatory": 12,
-    "complianceRate": 83,
+    "complianceRate": 92,
     "courses": [
       {
         "sn": 1,
@@ -9127,8 +9127,8 @@
       {
         "sn": 10,
         "title": "Writing Reports",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Dec 07, 2026",
         "isMandatory": true
       },
       {
@@ -9180,10 +9180,10 @@
     "name": "EBRAHEM AEYD SALEH ALSHAMRANI",
     "position": "SHIFT SECURITY SUPERVISOR",
     "project": "MGS3 Package 10/14 Secondment",
-    "completedCount": 14,
-    "missingCount": 2,
+    "completedCount": 15,
+    "missingCount": 1,
     "totalMandatory": 15,
-    "complianceRate": 87,
+    "complianceRate": 93,
     "courses": [
       {
         "sn": 1,
@@ -9196,7 +9196,7 @@
         "sn": 2,
         "title": "Effective Communication",
         "status": "Completed",
-        "date": "Jun 11, 2026",
+        "date": "Dec 07, 2026",
         "isMandatory": true
       },
       {
@@ -9251,8 +9251,8 @@
       {
         "sn": 10,
         "title": "Writing Reports",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Dec 07, 2026",
         "isMandatory": true
       },
       {
@@ -10864,7 +10864,7 @@
         "sn": 10,
         "title": "Writing Reports",
         "status": "Completed",
-        "date": "Aug 31, 2026",
+        "date": "Dec 07, 2026",
         "isMandatory": true
       },
       {
@@ -11112,7 +11112,7 @@
         "sn": 10,
         "title": "Writing Reports",
         "status": "Completed",
-        "date": "Aug 31, 2026",
+        "date": "Dec 07, 2026",
         "isMandatory": true
       },
       {
@@ -15080,7 +15080,7 @@
         "sn": 10,
         "title": "Writing Reports",
         "status": "Completed",
-        "date": "Aug 19, 2026",
+        "date": "Dec 07, 2026",
         "isMandatory": true
       },
       {
@@ -16248,10 +16248,10 @@
     "name": "ALI HASSAN AHMED TEHAIFAH",
     "position": "SHIFT SECURITY SUPERVISOR",
     "project": "OMPP2- NA2 WUR",
-    "completedCount": 12,
-    "missingCount": 4,
+    "completedCount": 13,
+    "missingCount": 3,
     "totalMandatory": 15,
-    "complianceRate": 73,
+    "complianceRate": 80,
     "courses": [
       {
         "sn": 1,
@@ -16319,8 +16319,8 @@
       {
         "sn": 10,
         "title": "Writing Reports",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Dec 07, 2026",
         "isMandatory": true
       },
       {
@@ -22820,10 +22820,10 @@
     "name": "ALI IBRAHIM AL MASOUDI",
     "position": "SHIFT SECURITY SUPERVISOR",
     "project": "MGS3 Package 10/14 Secondment",
-    "completedCount": 14,
-    "missingCount": 2,
+    "completedCount": 15,
+    "missingCount": 1,
     "totalMandatory": 15,
-    "complianceRate": 87,
+    "complianceRate": 93,
     "courses": [
       {
         "sn": 1,
@@ -22891,8 +22891,8 @@
       {
         "sn": 10,
         "title": "Writing Reports",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Dec 07, 2026",
         "isMandatory": true
       },
       {
@@ -27408,10 +27408,10 @@
     "name": "MEDKER OMAIR MAFRAH ALBISHI",
     "position": "SECURITY GUARD",
     "project": "KBP Building Office Setup",
-    "completedCount": 10,
-    "missingCount": 3,
+    "completedCount": 11,
+    "missingCount": 2,
     "totalMandatory": 12,
-    "complianceRate": 75,
+    "complianceRate": 83,
     "courses": [
       {
         "sn": 1,
@@ -27479,8 +27479,8 @@
       {
         "sn": 10,
         "title": "Writing Reports",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Dec 07, 2026",
         "isMandatory": true
       },
       {
@@ -31640,7 +31640,7 @@
         "sn": 2,
         "title": "Effective Communication",
         "status": "Completed",
-        "date": "Jun 11, 2026",
+        "date": "Dec 07, 2026",
         "isMandatory": true
       },
       {
@@ -31696,7 +31696,7 @@
         "sn": 10,
         "title": "Writing Reports",
         "status": "Completed",
-        "date": "Aug 24, 2026",
+        "date": "Dec 07, 2026",
         "isMandatory": true
       },
       {
@@ -31872,10 +31872,10 @@
     "name": "HUSSAIN AHMED SALEH ALAQREEN",
     "position": "SECURITY GUARD",
     "project": "OMPP2- NA2 WUR",
-    "completedCount": 11,
-    "missingCount": 2,
+    "completedCount": 12,
+    "missingCount": 1,
     "totalMandatory": 12,
-    "complianceRate": 83,
+    "complianceRate": 92,
     "courses": [
       {
         "sn": 1,
@@ -31943,8 +31943,8 @@
       {
         "sn": 10,
         "title": "Writing Reports",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Dec 07, 2026",
         "isMandatory": true
       },
       {
@@ -38568,10 +38568,10 @@
     "name": "YAHYA ABDULWAHAB ABDULLAH ALSHAWI",
     "position": "SECURITY GUARD",
     "project": "KHURAIS CPF RESTORATION",
-    "completedCount": 12,
-    "missingCount": 2,
+    "completedCount": 13,
+    "missingCount": 1,
     "totalMandatory": 12,
-    "complianceRate": 83,
+    "complianceRate": 92,
     "courses": [
       {
         "sn": 1,
@@ -38646,8 +38646,8 @@
       {
         "sn": 11,
         "title": "Search or Inspection",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Dec 08, 2026",
         "isMandatory": true
       },
       {
@@ -40676,10 +40676,10 @@
     "name": "SULTAN MOHAMMED SAEED ALKHALDY",
     "position": "SECURITY GUARD",
     "project": "OMPP2- NA2 WUR",
-    "completedCount": 10,
-    "missingCount": 2,
+    "completedCount": 11,
+    "missingCount": 1,
     "totalMandatory": 12,
-    "complianceRate": 83,
+    "complianceRate": 92,
     "courses": [
       {
         "sn": 1,
@@ -40747,8 +40747,8 @@
       {
         "sn": 10,
         "title": "Writing Reports",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Dec 07, 2026",
         "isMandatory": true
       },
       {
@@ -45032,7 +45032,7 @@
         "sn": 2,
         "title": "Effective Communication",
         "status": "Completed",
-        "date": "Jul 11, 2026",
+        "date": "Dec 07, 2026",
         "isMandatory": true
       },
       {
@@ -45088,7 +45088,7 @@
         "sn": 10,
         "title": "Writing Reports",
         "status": "Completed",
-        "date": "Aug 19, 2026",
+        "date": "Dec 07, 2026",
         "isMandatory": true
       },
       {
@@ -50224,10 +50224,10 @@
     "name": "ALI MOHAMMED MUBARAK ALSHUWAYKHAT",
     "position": "SECURITY GUARD",
     "project": "OMPP2- NA2 WUR",
-    "completedCount": 12,
-    "missingCount": 1,
+    "completedCount": 13,
+    "missingCount": 0,
     "totalMandatory": 12,
-    "complianceRate": 92,
+    "complianceRate": 100,
     "courses": [
       {
         "sn": 1,
@@ -50295,8 +50295,8 @@
       {
         "sn": 10,
         "title": "Writing Reports",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Dec 07, 2026",
         "isMandatory": true
       },
       {
@@ -54208,7 +54208,7 @@
         "sn": 2,
         "title": "Effective Communication",
         "status": "Completed",
-        "date": "Jul 07, 2026",
+        "date": "Dec 07, 2026",
         "isMandatory": true
       },
       {
@@ -54264,7 +54264,7 @@
         "sn": 10,
         "title": "Writing Reports",
         "status": "Completed",
-        "date": "Aug 25, 2026",
+        "date": "Dec 07, 2026",
         "isMandatory": true
       },
       {
@@ -57044,10 +57044,10 @@
     "name": "SALEH ALI SALEH ALHAMAD",
     "position": "SECURITY GUARD",
     "project": "OMPP2- NA2 WUR",
-    "completedCount": 12,
-    "missingCount": 2,
+    "completedCount": 13,
+    "missingCount": 1,
     "totalMandatory": 12,
-    "complianceRate": 83,
+    "complianceRate": 92,
     "courses": [
       {
         "sn": 1,
@@ -57115,8 +57115,8 @@
       {
         "sn": 10,
         "title": "Writing Reports",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Dec 07, 2026",
         "isMandatory": true
       },
       {
@@ -57184,7 +57184,7 @@
         "sn": 2,
         "title": "Effective Communication",
         "status": "Completed",
-        "date": "Jun 11, 2026",
+        "date": "Dec 07, 2026",
         "isMandatory": true
       },
       {
@@ -57240,7 +57240,7 @@
         "sn": 10,
         "title": "Writing Reports",
         "status": "Completed",
-        "date": "Aug 25, 2026",
+        "date": "Dec 07, 2026",
         "isMandatory": true
       },
       {
@@ -60888,10 +60888,10 @@
     "name": "MOHAMMED ABDULLAH ABDULLAH ALDAKHEL",
     "position": "SECURITY GUARD",
     "project": "OMPP2- NA2 WUR",
-    "completedCount": 11,
-    "missingCount": 2,
+    "completedCount": 12,
+    "missingCount": 1,
     "totalMandatory": 12,
-    "complianceRate": 83,
+    "complianceRate": 92,
     "courses": [
       {
         "sn": 1,
@@ -60959,8 +60959,8 @@
       {
         "sn": 10,
         "title": "Writing Reports",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Dec 07, 2026",
         "isMandatory": true
       },
       {
@@ -61896,7 +61896,7 @@
         "sn": 2,
         "title": "Effective Communication",
         "status": "Completed",
-        "date": "Nov 26, 2026",
+        "date": "Dec 07, 2026",
         "isMandatory": true
       },
       {
@@ -61952,7 +61952,7 @@
         "sn": 10,
         "title": "Writing Reports",
         "status": "Completed",
-        "date": "Aug 18, 2026",
+        "date": "Dec 07, 2026",
         "isMandatory": true
       },
       {
@@ -65476,10 +65476,10 @@
     "name": "MAHER HASSAN MOHAMMED ALFAREED",
     "position": "SECURITY GUARD",
     "project": "OMPP2- NA2 WUR",
-    "completedCount": 11,
-    "missingCount": 2,
+    "completedCount": 12,
+    "missingCount": 1,
     "totalMandatory": 12,
-    "complianceRate": 83,
+    "complianceRate": 92,
     "courses": [
       {
         "sn": 1,
@@ -65547,8 +65547,8 @@
       {
         "sn": 10,
         "title": "Writing Reports",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Dec 07, 2026",
         "isMandatory": true
       },
       {
@@ -72420,10 +72420,10 @@
     "name": "NIZAR MAHDI ALI ALALWIYAT",
     "position": "SECURITY GUARD",
     "project": "KBP Building Office Setup",
-    "completedCount": 9,
-    "missingCount": 4,
+    "completedCount": 10,
+    "missingCount": 3,
     "totalMandatory": 12,
-    "complianceRate": 67,
+    "complianceRate": 75,
     "courses": [
       {
         "sn": 1,
@@ -72491,8 +72491,8 @@
       {
         "sn": 10,
         "title": "Writing Reports",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Dec 07, 2026",
         "isMandatory": true
       },
       {
@@ -72916,10 +72916,10 @@
     "name": "MOHAMMED ATALLAH SALIM ALATAWI",
     "position": "SECURITY GUARD",
     "project": "AL ULA CAMP",
-    "completedCount": 13,
-    "missingCount": 1,
+    "completedCount": 14,
+    "missingCount": 0,
     "totalMandatory": 12,
-    "complianceRate": 92,
+    "complianceRate": 100,
     "courses": [
       {
         "sn": 1,
@@ -72987,8 +72987,8 @@
       {
         "sn": 10,
         "title": "Writing Reports",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Dec 07, 2026",
         "isMandatory": true
       },
       {
@@ -76528,7 +76528,7 @@
         "sn": 2,
         "title": "Effective Communication",
         "status": "Completed",
-        "date": "Jun 09, 2026",
+        "date": "Dec 07, 2026",
         "isMandatory": true
       },
       {
@@ -76584,7 +76584,7 @@
         "sn": 10,
         "title": "Writing Reports",
         "status": "Completed",
-        "date": "Aug 25, 2026",
+        "date": "Dec 07, 2026",
         "isMandatory": true
       },
       {
@@ -76900,7 +76900,7 @@
         "sn": 2,
         "title": "Effective Communication",
         "status": "Completed",
-        "date": "Jul 07, 2026",
+        "date": "Dec 07, 2026",
         "isMandatory": true
       },
       {
@@ -76956,7 +76956,7 @@
         "sn": 10,
         "title": "Writing Reports",
         "status": "Completed",
-        "date": "Aug 25, 2026",
+        "date": "Dec 07, 2026",
         "isMandatory": true
       },
       {
@@ -86256,7 +86256,7 @@
         "sn": 10,
         "title": "Writing Reports",
         "status": "Completed",
-        "date": "Aug 19, 2026",
+        "date": "Dec 07, 2026",
         "isMandatory": true
       },
       {
@@ -87796,10 +87796,10 @@
     "name": "YOUSEF MUTIQ SALIMAN ALAMRANI",
     "position": "SECURITY GUARD",
     "project": "MGS3 Package 10/14 Secondment",
-    "completedCount": 3,
-    "missingCount": 10,
+    "completedCount": 4,
+    "missingCount": 9,
     "totalMandatory": 12,
-    "complianceRate": 17,
+    "complianceRate": 25,
     "courses": [
       {
         "sn": 1,
@@ -87812,7 +87812,7 @@
         "sn": 2,
         "title": "Effective Communication",
         "status": "Completed",
-        "date": "Nov 25, 2026",
+        "date": "Dec 07, 2026",
         "isMandatory": true
       },
       {
@@ -87867,8 +87867,8 @@
       {
         "sn": 10,
         "title": "Writing Reports",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Dec 07, 2026",
         "isMandatory": true
       },
       {
@@ -89036,10 +89036,10 @@
     "name": "ALI ABDULLAH ALI ALRAMADHAN",
     "position": "SECURITY GUARD",
     "project": "KBP Building Office Setup",
-    "completedCount": 8,
-    "missingCount": 4,
+    "completedCount": 9,
+    "missingCount": 3,
     "totalMandatory": 12,
-    "complianceRate": 67,
+    "complianceRate": 75,
     "courses": [
       {
         "sn": 1,
@@ -89107,8 +89107,8 @@
       {
         "sn": 10,
         "title": "Writing Reports",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Dec 07, 2026",
         "isMandatory": true
       },
       {
@@ -94740,10 +94740,10 @@
     "name": "HASSAN DHIYAA ALI ALMARHOON",
     "position": "SECURITY GUARD",
     "project": "UPGRADE TANK DEWATERING RASTNU",
-    "completedCount": 10,
-    "missingCount": 2,
+    "completedCount": 11,
+    "missingCount": 1,
     "totalMandatory": 12,
-    "complianceRate": 83,
+    "complianceRate": 92,
     "courses": [
       {
         "sn": 1,
@@ -94818,8 +94818,8 @@
       {
         "sn": 11,
         "title": "Search or Inspection",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Dec 08, 2026",
         "isMandatory": true
       },
       {
@@ -97344,10 +97344,10 @@
     "name": "AHMED ALI HABIB ALDERWASH",
     "position": "SECURITY GUARD",
     "project": "Security",
-    "completedCount": 13,
-    "missingCount": 1,
+    "completedCount": 14,
+    "missingCount": 0,
     "totalMandatory": 12,
-    "complianceRate": 92,
+    "complianceRate": 100,
     "courses": [
       {
         "sn": 1,
@@ -97415,8 +97415,8 @@
       {
         "sn": 10,
         "title": "Writing Reports",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Dec 07, 2026",
         "isMandatory": true
       },
       {
@@ -100196,10 +100196,10 @@
     "name": "MOHAMMED ALI MOHAMMED ALAMRI",
     "position": "SITE SECURITY SUPERVISOR",
     "project": "MGS3 Package 10/14 Secondment",
-    "completedCount": 1,
-    "missingCount": 15,
+    "completedCount": 2,
+    "missingCount": 14,
     "totalMandatory": 16,
-    "complianceRate": 6,
+    "complianceRate": 13,
     "courses": [
       {
         "sn": 1,
@@ -100267,8 +100267,8 @@
       {
         "sn": 10,
         "title": "Writing Reports",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Dec 07, 2026",
         "isMandatory": true
       },
       {
@@ -100320,10 +100320,10 @@
     "name": "HUSSAIN HABIB MAKI MUHESSIN",
     "position": "SECURITY GUARD",
     "project": "OMPP2- NA2 WUR",
-    "completedCount": 1,
-    "missingCount": 11,
+    "completedCount": 2,
+    "missingCount": 10,
     "totalMandatory": 12,
-    "complianceRate": 8,
+    "complianceRate": 17,
     "courses": [
       {
         "sn": 1,
@@ -100391,8 +100391,8 @@
       {
         "sn": 10,
         "title": "Writing Reports",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Dec 07, 2026",
         "isMandatory": true
       },
       {
@@ -100444,10 +100444,10 @@
     "name": "ABDULMAJEED BAKHEET SAFEER ALTHIYABI",
     "position": "SECURITY GUARD",
     "project": "MGS3 Package 10/14 Secondment",
-    "completedCount": 1,
-    "missingCount": 11,
+    "completedCount": 2,
+    "missingCount": 10,
     "totalMandatory": 12,
-    "complianceRate": 8,
+    "complianceRate": 17,
     "courses": [
       {
         "sn": 1,
@@ -100515,8 +100515,8 @@
       {
         "sn": 10,
         "title": "Writing Reports",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Dec 07, 2026",
         "isMandatory": true
       },
       {
