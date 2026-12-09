@@ -207,7 +207,7 @@
         "sn": 11,
         "title": "Search or Inspection",
         "status": "Completed",
-        "date": "Sep 15, 2026",
+        "date": "Dec 08, 2026",
         "isMandatory": true
       },
       {
@@ -2935,7 +2935,7 @@
         "sn": 11,
         "title": "Search or Inspection",
         "status": "Completed",
-        "date": "Jul 12, 2026",
+        "date": "Dec 08, 2026",
         "isMandatory": true
       },
       {
@@ -6035,7 +6035,7 @@
         "sn": 11,
         "title": "Search or Inspection",
         "status": "Completed",
-        "date": "Sep 15, 2026",
+        "date": "Dec 08, 2026",
         "isMandatory": true
       },
       {
@@ -18728,10 +18728,10 @@
     "name": "BASHIR ABDULLAH MOHAMMED ALRAJAL",
     "position": "SHIFT SECURITY SUPERVISOR",
     "project": "OMPP2- NA2 WUR",
-    "completedCount": 13,
-    "missingCount": 3,
+    "completedCount": 14,
+    "missingCount": 2,
     "totalMandatory": 15,
-    "complianceRate": 80,
+    "complianceRate": 87,
     "courses": [
       {
         "sn": 1,
@@ -18806,8 +18806,8 @@
       {
         "sn": 11,
         "title": "Search or Inspection",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Dec 08, 2026",
         "isMandatory": true
       },
       {
@@ -27487,7 +27487,7 @@
         "sn": 11,
         "title": "Search or Inspection",
         "status": "Completed",
-        "date": "Sep 09, 2026",
+        "date": "Dec 08, 2026",
         "isMandatory": true
       },
       {
@@ -28028,10 +28028,10 @@
     "name": "HUSSAIN ABDULLAH IBRAHIM ALBANAIY",
     "position": "SHIFT SECURITY SUPERVISOR",
     "project": "OMPP2- NA2 WUR",
-    "completedCount": 12,
-    "missingCount": 3,
+    "completedCount": 13,
+    "missingCount": 2,
     "totalMandatory": 15,
-    "complianceRate": 80,
+    "complianceRate": 87,
     "courses": [
       {
         "sn": 1,
@@ -28106,8 +28106,8 @@
       {
         "sn": 11,
         "title": "Search or Inspection",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Dec 08, 2026",
         "isMandatory": true
       },
       {
@@ -32988,10 +32988,10 @@
     "name": "AHMED SAAD SALEH ALKHALDI",
     "position": "SECURITY GUARD",
     "project": "OMPP2- NA2 WUR",
-    "completedCount": 13,
-    "missingCount": 1,
+    "completedCount": 14,
+    "missingCount": 0,
     "totalMandatory": 12,
-    "complianceRate": 92,
+    "complianceRate": 100,
     "courses": [
       {
         "sn": 1,
@@ -33066,8 +33066,8 @@
       {
         "sn": 11,
         "title": "Search or Inspection",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Dec 08, 2026",
         "isMandatory": true
       },
       {
@@ -45884,10 +45884,10 @@
     "name": "MOHAMMED KHALIL IBRAHIM ALAWWAS",
     "position": "SECURITY GUARD",
     "project": "OMPP2- SA2",
-    "completedCount": 7,
-    "missingCount": 7,
+    "completedCount": 8,
+    "missingCount": 6,
     "totalMandatory": 12,
-    "complianceRate": 42,
+    "complianceRate": 50,
     "courses": [
       {
         "sn": 1,
@@ -45962,8 +45962,8 @@
       {
         "sn": 11,
         "title": "Search or Inspection",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Dec 08, 2026",
         "isMandatory": true
       },
       {
@@ -51171,7 +51171,7 @@
         "sn": 11,
         "title": "Search or Inspection",
         "status": "Completed",
-        "date": "Sep 15, 2026",
+        "date": "Dec 08, 2026",
         "isMandatory": true
       },
       {
@@ -60588,7 +60588,7 @@
         "sn": 10,
         "title": "Writing Reports",
         "status": "Completed",
-        "date": "Aug 18, 2026",
+        "date": "Dec 07, 2026",
         "isMandatory": true
       },
       {
@@ -72499,7 +72499,7 @@
         "sn": 11,
         "title": "Search or Inspection",
         "status": "Completed",
-        "date": "Sep 09, 2026",
+        "date": "Dec 08, 2026",
         "isMandatory": true
       },
       {
@@ -89115,7 +89115,7 @@
         "sn": 11,
         "title": "Search or Inspection",
         "status": "Completed",
-        "date": "Sep 09, 2026",
+        "date": "Dec 08, 2026",
         "isMandatory": true
       },
       {
@@ -97423,7 +97423,7 @@
         "sn": 11,
         "title": "Search or Inspection",
         "status": "Completed",
-        "date": "Sep 09, 2026",
+        "date": "Dec 08, 2026",
         "isMandatory": true
       },
       {
@@ -100320,10 +100320,10 @@
     "name": "HUSSAIN HABIB MAKI MUHESSIN",
     "position": "SECURITY GUARD",
     "project": "OMPP2- NA2 WUR",
-    "completedCount": 2,
-    "missingCount": 10,
+    "completedCount": 3,
+    "missingCount": 9,
     "totalMandatory": 12,
-    "complianceRate": 17,
+    "complianceRate": 25,
     "courses": [
       {
         "sn": 1,
@@ -100398,8 +100398,8 @@
       {
         "sn": 11,
         "title": "Search or Inspection",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Dec 08, 2026",
         "isMandatory": true
       },
       {
