@@ -1120,10 +1120,10 @@
     "name": "GAZI NASER AL ABDALI",
     "position": "SECURITY GUARD",
     "project": "MGS3 Package 10/14 Secondment",
-    "completedCount": 12,
-    "missingCount": 2,
+    "completedCount": 13,
+    "missingCount": 1,
     "totalMandatory": 12,
-    "complianceRate": 83,
+    "complianceRate": 92,
     "courses": [
       {
         "sn": 1,
@@ -1212,8 +1212,8 @@
       {
         "sn": 13,
         "title": "Traffic Control",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Dec 09, 2026",
         "isMandatory": true
       },
       {
@@ -5212,10 +5212,10 @@
     "name": "RAAD ALI YAHYA ALHAKAMI",
     "position": "SECURITY GUARD",
     "project": "MGS3 Package 10/14 Secondment",
-    "completedCount": 11,
-    "missingCount": 3,
+    "completedCount": 13,
+    "missingCount": 1,
     "totalMandatory": 12,
-    "complianceRate": 75,
+    "complianceRate": 92,
     "courses": [
       {
         "sn": 1,
@@ -5290,8 +5290,8 @@
       {
         "sn": 11,
         "title": "Search or Inspection",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Dec 08, 2026",
         "isMandatory": true
       },
       {
@@ -5304,8 +5304,8 @@
       {
         "sn": 13,
         "title": "Traffic Control",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Dec 09, 2026",
         "isMandatory": true
       },
       {
@@ -6407,7 +6407,7 @@
         "sn": 11,
         "title": "Search or Inspection",
         "status": "Completed",
-        "date": "Nov 02, 2026",
+        "date": "Dec 08, 2026",
         "isMandatory": true
       },
       {
@@ -6421,7 +6421,7 @@
         "sn": 13,
         "title": "Traffic Control",
         "status": "Completed",
-        "date": "Nov 02, 2026",
+        "date": "Dec 09, 2026",
         "isMandatory": true
       },
       {
@@ -6452,10 +6452,10 @@
     "name": "OMAR MOHAMMED HASSAN HEBAH",
     "position": "SECURITY GUARD",
     "project": "MGS3 Package 10/14 Secondment",
-    "completedCount": 13,
-    "missingCount": 1,
+    "completedCount": 14,
+    "missingCount": 0,
     "totalMandatory": 12,
-    "complianceRate": 92,
+    "complianceRate": 100,
     "courses": [
       {
         "sn": 1,
@@ -6530,8 +6530,8 @@
       {
         "sn": 11,
         "title": "Search or Inspection",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Dec 08, 2026",
         "isMandatory": true
       },
       {
@@ -7072,10 +7072,10 @@
     "name": "AFEIF MASTUR ALMOUALED",
     "position": "SECURITY GUARD",
     "project": "MGS3 Package 10/14 Secondment",
-    "completedCount": 11,
-    "missingCount": 3,
+    "completedCount": 13,
+    "missingCount": 1,
     "totalMandatory": 12,
-    "complianceRate": 75,
+    "complianceRate": 92,
     "courses": [
       {
         "sn": 1,
@@ -7150,8 +7150,8 @@
       {
         "sn": 11,
         "title": "Search or Inspection",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Dec 08, 2026",
         "isMandatory": true
       },
       {
@@ -7164,8 +7164,8 @@
       {
         "sn": 13,
         "title": "Traffic Control",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Dec 09, 2026",
         "isMandatory": true
       },
       {
@@ -7320,10 +7320,10 @@
     "name": "MOHAMMED MUFRIJ ALSUBIEI",
     "position": "SECURITY GUARD",
     "project": "MGS3 Package 10/14 Secondment",
-    "completedCount": 12,
-    "missingCount": 2,
+    "completedCount": 14,
+    "missingCount": 0,
     "totalMandatory": 12,
-    "complianceRate": 83,
+    "complianceRate": 100,
     "courses": [
       {
         "sn": 1,
@@ -7398,8 +7398,8 @@
       {
         "sn": 11,
         "title": "Search or Inspection",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Dec 08, 2026",
         "isMandatory": true
       },
       {
@@ -7412,8 +7412,8 @@
       {
         "sn": 13,
         "title": "Traffic Control",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Dec 09, 2026",
         "isMandatory": true
       },
       {
@@ -10172,10 +10172,10 @@
     "name": "MAJED RASHED HUSAIN ALMALKI",
     "position": "SECURITY GUARD",
     "project": "MGS3 Package 10/14 Secondment",
-    "completedCount": 10,
-    "missingCount": 3,
+    "completedCount": 11,
+    "missingCount": 2,
     "totalMandatory": 12,
-    "complianceRate": 75,
+    "complianceRate": 83,
     "courses": [
       {
         "sn": 1,
@@ -10264,8 +10264,8 @@
       {
         "sn": 13,
         "title": "Traffic Control",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Dec 09, 2026",
         "isMandatory": true
       },
       {
@@ -10296,10 +10296,10 @@
     "name": "JUBRAN SULTAN AQSHAN ALBESHE",
     "position": "SECURITY GUARD",
     "project": "Shumayssi Camp - Makkah",
-    "completedCount": 13,
-    "missingCount": 1,
+    "completedCount": 14,
+    "missingCount": 0,
     "totalMandatory": 12,
-    "complianceRate": 92,
+    "complianceRate": 100,
     "courses": [
       {
         "sn": 1,
@@ -10388,8 +10388,8 @@
       {
         "sn": 13,
         "title": "Traffic Control",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Dec 09, 2026",
         "isMandatory": true
       },
       {
@@ -10792,10 +10792,10 @@
     "name": "FAROQ ABDULQADER MAHMOUD MERAN",
     "position": "SHIFT SECURITY SUPERVISOR",
     "project": "Shumayssi Camp - Makkah",
-    "completedCount": 15,
-    "missingCount": 1,
+    "completedCount": 16,
+    "missingCount": 0,
     "totalMandatory": 15,
-    "complianceRate": 93,
+    "complianceRate": 100,
     "courses": [
       {
         "sn": 1,
@@ -10871,7 +10871,7 @@
         "sn": 11,
         "title": "Search or Inspection",
         "status": "Completed",
-        "date": "Oct 12, 2026",
+        "date": "Dec 08, 2026",
         "isMandatory": true
       },
       {
@@ -10884,8 +10884,8 @@
       {
         "sn": 13,
         "title": "Traffic Control",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Dec 09, 2026",
         "isMandatory": true
       },
       {
@@ -11040,10 +11040,10 @@
     "name": "ABDULRAHMAN MOHAMMED HASSAN HAZAZI",
     "position": "SITE SECURITY SUPERVISOR",
     "project": "Shumayssi Camp - Makkah",
-    "completedCount": 15,
-    "missingCount": 1,
+    "completedCount": 16,
+    "missingCount": 0,
     "totalMandatory": 16,
-    "complianceRate": 94,
+    "complianceRate": 100,
     "courses": [
       {
         "sn": 1,
@@ -11119,7 +11119,7 @@
         "sn": 11,
         "title": "Search or Inspection",
         "status": "Completed",
-        "date": "Oct 12, 2026",
+        "date": "Dec 08, 2026",
         "isMandatory": true
       },
       {
@@ -11132,8 +11132,8 @@
       {
         "sn": 13,
         "title": "Traffic Control",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Dec 09, 2026",
         "isMandatory": true
       },
       {
@@ -11164,10 +11164,10 @@
     "name": "ABDULHADI ABDULLAH ABDULQADER",
     "position": "SECURITY GUARD",
     "project": "Shumayssi Camp - Makkah",
-    "completedCount": 13,
-    "missingCount": 1,
+    "completedCount": 14,
+    "missingCount": 0,
     "totalMandatory": 12,
-    "complianceRate": 92,
+    "complianceRate": 100,
     "courses": [
       {
         "sn": 1,
@@ -11256,8 +11256,8 @@
       {
         "sn": 13,
         "title": "Traffic Control",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Dec 09, 2026",
         "isMandatory": true
       },
       {
@@ -13396,10 +13396,10 @@
     "name": "HASSAN SAAD RASHED ALSHERIF",
     "position": "SECURITY GUARD",
     "project": "Shumayssi Camp - Makkah",
-    "completedCount": 13,
-    "missingCount": 1,
+    "completedCount": 14,
+    "missingCount": 0,
     "totalMandatory": 12,
-    "complianceRate": 92,
+    "complianceRate": 100,
     "courses": [
       {
         "sn": 1,
@@ -13488,8 +13488,8 @@
       {
         "sn": 13,
         "title": "Traffic Control",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Dec 09, 2026",
         "isMandatory": true
       },
       {
@@ -14264,10 +14264,10 @@
     "name": "RIZK MURAYZEY HAMED ALSUBHI",
     "position": "SECURITY GUARD",
     "project": "MGS3 Package 10/14 Secondment",
-    "completedCount": 8,
-    "missingCount": 5,
+    "completedCount": 9,
+    "missingCount": 4,
     "totalMandatory": 12,
-    "complianceRate": 58,
+    "complianceRate": 67,
     "courses": [
       {
         "sn": 1,
@@ -14342,8 +14342,8 @@
       {
         "sn": 11,
         "title": "Search or Inspection",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Dec 08, 2026",
         "isMandatory": true
       },
       {
@@ -15256,10 +15256,10 @@
     "name": "NABIL SAEED ABDULRASHID EMAM",
     "position": "SECURITY GUARD",
     "project": "MGS3 Package 10/14 Secondment",
-    "completedCount": 12,
-    "missingCount": 2,
+    "completedCount": 13,
+    "missingCount": 1,
     "totalMandatory": 12,
-    "complianceRate": 83,
+    "complianceRate": 92,
     "courses": [
       {
         "sn": 1,
@@ -15348,8 +15348,8 @@
       {
         "sn": 13,
         "title": "Traffic Control",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Dec 09, 2026",
         "isMandatory": true
       },
       {
@@ -16000,10 +16000,10 @@
     "name": "ABDULRAHIM MOHAMMED F YOUSEF",
     "position": "SECURITY GUARD",
     "project": "Shumayssi Camp - Makkah",
-    "completedCount": 13,
-    "missingCount": 1,
+    "completedCount": 14,
+    "missingCount": 0,
     "totalMandatory": 12,
-    "complianceRate": 92,
+    "complianceRate": 100,
     "courses": [
       {
         "sn": 1,
@@ -16078,8 +16078,8 @@
       {
         "sn": 11,
         "title": "Search or Inspection",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Dec 08, 2026",
         "isMandatory": true
       },
       {
@@ -20340,10 +20340,10 @@
     "name": "ADEEB MABREK MESFER ALHARBI",
     "position": "SECURITY GUARD",
     "project": "MGS3 Package 10/14 Secondment",
-    "completedCount": 8,
-    "missingCount": 6,
+    "completedCount": 9,
+    "missingCount": 5,
     "totalMandatory": 12,
-    "complianceRate": 50,
+    "complianceRate": 58,
     "courses": [
       {
         "sn": 1,
@@ -20432,8 +20432,8 @@
       {
         "sn": 13,
         "title": "Traffic Control",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Dec 09, 2026",
         "isMandatory": true
       },
       {
@@ -26416,10 +26416,10 @@
     "name": "SAMI HASSAN ALSHARIF",
     "position": "SECURITY GUARD",
     "project": "MGS3 Package 10/14 Secondment",
-    "completedCount": 8,
-    "missingCount": 5,
+    "completedCount": 10,
+    "missingCount": 3,
     "totalMandatory": 12,
-    "complianceRate": 58,
+    "complianceRate": 75,
     "courses": [
       {
         "sn": 1,
@@ -26494,8 +26494,8 @@
       {
         "sn": 11,
         "title": "Search or Inspection",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Dec 08, 2026",
         "isMandatory": true
       },
       {
@@ -26508,8 +26508,8 @@
       {
         "sn": 13,
         "title": "Traffic Control",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Dec 09, 2026",
         "isMandatory": true
       },
       {
@@ -27036,10 +27036,10 @@
     "name": "ALI AHMED ALI ALISSA",
     "position": "SECURITY GUARD",
     "project": "MGS3 Package 10/14 Secondment",
-    "completedCount": 11,
-    "missingCount": 3,
+    "completedCount": 12,
+    "missingCount": 2,
     "totalMandatory": 12,
-    "complianceRate": 75,
+    "complianceRate": 83,
     "courses": [
       {
         "sn": 1,
@@ -27128,8 +27128,8 @@
       {
         "sn": 13,
         "title": "Traffic Control",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Dec 09, 2026",
         "isMandatory": true
       },
       {
@@ -33732,10 +33732,10 @@
     "name": "ABDULLAH AHMED ATTIA ALHAYANI",
     "position": "SECURITY GUARD",
     "project": "MGS3 Package 10/14 Secondment",
-    "completedCount": 9,
-    "missingCount": 4,
+    "completedCount": 10,
+    "missingCount": 3,
     "totalMandatory": 12,
-    "complianceRate": 67,
+    "complianceRate": 75,
     "courses": [
       {
         "sn": 1,
@@ -33824,8 +33824,8 @@
       {
         "sn": 13,
         "title": "Traffic Control",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Dec 09, 2026",
         "isMandatory": true
       },
       {
@@ -42133,7 +42133,7 @@
         "sn": 13,
         "title": "Traffic Control",
         "status": "Completed",
-        "date": "Feb 04, 2026",
+        "date": "Dec 09, 2026",
         "isMandatory": true
       },
       {
@@ -43528,10 +43528,10 @@
     "name": "ABDULRAHMAN HILAL ASEFF ALOTAIBI",
     "position": "SECURITY GUARD",
     "project": "MGS3 Package 10/14 Secondment",
-    "completedCount": 11,
-    "missingCount": 3,
+    "completedCount": 12,
+    "missingCount": 2,
     "totalMandatory": 12,
-    "complianceRate": 75,
+    "complianceRate": 83,
     "courses": [
       {
         "sn": 1,
@@ -43620,8 +43620,8 @@
       {
         "sn": 13,
         "title": "Traffic Control",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Dec 09, 2026",
         "isMandatory": true
       },
       {
@@ -45016,10 +45016,10 @@
     "name": "FAHAD MUFLIH ZRAM ALBALAWI",
     "position": "SECURITY GUARD",
     "project": "MGS3 Package 10/14 Secondment",
-    "completedCount": 12,
-    "missingCount": 2,
+    "completedCount": 14,
+    "missingCount": 0,
     "totalMandatory": 12,
-    "complianceRate": 83,
+    "complianceRate": 100,
     "courses": [
       {
         "sn": 1,
@@ -45094,8 +45094,8 @@
       {
         "sn": 11,
         "title": "Search or Inspection",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Dec 08, 2026",
         "isMandatory": true
       },
       {
@@ -45108,8 +45108,8 @@
       {
         "sn": 13,
         "title": "Traffic Control",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Dec 09, 2026",
         "isMandatory": true
       },
       {
@@ -47744,10 +47744,10 @@
     "name": "SAAD OWAIDH MASOOD ALOMAYRI",
     "position": "SECURITY GUARD",
     "project": "MGS3 Package 10/14 Secondment",
-    "completedCount": 8,
-    "missingCount": 5,
+    "completedCount": 10,
+    "missingCount": 3,
     "totalMandatory": 12,
-    "complianceRate": 58,
+    "complianceRate": 75,
     "courses": [
       {
         "sn": 1,
@@ -47822,8 +47822,8 @@
       {
         "sn": 11,
         "title": "Search or Inspection",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Dec 08, 2026",
         "isMandatory": true
       },
       {
@@ -47836,8 +47836,8 @@
       {
         "sn": 13,
         "title": "Traffic Control",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Dec 09, 2026",
         "isMandatory": true
       },
       {
@@ -52952,10 +52952,10 @@
     "name": "SAIF MOHAMMAD HUSSAIN DAGHRIR",
     "position": "SECURITY GUARD",
     "project": "MGS3 Package 10/14 Secondment",
-    "completedCount": 8,
-    "missingCount": 5,
+    "completedCount": 9,
+    "missingCount": 4,
     "totalMandatory": 12,
-    "complianceRate": 58,
+    "complianceRate": 67,
     "courses": [
       {
         "sn": 1,
@@ -53044,8 +53044,8 @@
       {
         "sn": 13,
         "title": "Traffic Control",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Dec 09, 2026",
         "isMandatory": true
       },
       {
@@ -54068,10 +54068,10 @@
     "name": "TALAL MOHAMMED EID ALATAWI",
     "position": "SECURITY GUARD",
     "project": "MGS3 Package 10/14 Secondment",
-    "completedCount": 9,
-    "missingCount": 5,
+    "completedCount": 10,
+    "missingCount": 4,
     "totalMandatory": 12,
-    "complianceRate": 58,
+    "complianceRate": 67,
     "courses": [
       {
         "sn": 1,
@@ -54160,8 +54160,8 @@
       {
         "sn": 13,
         "title": "Traffic Control",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Dec 09, 2026",
         "isMandatory": true
       },
       {
@@ -54192,10 +54192,10 @@
     "name": "SULTAN AWDAH SAEED ALBALAWI",
     "position": "SECURITY GUARD",
     "project": "MGS3 Package 10/14 Secondment",
-    "completedCount": 8,
-    "missingCount": 5,
+    "completedCount": 10,
+    "missingCount": 3,
     "totalMandatory": 12,
-    "complianceRate": 58,
+    "complianceRate": 75,
     "courses": [
       {
         "sn": 1,
@@ -54270,8 +54270,8 @@
       {
         "sn": 11,
         "title": "Search or Inspection",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Dec 08, 2026",
         "isMandatory": true
       },
       {
@@ -54284,8 +54284,8 @@
       {
         "sn": 13,
         "title": "Traffic Control",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Dec 09, 2026",
         "isMandatory": true
       },
       {
@@ -56176,10 +56176,10 @@
     "name": "AMMAR AHMED MOHAMMED ALAHMADI",
     "position": "SECURITY GUARD",
     "project": "Jizan Refinery Restoration",
-    "completedCount": 11,
-    "missingCount": 3,
+    "completedCount": 13,
+    "missingCount": 1,
     "totalMandatory": 12,
-    "complianceRate": 75,
+    "complianceRate": 92,
     "courses": [
       {
         "sn": 1,
@@ -56254,8 +56254,8 @@
       {
         "sn": 11,
         "title": "Search or Inspection",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Dec 08, 2026",
         "isMandatory": true
       },
       {
@@ -56268,8 +56268,8 @@
       {
         "sn": 13,
         "title": "Traffic Control",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Dec 09, 2026",
         "isMandatory": true
       },
       {
@@ -60595,7 +60595,7 @@
         "sn": 11,
         "title": "Search or Inspection",
         "status": "Completed",
-        "date": "Nov 02, 2026",
+        "date": "Dec 08, 2026",
         "isMandatory": true
       },
       {
@@ -62004,10 +62004,10 @@
     "name": "SULTAN SULAIMAN MMAHL ALHARBI",
     "position": "SECURITY GUARD",
     "project": "MGS3 Package 10/14 Secondment",
-    "completedCount": 6,
-    "missingCount": 7,
+    "completedCount": 7,
+    "missingCount": 6,
     "totalMandatory": 12,
-    "complianceRate": 42,
+    "complianceRate": 50,
     "courses": [
       {
         "sn": 1,
@@ -62096,8 +62096,8 @@
       {
         "sn": 13,
         "title": "Traffic Control",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Dec 09, 2026",
         "isMandatory": true
       },
       {
@@ -66592,10 +66592,10 @@
     "name": "ZAYED SALAMAH SHAEN ALOMIRI",
     "position": "SECURITY GUARD",
     "project": "MGS3 Package 10/14 Secondment",
-    "completedCount": 9,
-    "missingCount": 5,
+    "completedCount": 10,
+    "missingCount": 4,
     "totalMandatory": 12,
-    "complianceRate": 58,
+    "complianceRate": 67,
     "courses": [
       {
         "sn": 1,
@@ -66684,8 +66684,8 @@
       {
         "sn": 13,
         "title": "Traffic Control",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Dec 09, 2026",
         "isMandatory": true
       },
       {
@@ -72792,10 +72792,10 @@
     "name": "KHALIL IBRAHIM MAHMOUD ALKHAIBARI",
     "position": "SECURITY GUARD",
     "project": "MGS3 Package 10/14 Secondment",
-    "completedCount": 11,
-    "missingCount": 3,
+    "completedCount": 12,
+    "missingCount": 2,
     "totalMandatory": 12,
-    "complianceRate": 75,
+    "complianceRate": 83,
     "courses": [
       {
         "sn": 1,
@@ -72870,8 +72870,8 @@
       {
         "sn": 11,
         "title": "Search or Inspection",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Dec 08, 2026",
         "isMandatory": true
       },
       {
@@ -73660,10 +73660,10 @@
     "name": "MOHAMMED SALEH RAFHIAN ALBALAWI",
     "position": "SECURITY GUARD",
     "project": "MGS3 Package 10/14 Secondment",
-    "completedCount": 12,
-    "missingCount": 2,
+    "completedCount": 13,
+    "missingCount": 1,
     "totalMandatory": 12,
-    "complianceRate": 83,
+    "complianceRate": 92,
     "courses": [
       {
         "sn": 1,
@@ -73752,8 +73752,8 @@
       {
         "sn": 13,
         "title": "Traffic Control",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Dec 09, 2026",
         "isMandatory": true
       },
       {
@@ -74032,10 +74032,10 @@
     "name": "SALEEM SUMAYM SALEM ALRIQABI",
     "position": "SECURITY GUARD",
     "project": "MGS3 Package 10/14 Secondment",
-    "completedCount": 9,
-    "missingCount": 4,
+    "completedCount": 11,
+    "missingCount": 2,
     "totalMandatory": 12,
-    "complianceRate": 67,
+    "complianceRate": 83,
     "courses": [
       {
         "sn": 1,
@@ -74110,8 +74110,8 @@
       {
         "sn": 11,
         "title": "Search or Inspection",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Dec 08, 2026",
         "isMandatory": true
       },
       {
@@ -74124,8 +74124,8 @@
       {
         "sn": 13,
         "title": "Traffic Control",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Dec 09, 2026",
         "isMandatory": true
       },
       {
@@ -75892,10 +75892,10 @@
     "name": "WALEED ALI MOHAMMED MOBARKI",
     "position": "SECURITY GUARD",
     "project": "MGS3 Package 10/14 Secondment",
-    "completedCount": 13,
-    "missingCount": 1,
+    "completedCount": 14,
+    "missingCount": 0,
     "totalMandatory": 12,
-    "complianceRate": 92,
+    "complianceRate": 100,
     "courses": [
       {
         "sn": 1,
@@ -75984,8 +75984,8 @@
       {
         "sn": 13,
         "title": "Traffic Control",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Dec 09, 2026",
         "isMandatory": true
       },
       {
@@ -76016,10 +76016,10 @@
     "name": "FAISAL NAWAF HSEEN ALBALWI",
     "position": "SECURITY GUARD",
     "project": "Jizan Refinery Restoration",
-    "completedCount": 9,
-    "missingCount": 3,
+    "completedCount": 10,
+    "missingCount": 2,
     "totalMandatory": 12,
-    "complianceRate": 75,
+    "complianceRate": 83,
     "courses": [
       {
         "sn": 1,
@@ -76108,8 +76108,8 @@
       {
         "sn": 13,
         "title": "Traffic Control",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Dec 09, 2026",
         "isMandatory": true
       },
       {
@@ -76591,7 +76591,7 @@
         "sn": 11,
         "title": "Search or Inspection",
         "status": "Completed",
-        "date": "Nov 02, 2026",
+        "date": "Dec 08, 2026",
         "isMandatory": true
       },
       {
@@ -76636,10 +76636,10 @@
     "name": "MARWAN JAMAL SALIM ALGHURAYDH",
     "position": "SECURITY GUARD",
     "project": "MGS3 Package 10/14 Secondment",
-    "completedCount": 9,
-    "missingCount": 4,
+    "completedCount": 10,
+    "missingCount": 3,
     "totalMandatory": 12,
-    "complianceRate": 67,
+    "complianceRate": 75,
     "courses": [
       {
         "sn": 1,
@@ -76728,8 +76728,8 @@
       {
         "sn": 13,
         "title": "Traffic Control",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Dec 09, 2026",
         "isMandatory": true
       },
       {
@@ -76977,7 +76977,7 @@
         "sn": 13,
         "title": "Traffic Control",
         "status": "Completed",
-        "date": "Nov 02, 2026",
+        "date": "Dec 09, 2026",
         "isMandatory": true
       },
       {
@@ -83673,7 +83673,7 @@
         "sn": 13,
         "title": "Traffic Control",
         "status": "Completed",
-        "date": "Nov 02, 2026",
+        "date": "Dec 09, 2026",
         "isMandatory": true
       },
       {
@@ -89904,10 +89904,10 @@
     "name": "FAISAL HASSAN ABDULLAH ALZAHRANI",
     "position": "SECURITY GUARD",
     "project": "MGS3 Package 10/14 Secondment",
-    "completedCount": 12,
-    "missingCount": 2,
+    "completedCount": 13,
+    "missingCount": 1,
     "totalMandatory": 12,
-    "complianceRate": 83,
+    "complianceRate": 92,
     "courses": [
       {
         "sn": 1,
@@ -89996,8 +89996,8 @@
       {
         "sn": 13,
         "title": "Traffic Control",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Dec 09, 2026",
         "isMandatory": true
       },
       {
@@ -90028,10 +90028,10 @@
     "name": "MOHAMMED ALI MOHAMMED ALASIRI",
     "position": "SECURITY GUARD",
     "project": "MGS3 Package 10/14 Secondment",
-    "completedCount": 10,
-    "missingCount": 4,
+    "completedCount": 12,
+    "missingCount": 2,
     "totalMandatory": 12,
-    "complianceRate": 67,
+    "complianceRate": 83,
     "courses": [
       {
         "sn": 1,
@@ -90106,8 +90106,8 @@
       {
         "sn": 11,
         "title": "Search or Inspection",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Dec 08, 2026",
         "isMandatory": true
       },
       {
@@ -90120,8 +90120,8 @@
       {
         "sn": 13,
         "title": "Traffic Control",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Dec 09, 2026",
         "isMandatory": true
       },
       {
@@ -90524,10 +90524,10 @@
     "name": "BADER ABDULLAH SAAD ALMALKI",
     "position": "SECURITY GUARD",
     "project": "Jizan Refinery Restoration",
-    "completedCount": 9,
-    "missingCount": 5,
+    "completedCount": 11,
+    "missingCount": 3,
     "totalMandatory": 12,
-    "complianceRate": 58,
+    "complianceRate": 75,
     "courses": [
       {
         "sn": 1,
@@ -90602,8 +90602,8 @@
       {
         "sn": 11,
         "title": "Search or Inspection",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Dec 08, 2026",
         "isMandatory": true
       },
       {
@@ -90616,8 +90616,8 @@
       {
         "sn": 13,
         "title": "Traffic Control",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Dec 09, 2026",
         "isMandatory": true
       },
       {
@@ -97096,10 +97096,10 @@
     "name": "OMAR IBRAHIM HASSSNI ALHAYMI",
     "position": "SECURITY GUARD",
     "project": "MGS3 Package 10/14 Secondment",
-    "completedCount": 12,
-    "missingCount": 2,
+    "completedCount": 13,
+    "missingCount": 1,
     "totalMandatory": 12,
-    "complianceRate": 83,
+    "complianceRate": 92,
     "courses": [
       {
         "sn": 1,
@@ -97188,8 +97188,8 @@
       {
         "sn": 13,
         "title": "Traffic Control",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Dec 09, 2026",
         "isMandatory": true
       },
       {
@@ -97840,10 +97840,10 @@
     "name": "WASEEM MOHAMMED YAHY ALAMI",
     "position": "SECURITY GUARD",
     "project": "MGS3 Package 10/14 Secondment",
-    "completedCount": 8,
-    "missingCount": 5,
+    "completedCount": 9,
+    "missingCount": 4,
     "totalMandatory": 12,
-    "complianceRate": 58,
+    "complianceRate": 67,
     "courses": [
       {
         "sn": 1,
@@ -97918,8 +97918,8 @@
       {
         "sn": 11,
         "title": "Search or Inspection",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Dec 08, 2026",
         "isMandatory": true
       },
       {
@@ -100196,10 +100196,10 @@
     "name": "MOHAMMED ALI MOHAMMED ALAMRI",
     "position": "SITE SECURITY SUPERVISOR",
     "project": "MGS3 Package 10/14 Secondment",
-    "completedCount": 2,
-    "missingCount": 14,
+    "completedCount": 3,
+    "missingCount": 13,
     "totalMandatory": 16,
-    "complianceRate": 13,
+    "complianceRate": 19,
     "courses": [
       {
         "sn": 1,
@@ -100288,8 +100288,8 @@
       {
         "sn": 13,
         "title": "Traffic Control",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Dec 09, 2026",
         "isMandatory": true
       },
       {
@@ -100444,10 +100444,10 @@
     "name": "ABDULMAJEED BAKHEET SAFEER ALTHIYABI",
     "position": "SECURITY GUARD",
     "project": "MGS3 Package 10/14 Secondment",
-    "completedCount": 2,
-    "missingCount": 10,
+    "completedCount": 4,
+    "missingCount": 8,
     "totalMandatory": 12,
-    "complianceRate": 17,
+    "complianceRate": 33,
     "courses": [
       {
         "sn": 1,
@@ -100522,8 +100522,8 @@
       {
         "sn": 11,
         "title": "Search or Inspection",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Dec 08, 2026",
         "isMandatory": true
       },
       {
@@ -100536,8 +100536,8 @@
       {
         "sn": 13,
         "title": "Traffic Control",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Dec 09, 2026",
         "isMandatory": true
       },
       {
