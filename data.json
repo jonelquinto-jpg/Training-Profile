@@ -235,7 +235,7 @@
         "sn": 15,
         "title": "Radio and Telephone Ethics",
         "status": "Completed",
-        "date": "Jul 09, 2026",
+        "date": "Dec 13, 2026",
         "isMandatory": true
       },
       {
@@ -2963,7 +2963,7 @@
         "sn": 15,
         "title": "Radio and Telephone Ethics",
         "status": "Completed",
-        "date": "Jul 12, 2026",
+        "date": "Dec 13, 2026",
         "isMandatory": true
       },
       {
@@ -11676,7 +11676,7 @@
         "sn": 2,
         "title": "Effective Communication",
         "status": "Completed",
-        "date": "Nov 23, 2026",
+        "date": "Nov 25, 2026",
         "isMandatory": true
       },
       {
@@ -20108,7 +20108,7 @@
         "sn": 2,
         "title": "Effective Communication",
         "status": "Completed",
-        "date": "Nov 23, 2026",
+        "date": "Nov 25, 2026",
         "isMandatory": true
       },
       {
@@ -25068,7 +25068,7 @@
         "sn": 2,
         "title": "Effective Communication",
         "status": "Completed",
-        "date": "Nov 23, 2026",
+        "date": "Nov 25, 2026",
         "isMandatory": true
       },
       {
@@ -25936,7 +25936,7 @@
         "sn": 2,
         "title": "Effective Communication",
         "status": "Completed",
-        "date": "Nov 23, 2026",
+        "date": "Nov 25, 2026",
         "isMandatory": true
       },
       {
@@ -26184,7 +26184,7 @@
         "sn": 2,
         "title": "Effective Communication",
         "status": "Completed",
-        "date": "Nov 23, 2026",
+        "date": "Nov 25, 2026",
         "isMandatory": true
       },
       {
@@ -27408,10 +27408,10 @@
     "name": "MEDKER OMAIR MAFRAH ALBISHI",
     "position": "SECURITY GUARD",
     "project": "KBP Building Office Setup",
-    "completedCount": 11,
-    "missingCount": 2,
+    "completedCount": 12,
+    "missingCount": 1,
     "totalMandatory": 12,
-    "complianceRate": 83,
+    "complianceRate": 92,
     "courses": [
       {
         "sn": 1,
@@ -27514,8 +27514,8 @@
       {
         "sn": 15,
         "title": "Radio and Telephone Ethics",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Dec 13, 2026",
         "isMandatory": true
       },
       {
@@ -27532,10 +27532,10 @@
     "name": "ABDULLAH ALI ABDULLAH ALRAMADHAN",
     "position": "SHIFT SECURITY SUPERVISOR",
     "project": "OMPP2- SA4",
-    "completedCount": 11,
-    "missingCount": 4,
+    "completedCount": 12,
+    "missingCount": 3,
     "totalMandatory": 15,
-    "complianceRate": 73,
+    "complianceRate": 80,
     "courses": [
       {
         "sn": 1,
@@ -27638,8 +27638,8 @@
       {
         "sn": 15,
         "title": "Radio and Telephone Ethics",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Dec 13, 2026",
         "isMandatory": true
       },
       {
@@ -32864,10 +32864,10 @@
     "name": "HUSSAIN TAHER JASSIM ALKHALEFAH",
     "position": "SHIFT SECURITY SUPERVISOR",
     "project": "OMPP2- SA4",
-    "completedCount": 12,
-    "missingCount": 3,
+    "completedCount": 13,
+    "missingCount": 2,
     "totalMandatory": 15,
-    "complianceRate": 80,
+    "complianceRate": 87,
     "courses": [
       {
         "sn": 1,
@@ -32970,8 +32970,8 @@
       {
         "sn": 15,
         "title": "Radio and Telephone Ethics",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Dec 13, 2026",
         "isMandatory": true
       },
       {
@@ -38832,7 +38832,7 @@
         "sn": 2,
         "title": "Effective Communication",
         "status": "Completed",
-        "date": "Nov 23, 2026",
+        "date": "Nov 25, 2026",
         "isMandatory": true
       },
       {
@@ -39700,7 +39700,7 @@
         "sn": 2,
         "title": "Effective Communication",
         "status": "Completed",
-        "date": "Nov 23, 2026",
+        "date": "Nov 25, 2026",
         "isMandatory": true
       },
       {
@@ -42180,7 +42180,7 @@
         "sn": 2,
         "title": "Effective Communication",
         "status": "Completed",
-        "date": "Nov 23, 2026",
+        "date": "Nov 25, 2026",
         "isMandatory": true
       },
       {
@@ -42676,7 +42676,7 @@
         "sn": 2,
         "title": "Effective Communication",
         "status": "Completed",
-        "date": "Nov 23, 2026",
+        "date": "Nov 25, 2026",
         "isMandatory": true
       },
       {
@@ -44412,7 +44412,7 @@
         "sn": 2,
         "title": "Effective Communication",
         "status": "Completed",
-        "date": "Nov 23, 2026",
+        "date": "Nov 25, 2026",
         "isMandatory": true
       },
       {
@@ -47140,7 +47140,7 @@
         "sn": 2,
         "title": "Effective Communication",
         "status": "Completed",
-        "date": "Nov 23, 2026",
+        "date": "Nov 25, 2026",
         "isMandatory": true
       },
       {
@@ -48132,7 +48132,7 @@
         "sn": 2,
         "title": "Effective Communication",
         "status": "Completed",
-        "date": "Nov 23, 2026",
+        "date": "Nov 25, 2026",
         "isMandatory": true
       },
       {
@@ -49992,7 +49992,7 @@
         "sn": 2,
         "title": "Effective Communication",
         "status": "Completed",
-        "date": "Nov 23, 2026",
+        "date": "Nov 25, 2026",
         "isMandatory": true
       },
       {
@@ -50116,7 +50116,7 @@
         "sn": 2,
         "title": "Effective Communication",
         "status": "Completed",
-        "date": "Nov 23, 2026",
+        "date": "Nov 25, 2026",
         "isMandatory": true
       },
       {
@@ -51480,7 +51480,7 @@
         "sn": 2,
         "title": "Effective Communication",
         "status": "Completed",
-        "date": "Nov 23, 2026",
+        "date": "Nov 25, 2026",
         "isMandatory": true
       },
       {
@@ -52224,7 +52224,7 @@
         "sn": 2,
         "title": "Effective Communication",
         "status": "Completed",
-        "date": "Nov 23, 2026",
+        "date": "Nov 25, 2026",
         "isMandatory": true
       },
       {
@@ -53803,7 +53803,7 @@
         "sn": 15,
         "title": "Radio and Telephone Ethics",
         "status": "Completed",
-        "date": "Apr 05, 2026",
+        "date": "Dec 13, 2026",
         "isMandatory": true
       },
       {
@@ -68559,7 +68559,7 @@
         "sn": 15,
         "title": "Radio and Telephone Ethics",
         "status": "Completed",
-        "date": "Apr 05, 2026",
+        "date": "Dec 13, 2026",
         "isMandatory": true
       },
       {
@@ -72420,10 +72420,10 @@
     "name": "NIZAR MAHDI ALI ALALWIYAT",
     "position": "SECURITY GUARD",
     "project": "KBP Building Office Setup",
-    "completedCount": 10,
-    "missingCount": 3,
+    "completedCount": 11,
+    "missingCount": 2,
     "totalMandatory": 12,
-    "complianceRate": 75,
+    "complianceRate": 83,
     "courses": [
       {
         "sn": 1,
@@ -72526,8 +72526,8 @@
       {
         "sn": 15,
         "title": "Radio and Telephone Ethics",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Dec 13, 2026",
         "isMandatory": true
       },
       {
@@ -76388,10 +76388,10 @@
     "name": "ABDULRAHMAN SHAFI HAMUD ALDAWSARI",
     "position": "SECURITY GUARD",
     "project": "OMPP2- SA2",
-    "completedCount": 12,
-    "missingCount": 1,
+    "completedCount": 13,
+    "missingCount": 0,
     "totalMandatory": 12,
-    "complianceRate": 92,
+    "complianceRate": 100,
     "courses": [
       {
         "sn": 1,
@@ -76494,8 +76494,8 @@
       {
         "sn": 15,
         "title": "Radio and Telephone Ethics",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Dec 13, 2026",
         "isMandatory": true
       },
       {
@@ -80496,7 +80496,7 @@
         "sn": 2,
         "title": "Effective Communication",
         "status": "Completed",
-        "date": "Nov 23, 2026",
+        "date": "Nov 25, 2026",
         "isMandatory": true
       },
       {
@@ -81364,7 +81364,7 @@
         "sn": 2,
         "title": "Effective Communication",
         "status": "Completed",
-        "date": "Nov 23, 2026",
+        "date": "Nov 25, 2026",
         "isMandatory": true
       },
       {
@@ -87316,7 +87316,7 @@
         "sn": 2,
         "title": "Effective Communication",
         "status": "Completed",
-        "date": "Nov 23, 2026",
+        "date": "Nov 25, 2026",
         "isMandatory": true
       },
       {
@@ -89036,10 +89036,10 @@
     "name": "ALI ABDULLAH ALI ALRAMADHAN",
     "position": "SECURITY GUARD",
     "project": "KBP Building Office Setup",
-    "completedCount": 9,
-    "missingCount": 3,
+    "completedCount": 10,
+    "missingCount": 2,
     "totalMandatory": 12,
-    "complianceRate": 75,
+    "complianceRate": 83,
     "courses": [
       {
         "sn": 1,
@@ -89142,8 +89142,8 @@
       {
         "sn": 15,
         "title": "Radio and Telephone Ethics",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Dec 13, 2026",
         "isMandatory": true
       },
       {
@@ -96244,7 +96244,7 @@
         "sn": 2,
         "title": "Effective Communication",
         "status": "Completed",
-        "date": "Nov 23, 2026",
+        "date": "Nov 25, 2026",
         "isMandatory": true
       },
       {
@@ -96492,7 +96492,7 @@
         "sn": 2,
         "title": "Effective Communication",
         "status": "Completed",
-        "date": "Nov 23, 2026",
+        "date": "Nov 25, 2026",
         "isMandatory": true
       },
       {
