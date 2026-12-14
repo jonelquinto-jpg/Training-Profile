@@ -11669,7 +11669,7 @@
         "sn": 1,
         "title": "Basic Principles of Security",
         "status": "Completed",
-        "date": "Aug 26, 2026",
+        "date": "Nov 29, 2026",
         "isMandatory": true
       },
       {
@@ -11774,7 +11774,7 @@
         "sn": 16,
         "title": "Security Sense & Body Language",
         "status": "Completed",
-        "date": "Nov 04, 2026",
+        "date": "Dec 01, 2026",
         "isMandatory": true
       }
     ]
@@ -12775,7 +12775,7 @@
     "empId": "72144",
     "name": "SALEH MAHDI SALMAN ALBANDARI",
     "position": "SECURITY GUARD",
-    "project": "Camp 2 - Jubail",
+    "project": "Fadhili Gas PKg6 UpdownStream",
     "completedCount": 10,
     "missingCount": 4,
     "totalMandatory": 12,
@@ -17363,7 +17363,7 @@
     "empId": "72863",
     "name": "SALMAN MOHAMMED SALMAN ALSAID",
     "position": "SECURITY GUARD",
-    "project": "Camp 2 - Jubail",
+    "project": "OMPP2- SA4",
     "completedCount": 6,
     "missingCount": 7,
     "totalMandatory": 12,
@@ -18108,10 +18108,10 @@
     "name": "MOHAMMED HUSSAIN MOHAMMED ALKHAMIS",
     "position": "SECURITY GUARD",
     "project": "OMPP2- SA4",
-    "completedCount": 10,
-    "missingCount": 2,
+    "completedCount": 11,
+    "missingCount": 1,
     "totalMandatory": 12,
-    "complianceRate": 83,
+    "complianceRate": 92,
     "courses": [
       {
         "sn": 1,
@@ -18200,8 +18200,8 @@
       {
         "sn": 13,
         "title": "Traffic Control",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Dec 09, 2026",
         "isMandatory": true
       },
       {
@@ -20101,7 +20101,7 @@
         "sn": 1,
         "title": "Basic Principles of Security",
         "status": "Completed",
-        "date": "Aug 26, 2026",
+        "date": "Nov 29, 2026",
         "isMandatory": true
       },
       {
@@ -20206,7 +20206,7 @@
         "sn": 16,
         "title": "Security Sense & Body Language",
         "status": "Completed",
-        "date": "Nov 04, 2026",
+        "date": "Dec 01, 2026",
         "isMandatory": true
       }
     ]
@@ -20836,10 +20836,10 @@
     "name": "AHMED MOHAMMED ALI ABO KHODER",
     "position": "SHIFT SECURITY SUPERVISOR",
     "project": "OMPP2- SA4",
-    "completedCount": 12,
-    "missingCount": 4,
+    "completedCount": 13,
+    "missingCount": 3,
     "totalMandatory": 15,
-    "complianceRate": 73,
+    "complianceRate": 80,
     "courses": [
       {
         "sn": 1,
@@ -20928,8 +20928,8 @@
       {
         "sn": 13,
         "title": "Traffic Control",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Dec 09, 2026",
         "isMandatory": true
       },
       {
@@ -21828,10 +21828,10 @@
     "name": "ZAKARIA HUSSAIN MOHAMMED ALQATTAN",
     "position": "SECURITY GUARD",
     "project": "OMPP2- SA4",
-    "completedCount": 12,
-    "missingCount": 1,
+    "completedCount": 13,
+    "missingCount": 0,
     "totalMandatory": 12,
-    "complianceRate": 92,
+    "complianceRate": 100,
     "courses": [
       {
         "sn": 1,
@@ -21920,8 +21920,8 @@
       {
         "sn": 13,
         "title": "Traffic Control",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Dec 09, 2026",
         "isMandatory": true
       },
       {
@@ -24184,10 +24184,10 @@
     "name": "HUSSAIN MARZOUQ ALDELAIM",
     "position": "SECURITY GUARD",
     "project": "OMPP2- SA4",
-    "completedCount": 10,
-    "missingCount": 2,
+    "completedCount": 11,
+    "missingCount": 1,
     "totalMandatory": 12,
-    "complianceRate": 83,
+    "complianceRate": 92,
     "courses": [
       {
         "sn": 1,
@@ -24276,8 +24276,8 @@
       {
         "sn": 13,
         "title": "Traffic Control",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Dec 09, 2026",
         "isMandatory": true
       },
       {
@@ -25052,16 +25052,16 @@
     "name": "SALEH ALI AL ATHEM",
     "position": "SECURITY GUARD",
     "project": "OMPP2- SA4",
-    "completedCount": 9,
-    "missingCount": 4,
+    "completedCount": 11,
+    "missingCount": 2,
     "totalMandatory": 12,
-    "complianceRate": 67,
+    "complianceRate": 83,
     "courses": [
       {
         "sn": 1,
         "title": "Basic Principles of Security",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Nov 29, 2026",
         "isMandatory": true
       },
       {
@@ -25123,8 +25123,8 @@
       {
         "sn": 10,
         "title": "Writing Reports",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Dec 07, 2026",
         "isMandatory": true
       },
       {
@@ -25166,7 +25166,7 @@
         "sn": 16,
         "title": "Security Sense & Body Language",
         "status": "Completed",
-        "date": "Nov 04, 2026",
+        "date": "Dec 01, 2026",
         "isMandatory": true
       }
     ]
@@ -25300,10 +25300,10 @@
     "name": "SALEM DAKEELE AL MARRI",
     "position": "SECURITY GUARD",
     "project": "OMPP2- SA4",
-    "completedCount": 9,
-    "missingCount": 3,
+    "completedCount": 10,
+    "missingCount": 2,
     "totalMandatory": 12,
-    "complianceRate": 75,
+    "complianceRate": 83,
     "courses": [
       {
         "sn": 1,
@@ -25371,8 +25371,8 @@
       {
         "sn": 10,
         "title": "Writing Reports",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Dec 07, 2026",
         "isMandatory": true
       },
       {
@@ -25929,7 +25929,7 @@
         "sn": 1,
         "title": "Basic Principles of Security",
         "status": "Completed",
-        "date": "Aug 11, 2026",
+        "date": "Nov 29, 2026",
         "isMandatory": true
       },
       {
@@ -26034,7 +26034,7 @@
         "sn": 16,
         "title": "Security Sense & Body Language",
         "status": "Completed",
-        "date": "Nov 04, 2026",
+        "date": "Dec 01, 2026",
         "isMandatory": true
       }
     ]
@@ -26177,7 +26177,7 @@
         "sn": 1,
         "title": "Basic Principles of Security",
         "status": "Completed",
-        "date": "Aug 26, 2026",
+        "date": "Nov 29, 2026",
         "isMandatory": true
       },
       {
@@ -26282,7 +26282,7 @@
         "sn": 16,
         "title": "Security Sense & Body Language",
         "status": "Completed",
-        "date": "Nov 04, 2026",
+        "date": "Dec 01, 2026",
         "isMandatory": true
       }
     ]
@@ -27656,10 +27656,10 @@
     "name": "MOHAMMED JABER SALAM ALMARRI",
     "position": "SECURITY GUARD",
     "project": "OMPP2- SA4",
-    "completedCount": 13,
-    "missingCount": 1,
+    "completedCount": 14,
+    "missingCount": 0,
     "totalMandatory": 12,
-    "complianceRate": 92,
+    "complianceRate": 100,
     "courses": [
       {
         "sn": 1,
@@ -27769,8 +27769,8 @@
       {
         "sn": 16,
         "title": "Security Sense & Body Language",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Nov 30, 2026",
         "isMandatory": true
       }
     ]
@@ -30384,10 +30384,10 @@
     "name": "ABDULJALIL ALI TAHER ALBELADI",
     "position": "SECURITY GUARD",
     "project": "OMPP2- SA4",
-    "completedCount": 13,
-    "missingCount": 1,
+    "completedCount": 14,
+    "missingCount": 0,
     "totalMandatory": 12,
-    "complianceRate": 92,
+    "complianceRate": 100,
     "courses": [
       {
         "sn": 1,
@@ -30497,8 +30497,8 @@
       {
         "sn": 16,
         "title": "Security Sense & Body Language",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Nov 30, 2026",
         "isMandatory": true
       }
     ]
@@ -30508,10 +30508,10 @@
     "name": "DAWOOD SALMAN SALEM ALBAKHAIT",
     "position": "SHIFT SECURITY SUPERVISOR",
     "project": "OMPP2- SA4",
-    "completedCount": 12,
-    "missingCount": 4,
+    "completedCount": 14,
+    "missingCount": 2,
     "totalMandatory": 15,
-    "complianceRate": 73,
+    "complianceRate": 87,
     "courses": [
       {
         "sn": 1,
@@ -30586,8 +30586,8 @@
       {
         "sn": 11,
         "title": "Search or Inspection",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Dec 08, 2026",
         "isMandatory": true
       },
       {
@@ -30600,8 +30600,8 @@
       {
         "sn": 13,
         "title": "Traffic Control",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Dec 09, 2026",
         "isMandatory": true
       },
       {
@@ -33360,10 +33360,10 @@
     "name": "ABDULLAH HABIB HABIB ALKHALIFAH",
     "position": "SECURITY GUARD",
     "project": "OMPP2- SA4",
-    "completedCount": 13,
-    "missingCount": 1,
+    "completedCount": 14,
+    "missingCount": 0,
     "totalMandatory": 12,
-    "complianceRate": 92,
+    "complianceRate": 100,
     "courses": [
       {
         "sn": 1,
@@ -33473,8 +33473,8 @@
       {
         "sn": 16,
         "title": "Security Sense & Body Language",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Nov 30, 2026",
         "isMandatory": true
       }
     ]
@@ -33484,10 +33484,10 @@
     "name": "MOHAMMED ALI YASIN ALDULAIM",
     "position": "SECURITY GUARD",
     "project": "OMPP2- SA4",
-    "completedCount": 12,
-    "missingCount": 1,
+    "completedCount": 13,
+    "missingCount": 0,
     "totalMandatory": 12,
-    "complianceRate": 92,
+    "complianceRate": 100,
     "courses": [
       {
         "sn": 1,
@@ -33576,8 +33576,8 @@
       {
         "sn": 13,
         "title": "Traffic Control",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Dec 09, 2026",
         "isMandatory": true
       },
       {
@@ -38825,7 +38825,7 @@
         "sn": 1,
         "title": "Basic Principles of Security",
         "status": "Completed",
-        "date": "Aug 26, 2026",
+        "date": "Nov 29, 2026",
         "isMandatory": true
       },
       {
@@ -38930,7 +38930,7 @@
         "sn": 16,
         "title": "Security Sense & Body Language",
         "status": "Completed",
-        "date": "Nov 04, 2026",
+        "date": "Dec 01, 2026",
         "isMandatory": true
       }
     ]
@@ -39136,7 +39136,7 @@
         "sn": 10,
         "title": "Writing Reports",
         "status": "Completed",
-        "date": "Sep 01, 2026",
+        "date": "Dec 07, 2026",
         "isMandatory": true
       },
       {
@@ -39684,16 +39684,16 @@
     "name": "JABER MOHAMMED JABER ALMARRI",
     "position": "SECURITY GUARD",
     "project": "OMPP2- SA4",
-    "completedCount": 9,
-    "missingCount": 4,
+    "completedCount": 10,
+    "missingCount": 3,
     "totalMandatory": 12,
-    "complianceRate": 67,
+    "complianceRate": 75,
     "courses": [
       {
         "sn": 1,
         "title": "Basic Principles of Security",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Nov 29, 2026",
         "isMandatory": true
       },
       {
@@ -39798,7 +39798,7 @@
         "sn": 16,
         "title": "Security Sense & Body Language",
         "status": "Completed",
-        "date": "Nov 04, 2026",
+        "date": "Dec 01, 2026",
         "isMandatory": true
       }
     ]
@@ -41915,7 +41915,7 @@
     "empId": "76023",
     "name": "NASSER MOHAMMED NASSER ALQAHTANI",
     "position": "SECURITY GUARD",
-    "project": "Plant, Machinery & Vehicles",
+    "project": "Camp 2 - Jubail",
     "completedCount": 5,
     "missingCount": 9,
     "totalMandatory": 12,
@@ -42173,7 +42173,7 @@
         "sn": 1,
         "title": "Basic Principles of Security",
         "status": "Completed",
-        "date": "Aug 26, 2026",
+        "date": "Nov 29, 2026",
         "isMandatory": true
       },
       {
@@ -42278,7 +42278,7 @@
         "sn": 16,
         "title": "Security Sense & Body Language",
         "status": "Completed",
-        "date": "Nov 04, 2026",
+        "date": "Dec 01, 2026",
         "isMandatory": true
       }
     ]
@@ -42669,7 +42669,7 @@
         "sn": 1,
         "title": "Basic Principles of Security",
         "status": "Completed",
-        "date": "Aug 26, 2026",
+        "date": "Nov 29, 2026",
         "isMandatory": true
       },
       {
@@ -42774,7 +42774,7 @@
         "sn": 16,
         "title": "Security Sense & Body Language",
         "status": "Completed",
-        "date": "Nov 04, 2026",
+        "date": "Dec 01, 2026",
         "isMandatory": true
       }
     ]
@@ -42908,10 +42908,10 @@
     "name": "ZAKRIA YASEEN JASSIM ALOTHMEEN",
     "position": "SECURITY GUARD",
     "project": "OMPP2- SA4",
-    "completedCount": 13,
-    "missingCount": 1,
+    "completedCount": 14,
+    "missingCount": 0,
     "totalMandatory": 12,
-    "complianceRate": 92,
+    "complianceRate": 100,
     "courses": [
       {
         "sn": 1,
@@ -43021,8 +43021,8 @@
       {
         "sn": 16,
         "title": "Security Sense & Body Language",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Nov 30, 2026",
         "isMandatory": true
       }
     ]
@@ -44024,10 +44024,10 @@
     "name": "MURTADA ALI KHALIFAH ALMUSSA",
     "position": "SECURITY GUARD",
     "project": "OMPP2- SA4",
-    "completedCount": 9,
-    "missingCount": 3,
+    "completedCount": 10,
+    "missingCount": 2,
     "totalMandatory": 12,
-    "complianceRate": 75,
+    "complianceRate": 83,
     "courses": [
       {
         "sn": 1,
@@ -44095,8 +44095,8 @@
       {
         "sn": 10,
         "title": "Writing Reports",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Dec 07, 2026",
         "isMandatory": true
       },
       {
@@ -44396,16 +44396,16 @@
     "name": "AHMED ALI HUSSAIN ALHELW",
     "position": "SHIFT SECURITY SUPERVISOR",
     "project": "OMPP2- SA4",
-    "completedCount": 12,
-    "missingCount": 4,
+    "completedCount": 15,
+    "missingCount": 1,
     "totalMandatory": 15,
-    "complianceRate": 73,
+    "complianceRate": 93,
     "courses": [
       {
         "sn": 1,
         "title": "Basic Principles of Security",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Nov 29, 2026",
         "isMandatory": true
       },
       {
@@ -44474,8 +44474,8 @@
       {
         "sn": 11,
         "title": "Search or Inspection",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Dec 08, 2026",
         "isMandatory": true
       },
       {
@@ -44488,8 +44488,8 @@
       {
         "sn": 13,
         "title": "Traffic Control",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Dec 09, 2026",
         "isMandatory": true
       },
       {
@@ -44510,7 +44510,7 @@
         "sn": 16,
         "title": "Security Sense & Body Language",
         "status": "Completed",
-        "date": "Oct 11, 2026",
+        "date": "Dec 01, 2026",
         "isMandatory": true
       }
     ]
@@ -47133,7 +47133,7 @@
         "sn": 1,
         "title": "Basic Principles of Security",
         "status": "Completed",
-        "date": "Aug 26, 2026",
+        "date": "Nov 29, 2026",
         "isMandatory": true
       },
       {
@@ -47238,7 +47238,7 @@
         "sn": 16,
         "title": "Security Sense & Body Language",
         "status": "Completed",
-        "date": "Nov 04, 2026",
+        "date": "Dec 01, 2026",
         "isMandatory": true
       }
     ]
@@ -47620,10 +47620,10 @@
     "name": "YASSER AWAD HUMOD ALHIWATI",
     "position": "SECURITY GUARD",
     "project": "OMPP2- SA4",
-    "completedCount": 10,
-    "missingCount": 4,
+    "completedCount": 11,
+    "missingCount": 3,
     "totalMandatory": 12,
-    "complianceRate": 67,
+    "complianceRate": 75,
     "courses": [
       {
         "sn": 1,
@@ -47691,8 +47691,8 @@
       {
         "sn": 10,
         "title": "Writing Reports",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Dec 07, 2026",
         "isMandatory": true
       },
       {
@@ -48116,16 +48116,16 @@
     "name": "RASHED IBRAHIM SAAD ALAQAR",
     "position": "SECURITY GUARD",
     "project": "OMPP2- SA4",
-    "completedCount": 9,
-    "missingCount": 4,
+    "completedCount": 10,
+    "missingCount": 3,
     "totalMandatory": 12,
-    "complianceRate": 67,
+    "complianceRate": 75,
     "courses": [
       {
         "sn": 1,
         "title": "Basic Principles of Security",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Nov 29, 2026",
         "isMandatory": true
       },
       {
@@ -48230,7 +48230,7 @@
         "sn": 16,
         "title": "Security Sense & Body Language",
         "status": "Completed",
-        "date": "Nov 04, 2026",
+        "date": "Dec 01, 2026",
         "isMandatory": true
       }
     ]
@@ -49985,7 +49985,7 @@
         "sn": 1,
         "title": "Basic Principles of Security",
         "status": "Completed",
-        "date": "Aug 26, 2026",
+        "date": "Nov 29, 2026",
         "isMandatory": true
       },
       {
@@ -50090,7 +50090,7 @@
         "sn": 16,
         "title": "Security Sense & Body Language",
         "status": "Completed",
-        "date": "Nov 04, 2026",
+        "date": "Dec 01, 2026",
         "isMandatory": true
       }
     ]
@@ -50109,7 +50109,7 @@
         "sn": 1,
         "title": "Basic Principles of Security",
         "status": "Completed",
-        "date": "Aug 26, 2026",
+        "date": "Nov 29, 2026",
         "isMandatory": true
       },
       {
@@ -50214,7 +50214,7 @@
         "sn": 16,
         "title": "Security Sense & Body Language",
         "status": "Completed",
-        "date": "Nov 04, 2026",
+        "date": "Dec 01, 2026",
         "isMandatory": true
       }
     ]
@@ -50596,10 +50596,10 @@
     "name": "FARIS JABER MOHAMMED ALMARI",
     "position": "SECURITY GUARD",
     "project": "OMPP2- SA4",
-    "completedCount": 13,
-    "missingCount": 1,
+    "completedCount": 14,
+    "missingCount": 0,
     "totalMandatory": 12,
-    "complianceRate": 92,
+    "complianceRate": 100,
     "courses": [
       {
         "sn": 1,
@@ -50709,8 +50709,8 @@
       {
         "sn": 16,
         "title": "Security Sense & Body Language",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Nov 30, 2026",
         "isMandatory": true
       }
     ]
@@ -51473,7 +51473,7 @@
         "sn": 1,
         "title": "Basic Principles of Security",
         "status": "Completed",
-        "date": "Aug 26, 2026",
+        "date": "Nov 29, 2026",
         "isMandatory": true
       },
       {
@@ -51578,7 +51578,7 @@
         "sn": 16,
         "title": "Security Sense & Body Language",
         "status": "Completed",
-        "date": "Nov 04, 2026",
+        "date": "Dec 01, 2026",
         "isMandatory": true
       }
     ]
@@ -52217,7 +52217,7 @@
         "sn": 1,
         "title": "Basic Principles of Security",
         "status": "Completed",
-        "date": "Aug 26, 2026",
+        "date": "Nov 29, 2026",
         "isMandatory": true
       },
       {
@@ -52322,7 +52322,7 @@
         "sn": 16,
         "title": "Security Sense & Body Language",
         "status": "Completed",
-        "date": "Nov 04, 2026",
+        "date": "Dec 01, 2026",
         "isMandatory": true
       }
     ]
@@ -62252,10 +62252,10 @@
     "name": "ABDULRAHMAN MOHSEN ABDULRHMAN ALARJANI",
     "position": "SECURITY GUARD",
     "project": "OMPP2- SA4",
-    "completedCount": 9,
-    "missingCount": 4,
+    "completedCount": 10,
+    "missingCount": 3,
     "totalMandatory": 12,
-    "complianceRate": 67,
+    "complianceRate": 75,
     "courses": [
       {
         "sn": 1,
@@ -62267,8 +62267,8 @@
       {
         "sn": 2,
         "title": "Effective Communication",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Dec 06, 2026",
         "isMandatory": true
       },
       {
@@ -62366,7 +62366,7 @@
         "sn": 16,
         "title": "Security Sense & Body Language",
         "status": "Completed",
-        "date": "Nov 04, 2026",
+        "date": "Dec 01, 2026",
         "isMandatory": true
       }
     ]
@@ -62375,7 +62375,7 @@
     "empId": "79766",
     "name": "NAWAF AHMED HSEEN ALMOUSA",
     "position": "SECURITY GUARD",
-    "project": "Plant, Machinery & Vehicles",
+    "project": "Camp 2 - Jubail",
     "completedCount": 9,
     "missingCount": 5,
     "totalMandatory": 12,
@@ -77380,23 +77380,23 @@
     "name": "SAUD MOHAMMED ZREBAN ALDAWSARI",
     "position": "SECURITY GUARD",
     "project": "OMPP2- SA4",
-    "completedCount": 12,
-    "missingCount": 2,
+    "completedCount": 13,
+    "missingCount": 1,
     "totalMandatory": 12,
-    "complianceRate": 83,
+    "complianceRate": 92,
     "courses": [
       {
         "sn": 1,
         "title": "Basic Principles of Security",
         "status": "Completed",
-        "date": "Aug 26, 2026",
+        "date": "Nov 29, 2026",
         "isMandatory": true
       },
       {
         "sn": 2,
         "title": "Effective Communication",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Dec 06, 2026",
         "isMandatory": true
       },
       {
@@ -77494,7 +77494,7 @@
         "sn": 16,
         "title": "Security Sense & Body Language",
         "status": "Completed",
-        "date": "Nov 04, 2026",
+        "date": "Dec 01, 2026",
         "isMandatory": true
       }
     ]
@@ -80489,7 +80489,7 @@
         "sn": 1,
         "title": "Basic Principles of Security",
         "status": "Completed",
-        "date": "Aug 26, 2026",
+        "date": "Nov 29, 2026",
         "isMandatory": true
       },
       {
@@ -80594,7 +80594,7 @@
         "sn": 16,
         "title": "Security Sense & Body Language",
         "status": "Completed",
-        "date": "Nov 04, 2026",
+        "date": "Dec 01, 2026",
         "isMandatory": true
       }
     ]
@@ -81357,7 +81357,7 @@
         "sn": 1,
         "title": "Basic Principles of Security",
         "status": "Completed",
-        "date": "Aug 26, 2026",
+        "date": "Nov 29, 2026",
         "isMandatory": true
       },
       {
@@ -81462,7 +81462,7 @@
         "sn": 16,
         "title": "Security Sense & Body Language",
         "status": "Completed",
-        "date": "Nov 04, 2026",
+        "date": "Dec 01, 2026",
         "isMandatory": true
       }
     ]
@@ -87309,7 +87309,7 @@
         "sn": 1,
         "title": "Basic Principles of Security",
         "status": "Completed",
-        "date": "Aug 26, 2026",
+        "date": "Nov 29, 2026",
         "isMandatory": true
       },
       {
@@ -87414,7 +87414,7 @@
         "sn": 16,
         "title": "Security Sense & Body Language",
         "status": "Completed",
-        "date": "Nov 04, 2026",
+        "date": "Dec 01, 2026",
         "isMandatory": true
       }
     ]
@@ -94864,10 +94864,10 @@
     "name": "HUSSAIN MOHAMMED AYED ALFARWAN",
     "position": "SECURITY GUARD",
     "project": "OMPP2- SA4",
-    "completedCount": 12,
-    "missingCount": 1,
+    "completedCount": 13,
+    "missingCount": 0,
     "totalMandatory": 12,
-    "complianceRate": 92,
+    "complianceRate": 100,
     "courses": [
       {
         "sn": 1,
@@ -94956,8 +94956,8 @@
       {
         "sn": 13,
         "title": "Traffic Control",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Dec 09, 2026",
         "isMandatory": true
       },
       {
@@ -96237,7 +96237,7 @@
         "sn": 1,
         "title": "Basic Principles of Security",
         "status": "Completed",
-        "date": "Aug 26, 2026",
+        "date": "Nov 29, 2026",
         "isMandatory": true
       },
       {
@@ -96342,7 +96342,7 @@
         "sn": 16,
         "title": "Security Sense & Body Language",
         "status": "Completed",
-        "date": "Nov 04, 2026",
+        "date": "Dec 01, 2026",
         "isMandatory": true
       }
     ]
@@ -96485,7 +96485,7 @@
         "sn": 1,
         "title": "Basic Principles of Security",
         "status": "Completed",
-        "date": "Aug 26, 2026",
+        "date": "Nov 29, 2026",
         "isMandatory": true
       },
       {
@@ -96590,7 +96590,7 @@
         "sn": 16,
         "title": "Security Sense & Body Language",
         "status": "Completed",
-        "date": "Nov 04, 2026",
+        "date": "Dec 01, 2026",
         "isMandatory": true
       }
     ]
@@ -99204,10 +99204,10 @@
     "name": "ALI HUSSAIN ABDULLAH ALGUAIDAN",
     "position": "SECURITY GUARD",
     "project": "OMPP2- SA4",
-    "completedCount": 7,
-    "missingCount": 5,
+    "completedCount": 8,
+    "missingCount": 4,
     "totalMandatory": 12,
-    "complianceRate": 58,
+    "complianceRate": 67,
     "courses": [
       {
         "sn": 1,
@@ -99283,7 +99283,7 @@
         "sn": 11,
         "title": "Search or Inspection",
         "status": "Completed",
-        "date": "Jun 14, 2026",
+        "date": "Dec 08, 2026",
         "isMandatory": true
       },
       {
@@ -99296,8 +99296,8 @@
       {
         "sn": 13,
         "title": "Traffic Control",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Dec 09, 2026",
         "isMandatory": true
       },
       {
@@ -100320,10 +100320,10 @@
     "name": "HUSSAIN HABIB MAKI MUHESSIN",
     "position": "SECURITY GUARD",
     "project": "OMPP2- NA2 WUR",
-    "completedCount": 4,
-    "missingCount": 8,
+    "completedCount": 5,
+    "missingCount": 7,
     "totalMandatory": 12,
-    "complianceRate": 33,
+    "complianceRate": 42,
     "courses": [
       {
         "sn": 1,
@@ -100426,8 +100426,8 @@
       {
         "sn": 15,
         "title": "Radio and Telephone Ethics",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Dec 13, 2026",
         "isMandatory": true
       },
       {
