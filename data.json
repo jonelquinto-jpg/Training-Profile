@@ -13520,10 +13520,10 @@
     "name": "ALI ADHOI THARY ALHARBI",
     "position": "SITE SECURITY SUPERVISOR",
     "project": "DIRIYAH SUNDRY-DISWL",
-    "completedCount": 3,
-    "missingCount": 13,
+    "completedCount": 4,
+    "missingCount": 12,
     "totalMandatory": 16,
-    "complianceRate": 19,
+    "complianceRate": 25,
     "courses": [
       {
         "sn": 1,
@@ -13563,8 +13563,8 @@
       {
         "sn": 6,
         "title": "Patrolling / Security Supervision",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Dec 14, 2026",
         "isMandatory": true
       },
       {
@@ -23192,10 +23192,10 @@
     "name": "SALEM HUSSAIN FARAJ ALHEWAITY",
     "position": "SECURITY GUARD",
     "project": "WO69-Hidden Marina Dewatering",
-    "completedCount": 11,
-    "missingCount": 2,
+    "completedCount": 12,
+    "missingCount": 1,
     "totalMandatory": 12,
-    "complianceRate": 83,
+    "complianceRate": 92,
     "courses": [
       {
         "sn": 1,
@@ -23284,8 +23284,8 @@
       {
         "sn": 13,
         "title": "Traffic Control",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Dec 09, 2026",
         "isMandatory": true
       },
       {
@@ -28648,10 +28648,10 @@
     "name": "MOUSA AMUBARAK IBRAHIM ALAMARI",
     "position": "SECURITY GUARD",
     "project": "DIRIYAH SUNDRY-DISWL",
-    "completedCount": 6,
-    "missingCount": 7,
+    "completedCount": 7,
+    "missingCount": 6,
     "totalMandatory": 12,
-    "complianceRate": 42,
+    "complianceRate": 50,
     "courses": [
       {
         "sn": 1,
@@ -28691,8 +28691,8 @@
       {
         "sn": 6,
         "title": "Patrolling / Security Supervision",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Dec 14, 2026",
         "isMandatory": true
       },
       {
@@ -77256,10 +77256,10 @@
     "name": "ABDULLAH ABDULRAHMAN MOHAMMED ALOQBI",
     "position": "SECURITY GUARD",
     "project": "WO69-Hidden Marina Dewatering",
-    "completedCount": 10,
-    "missingCount": 3,
+    "completedCount": 11,
+    "missingCount": 2,
     "totalMandatory": 12,
-    "complianceRate": 75,
+    "complianceRate": 83,
     "courses": [
       {
         "sn": 1,
@@ -77348,8 +77348,8 @@
       {
         "sn": 13,
         "title": "Traffic Control",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Dec 09, 2026",
         "isMandatory": true
       },
       {
