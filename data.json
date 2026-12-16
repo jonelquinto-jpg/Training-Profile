@@ -22679,7 +22679,7 @@
         "sn": 15,
         "title": "Radio and Telephone Ethics",
         "status": "Completed",
-        "date": "Oct 18, 2026",
+        "date": "Dec 13, 2026",
         "isMandatory": true
       },
       {
@@ -23299,7 +23299,7 @@
         "sn": 15,
         "title": "Radio and Telephone Ethics",
         "status": "Completed",
-        "date": "Oct 18, 2026",
+        "date": "Dec 13, 2026",
         "isMandatory": true
       },
       {
@@ -23423,7 +23423,7 @@
         "sn": 15,
         "title": "Radio and Telephone Ethics",
         "status": "Completed",
-        "date": "Oct 18, 2026",
+        "date": "Dec 13, 2026",
         "isMandatory": true
       },
       {
@@ -26647,7 +26647,7 @@
         "sn": 15,
         "title": "Radio and Telephone Ethics",
         "status": "Completed",
-        "date": "Oct 18, 2026",
+        "date": "Dec 13, 2026",
         "isMandatory": true
       },
       {
@@ -29003,7 +29003,7 @@
         "sn": 15,
         "title": "Radio and Telephone Ethics",
         "status": "Completed",
-        "date": "Oct 18, 2026",
+        "date": "Dec 13, 2026",
         "isMandatory": true
       },
       {
@@ -29251,7 +29251,7 @@
         "sn": 15,
         "title": "Radio and Telephone Ethics",
         "status": "Completed",
-        "date": "Oct 18, 2026",
+        "date": "Dec 13, 2026",
         "isMandatory": true
       },
       {
@@ -44875,7 +44875,7 @@
         "sn": 15,
         "title": "Radio and Telephone Ethics",
         "status": "Completed",
-        "date": "Oct 18, 2026",
+        "date": "Dec 13, 2026",
         "isMandatory": true
       },
       {
@@ -45495,7 +45495,7 @@
         "sn": 15,
         "title": "Radio and Telephone Ethics",
         "status": "Completed",
-        "date": "Oct 18, 2026",
+        "date": "Dec 13, 2026",
         "isMandatory": true
       },
       {
@@ -47961,7 +47961,7 @@
         "sn": 13,
         "title": "Traffic Control",
         "status": "Completed",
-        "date": "Sep 06, 2026",
+        "date": "Dec 09, 2026",
         "isMandatory": true
       },
       {
@@ -48843,7 +48843,7 @@
         "sn": 15,
         "title": "Radio and Telephone Ethics",
         "status": "Completed",
-        "date": "Oct 18, 2026",
+        "date": "Dec 13, 2026",
         "isMandatory": true
       },
       {
@@ -51960,10 +51960,10 @@
     "name": "YOUSEF AHMED MASOUD ALHARBI",
     "position": "SECURITY GUARD",
     "project": "SINDAHLAVILLAGE WO22-ASSETS1&2",
-    "completedCount": 11,
-    "missingCount": 3,
+    "completedCount": 12,
+    "missingCount": 2,
     "totalMandatory": 12,
-    "complianceRate": 75,
+    "complianceRate": 83,
     "courses": [
       {
         "sn": 1,
@@ -52052,8 +52052,8 @@
       {
         "sn": 13,
         "title": "Traffic Control",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Dec 09, 2026",
         "isMandatory": true
       },
       {
@@ -52191,7 +52191,7 @@
         "sn": 15,
         "title": "Radio and Telephone Ethics",
         "status": "Completed",
-        "date": "Oct 18, 2026",
+        "date": "Dec 13, 2026",
         "isMandatory": true
       },
       {
@@ -60127,7 +60127,7 @@
         "sn": 15,
         "title": "Radio and Telephone Ethics",
         "status": "Completed",
-        "date": "Oct 18, 2026",
+        "date": "Dec 13, 2026",
         "isMandatory": true
       },
       {
@@ -62996,10 +62996,10 @@
     "name": "MOHAMMED FARG MOHAMMED ALHWETI",
     "position": "SECURITY GUARD",
     "project": "SINDAHLAVILLAGE WO22-ASSETS1&2",
-    "completedCount": 13,
-    "missingCount": 1,
+    "completedCount": 14,
+    "missingCount": 0,
     "totalMandatory": 12,
-    "complianceRate": 92,
+    "complianceRate": 100,
     "courses": [
       {
         "sn": 1,
@@ -63088,8 +63088,8 @@
       {
         "sn": 13,
         "title": "Traffic Control",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Dec 09, 2026",
         "isMandatory": true
       },
       {
@@ -63213,7 +63213,7 @@
         "sn": 13,
         "title": "Traffic Control",
         "status": "Completed",
-        "date": "Sep 06, 2026",
+        "date": "Dec 09, 2026",
         "isMandatory": true
       },
       {
@@ -63585,7 +63585,7 @@
         "sn": 13,
         "title": "Traffic Control",
         "status": "Completed",
-        "date": "Feb 02, 2026",
+        "date": "Dec 09, 2026",
         "isMandatory": true
       },
       {
@@ -66344,10 +66344,10 @@
     "name": "NASSER ABDULRAHMAN MOHAMMED ALATAWI",
     "position": "SECURITY GUARD",
     "project": "SINDAHLAVILLAGE WO22-ASSETS1&2",
-    "completedCount": 14,
-    "missingCount": 1,
+    "completedCount": 15,
+    "missingCount": 0,
     "totalMandatory": 12,
-    "complianceRate": 92,
+    "complianceRate": 100,
     "courses": [
       {
         "sn": 1,
@@ -66436,8 +66436,8 @@
       {
         "sn": 13,
         "title": "Traffic Control",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Dec 09, 2026",
         "isMandatory": true
       },
       {
@@ -66840,10 +66840,10 @@
     "name": "SALAH SALEH FHEMAN ALBALAWI",
     "position": "SECURITY GUARD",
     "project": "SINDAHLAVILLAGE WO22-ASSETS1&2",
-    "completedCount": 14,
-    "missingCount": 1,
+    "completedCount": 15,
+    "missingCount": 0,
     "totalMandatory": 12,
-    "complianceRate": 92,
+    "complianceRate": 100,
     "courses": [
       {
         "sn": 1,
@@ -66932,8 +66932,8 @@
       {
         "sn": 13,
         "title": "Traffic Control",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Dec 09, 2026",
         "isMandatory": true
       },
       {
@@ -67815,7 +67815,7 @@
         "sn": 15,
         "title": "Radio and Telephone Ethics",
         "status": "Completed",
-        "date": "Oct 18, 2026",
+        "date": "Dec 13, 2026",
         "isMandatory": true
       },
       {
@@ -68063,7 +68063,7 @@
         "sn": 15,
         "title": "Radio and Telephone Ethics",
         "status": "Completed",
-        "date": "Oct 18, 2026",
+        "date": "Dec 13, 2026",
         "isMandatory": true
       },
       {
@@ -69444,10 +69444,10 @@
     "name": "MESHAL IBRAHEM SLAMA ALHAWATI",
     "position": "SECURITY GUARD",
     "project": "SINDAHLAVILLAGE WO22-ASSETS1&2",
-    "completedCount": 7,
-    "missingCount": 5,
+    "completedCount": 8,
+    "missingCount": 4,
     "totalMandatory": 12,
-    "complianceRate": 58,
+    "complianceRate": 67,
     "courses": [
       {
         "sn": 1,
@@ -69536,8 +69536,8 @@
       {
         "sn": 13,
         "title": "Traffic Control",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Dec 09, 2026",
         "isMandatory": true
       },
       {
@@ -74001,7 +74001,7 @@
         "sn": 13,
         "title": "Traffic Control",
         "status": "Completed",
-        "date": "Sep 06, 2026",
+        "date": "Dec 09, 2026",
         "isMandatory": true
       },
       {
@@ -74387,7 +74387,7 @@
         "sn": 15,
         "title": "Radio and Telephone Ethics",
         "status": "Completed",
-        "date": "Oct 18, 2026",
+        "date": "Dec 13, 2026",
         "isMandatory": true
       },
       {
@@ -78355,7 +78355,7 @@
         "sn": 15,
         "title": "Radio and Telephone Ethics",
         "status": "Completed",
-        "date": "Oct 18, 2026",
+        "date": "Dec 13, 2026",
         "isMandatory": true
       },
       {
@@ -78479,7 +78479,7 @@
         "sn": 15,
         "title": "Radio and Telephone Ethics",
         "status": "Completed",
-        "date": "Oct 18, 2026",
+        "date": "Dec 13, 2026",
         "isMandatory": true
       },
       {
@@ -78744,10 +78744,10 @@
     "name": "AHMED ABDULLAH IBRAHIM ALATAWI",
     "position": "SECURITY GUARD",
     "project": "SINDAHLAVILLAGE WO22-ASSETS1&2",
-    "completedCount": 12,
-    "missingCount": 2,
+    "completedCount": 13,
+    "missingCount": 1,
     "totalMandatory": 12,
-    "complianceRate": 83,
+    "complianceRate": 92,
     "courses": [
       {
         "sn": 1,
@@ -78836,8 +78836,8 @@
       {
         "sn": 13,
         "title": "Traffic Control",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Dec 09, 2026",
         "isMandatory": true
       },
       {
@@ -78868,10 +78868,10 @@
     "name": "KHALID AHMED SWELEM ALOMAYRI",
     "position": "SECURITY GUARD",
     "project": "SINDAHLAVILLAGE WO22-ASSETS1&2",
-    "completedCount": 12,
-    "missingCount": 1,
+    "completedCount": 13,
+    "missingCount": 0,
     "totalMandatory": 12,
-    "complianceRate": 92,
+    "complianceRate": 100,
     "courses": [
       {
         "sn": 1,
@@ -78960,8 +78960,8 @@
       {
         "sn": 13,
         "title": "Traffic Control",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Dec 09, 2026",
         "isMandatory": true
       },
       {
@@ -79347,7 +79347,7 @@
         "sn": 15,
         "title": "Radio and Telephone Ethics",
         "status": "Completed",
-        "date": "Oct 18, 2026",
+        "date": "Dec 13, 2026",
         "isMandatory": true
       },
       {
@@ -79984,10 +79984,10 @@
     "name": "ABDULELAH OUDAH MUTLQ ALATAWI",
     "position": "SECURITY GUARD",
     "project": "SINDAHLAVILLAGE WO22-ASSETS1&2",
-    "completedCount": 14,
-    "missingCount": 1,
+    "completedCount": 15,
+    "missingCount": 0,
     "totalMandatory": 12,
-    "complianceRate": 92,
+    "complianceRate": 100,
     "courses": [
       {
         "sn": 1,
@@ -80076,8 +80076,8 @@
       {
         "sn": 13,
         "title": "Traffic Control",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Dec 09, 2026",
         "isMandatory": true
       },
       {
@@ -85688,10 +85688,10 @@
     "name": "ABDULAZIZ IBRAHIM NAHADH ALBALAWI",
     "position": "SITE SECURITY SUPERVISOR",
     "project": "SINDAHLAVILLAGE WO22-ASSETS1&2",
-    "completedCount": 15,
-    "missingCount": 1,
+    "completedCount": 16,
+    "missingCount": 0,
     "totalMandatory": 16,
-    "complianceRate": 94,
+    "complianceRate": 100,
     "courses": [
       {
         "sn": 1,
@@ -85780,8 +85780,8 @@
       {
         "sn": 13,
         "title": "Traffic Control",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Dec 09, 2026",
         "isMandatory": true
       },
       {
@@ -88292,10 +88292,10 @@
     "name": "ABDULLAH MORAYA FAHED ALJILDAH",
     "position": "SECURITY GUARD",
     "project": "SINDAHLAVILLAGE WO22-ASSETS1&2",
-    "completedCount": 13,
-    "missingCount": 1,
+    "completedCount": 14,
+    "missingCount": 0,
     "totalMandatory": 12,
-    "complianceRate": 92,
+    "complianceRate": 100,
     "courses": [
       {
         "sn": 1,
@@ -88384,8 +88384,8 @@
       {
         "sn": 13,
         "title": "Traffic Control",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Dec 09, 2026",
         "isMandatory": true
       },
       {
@@ -89532,10 +89532,10 @@
     "name": "HAZIM AHMED NAIF ALSHARIF",
     "position": "SECURITY GUARD",
     "project": "SINDAHLAVILLAGE WO22-ASSETS1&2",
-    "completedCount": 11,
-    "missingCount": 2,
+    "completedCount": 12,
+    "missingCount": 1,
     "totalMandatory": 12,
-    "complianceRate": 83,
+    "complianceRate": 92,
     "courses": [
       {
         "sn": 1,
@@ -89624,8 +89624,8 @@
       {
         "sn": 13,
         "title": "Traffic Control",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Dec 09, 2026",
         "isMandatory": true
       },
       {
@@ -91237,7 +91237,7 @@
         "sn": 13,
         "title": "Traffic Control",
         "status": "Completed",
-        "date": "Sep 06, 2026",
+        "date": "Dec 09, 2026",
         "isMandatory": true
       },
       {
@@ -93469,7 +93469,7 @@
         "sn": 13,
         "title": "Traffic Control",
         "status": "Completed",
-        "date": "Sep 06, 2026",
+        "date": "Dec 09, 2026",
         "isMandatory": true
       },
       {
