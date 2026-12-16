@@ -4468,10 +4468,10 @@
     "name": "MUSLEH SULAIH SALEH AL AMRI",
     "position": "SECURITY GUARD",
     "project": "MGS3 Package 10/14 Secondment",
-    "completedCount": 9,
-    "missingCount": 4,
+    "completedCount": 10,
+    "missingCount": 3,
     "totalMandatory": 12,
-    "complianceRate": 67,
+    "complianceRate": 75,
     "courses": [
       {
         "sn": 1,
@@ -4574,8 +4574,8 @@
       {
         "sn": 15,
         "title": "Radio and Telephone Ethics",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Dec 13, 2026",
         "isMandatory": true
       },
       {
@@ -5256,7 +5256,7 @@
         "sn": 6,
         "title": "Patrolling / Security Supervision",
         "status": "Completed",
-        "date": "Aug 18, 2026",
+        "date": "Dec 14, 2026",
         "isMandatory": true
       },
       {
@@ -5319,7 +5319,7 @@
         "sn": 15,
         "title": "Radio and Telephone Ethics",
         "status": "Completed",
-        "date": "Oct 19, 2026",
+        "date": "Dec 13, 2026",
         "isMandatory": true
       },
       {
@@ -6372,7 +6372,7 @@
         "sn": 6,
         "title": "Patrolling / Security Supervision",
         "status": "Completed",
-        "date": "Aug 18, 2026",
+        "date": "Dec 14, 2026",
         "isMandatory": true
       },
       {
@@ -6435,7 +6435,7 @@
         "sn": 15,
         "title": "Radio and Telephone Ethics",
         "status": "Completed",
-        "date": "Oct 19, 2026",
+        "date": "Dec 13, 2026",
         "isMandatory": true
       },
       {
@@ -6744,7 +6744,7 @@
         "sn": 6,
         "title": "Patrolling / Security Supervision",
         "status": "Completed",
-        "date": "Aug 24, 2026",
+        "date": "Dec 14, 2026",
         "isMandatory": true
       },
       {
@@ -7179,7 +7179,7 @@
         "sn": 15,
         "title": "Radio and Telephone Ethics",
         "status": "Completed",
-        "date": "Oct 19, 2026",
+        "date": "Dec 13, 2026",
         "isMandatory": true
       },
       {
@@ -9676,10 +9676,10 @@
     "name": "MAJED SAEED ATIQ ALSULAMI",
     "position": "SECURITY GUARD",
     "project": "MGS3 Package 10/14 Secondment",
-    "completedCount": 12,
-    "missingCount": 2,
+    "completedCount": 13,
+    "missingCount": 1,
     "totalMandatory": 12,
-    "complianceRate": 83,
+    "complianceRate": 92,
     "courses": [
       {
         "sn": 1,
@@ -9782,8 +9782,8 @@
       {
         "sn": 15,
         "title": "Radio and Telephone Ethics",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Dec 13, 2026",
         "isMandatory": true
       },
       {
@@ -10527,7 +10527,7 @@
         "sn": 15,
         "title": "Radio and Telephone Ethics",
         "status": "Completed",
-        "date": "Oct 19, 2026",
+        "date": "Dec 13, 2026",
         "isMandatory": true
       },
       {
@@ -14636,10 +14636,10 @@
     "name": "SAAD MAHMOUD MOHAMMED FALLATAH",
     "position": "SITE SECURITY SUPERVISOR",
     "project": "MGS3 Package 10/14 Secondment",
-    "completedCount": 10,
-    "missingCount": 6,
+    "completedCount": 11,
+    "missingCount": 5,
     "totalMandatory": 16,
-    "complianceRate": 63,
+    "complianceRate": 69,
     "courses": [
       {
         "sn": 1,
@@ -14742,8 +14742,8 @@
       {
         "sn": 15,
         "title": "Radio and Telephone Ethics",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Dec 13, 2026",
         "isMandatory": true
       },
       {
@@ -16540,7 +16540,7 @@
         "sn": 6,
         "title": "Patrolling / Security Supervision",
         "status": "Completed",
-        "date": "Aug 25, 2026",
+        "date": "Dec 14, 2026",
         "isMandatory": true
       },
       {
@@ -20340,10 +20340,10 @@
     "name": "ADEEB MABREK MESFER ALHARBI",
     "position": "SECURITY GUARD",
     "project": "MGS3 Package 10/14 Secondment",
-    "completedCount": 9,
-    "missingCount": 5,
+    "completedCount": 10,
+    "missingCount": 4,
     "totalMandatory": 12,
-    "complianceRate": 58,
+    "complianceRate": 67,
     "courses": [
       {
         "sn": 1,
@@ -20446,8 +20446,8 @@
       {
         "sn": 15,
         "title": "Radio and Telephone Ethics",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Dec 13, 2026",
         "isMandatory": true
       },
       {
@@ -22431,7 +22431,7 @@
         "sn": 15,
         "title": "Radio and Telephone Ethics",
         "status": "Completed",
-        "date": "Oct 19, 2026",
+        "date": "Dec 13, 2026",
         "isMandatory": true
       },
       {
@@ -27143,7 +27143,7 @@
         "sn": 15,
         "title": "Radio and Telephone Ethics",
         "status": "Completed",
-        "date": "Oct 19, 2026",
+        "date": "Dec 13, 2026",
         "isMandatory": true
       },
       {
@@ -27391,7 +27391,7 @@
         "sn": 15,
         "title": "Radio and Telephone Ethics",
         "status": "Completed",
-        "date": "Oct 19, 2026",
+        "date": "Dec 13, 2026",
         "isMandatory": true
       },
       {
@@ -32740,10 +32740,10 @@
     "name": "RAMZI MOHAMMED MUSFER ALHARBI",
     "position": "SECURITY GUARD",
     "project": "MGS3 Package 10/14 Secondment",
-    "completedCount": 8,
-    "missingCount": 5,
+    "completedCount": 9,
+    "missingCount": 4,
     "totalMandatory": 12,
-    "complianceRate": 58,
+    "complianceRate": 67,
     "courses": [
       {
         "sn": 1,
@@ -32846,8 +32846,8 @@
       {
         "sn": 15,
         "title": "Radio and Telephone Ethics",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Dec 13, 2026",
         "isMandatory": true
       },
       {
@@ -33839,7 +33839,7 @@
         "sn": 15,
         "title": "Radio and Telephone Ethics",
         "status": "Completed",
-        "date": "Oct 19, 2026",
+        "date": "Dec 13, 2026",
         "isMandatory": true
       },
       {
@@ -35964,10 +35964,10 @@
     "name": "ADEL HAMDAN NAFAA ALSALHI",
     "position": "SECURITY GUARD",
     "project": "KAEC IV Phase 2.2 & 2.3 Infras",
-    "completedCount": 6,
-    "missingCount": 7,
+    "completedCount": 7,
+    "missingCount": 6,
     "totalMandatory": 12,
-    "complianceRate": 42,
+    "complianceRate": 50,
     "courses": [
       {
         "sn": 1,
@@ -36070,8 +36070,8 @@
       {
         "sn": 15,
         "title": "Radio and Telephone Ethics",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Dec 13, 2026",
         "isMandatory": true
       },
       {
@@ -40428,10 +40428,10 @@
     "name": "HAMAD NASSER ABDULLAH ALEID",
     "position": "SHIFT SECURITY SUPERVISOR",
     "project": "MGS3 Package 10/14 Secondment",
-    "completedCount": 12,
-    "missingCount": 3,
+    "completedCount": 13,
+    "missingCount": 2,
     "totalMandatory": 15,
-    "complianceRate": 80,
+    "complianceRate": 87,
     "courses": [
       {
         "sn": 1,
@@ -40471,8 +40471,8 @@
       {
         "sn": 6,
         "title": "Patrolling / Security Supervision",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Dec 14, 2026",
         "isMandatory": true
       },
       {
@@ -43635,7 +43635,7 @@
         "sn": 15,
         "title": "Radio and Telephone Ethics",
         "status": "Completed",
-        "date": "Oct 19, 2026",
+        "date": "Dec 13, 2026",
         "isMandatory": true
       },
       {
@@ -43652,10 +43652,10 @@
     "name": "SALAMAH MUFADI SALIM ALHAMDI",
     "position": "SECURITY GUARD",
     "project": "MGS3 Package 10/14 Secondment",
-    "completedCount": 6,
-    "missingCount": 7,
+    "completedCount": 7,
+    "missingCount": 6,
     "totalMandatory": 12,
-    "complianceRate": 42,
+    "complianceRate": 50,
     "courses": [
       {
         "sn": 1,
@@ -43758,8 +43758,8 @@
       {
         "sn": 15,
         "title": "Radio and Telephone Ethics",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Dec 13, 2026",
         "isMandatory": true
       },
       {
@@ -45060,7 +45060,7 @@
         "sn": 6,
         "title": "Patrolling / Security Supervision",
         "status": "Completed",
-        "date": "Aug 19, 2026",
+        "date": "Dec 14, 2026",
         "isMandatory": true
       },
       {
@@ -45123,7 +45123,7 @@
         "sn": 15,
         "title": "Radio and Telephone Ethics",
         "status": "Completed",
-        "date": "Oct 19, 2026",
+        "date": "Dec 13, 2026",
         "isMandatory": true
       },
       {
@@ -47744,10 +47744,10 @@
     "name": "SAAD OWAIDH MASOOD ALOMAYRI",
     "position": "SECURITY GUARD",
     "project": "MGS3 Package 10/14 Secondment",
-    "completedCount": 10,
-    "missingCount": 3,
+    "completedCount": 11,
+    "missingCount": 2,
     "totalMandatory": 12,
-    "complianceRate": 75,
+    "complianceRate": 83,
     "courses": [
       {
         "sn": 1,
@@ -47850,8 +47850,8 @@
       {
         "sn": 15,
         "title": "Radio and Telephone Ethics",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Dec 13, 2026",
         "isMandatory": true
       },
       {
@@ -53120,7 +53120,7 @@
         "sn": 6,
         "title": "Patrolling / Security Supervision",
         "status": "Completed",
-        "date": "Nov 16, 2026",
+        "date": "Dec 14, 2026",
         "isMandatory": true
       },
       {
@@ -54068,10 +54068,10 @@
     "name": "TALAL MOHAMMED EID ALATAWI",
     "position": "SECURITY GUARD",
     "project": "MGS3 Package 10/14 Secondment",
-    "completedCount": 10,
-    "missingCount": 4,
+    "completedCount": 11,
+    "missingCount": 3,
     "totalMandatory": 12,
-    "complianceRate": 67,
+    "complianceRate": 75,
     "courses": [
       {
         "sn": 1,
@@ -54174,8 +54174,8 @@
       {
         "sn": 15,
         "title": "Radio and Telephone Ethics",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Dec 13, 2026",
         "isMandatory": true
       },
       {
@@ -54688,10 +54688,10 @@
     "name": "HANI SHAKRI ALI ALSHAWAY",
     "position": "SECURITY GUARD",
     "project": "OMPP2- SA2",
-    "completedCount": 12,
-    "missingCount": 1,
+    "completedCount": 13,
+    "missingCount": 0,
     "totalMandatory": 12,
-    "complianceRate": 92,
+    "complianceRate": 100,
     "courses": [
       {
         "sn": 1,
@@ -54731,8 +54731,8 @@
       {
         "sn": 6,
         "title": "Patrolling / Security Supervision",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Dec 14, 2026",
         "isMandatory": true
       },
       {
@@ -55228,7 +55228,7 @@
         "sn": 6,
         "title": "Patrolling / Security Supervision",
         "status": "Completed",
-        "date": "Aug 18, 2026",
+        "date": "Dec 14, 2026",
         "isMandatory": true
       },
       {
@@ -56920,10 +56920,10 @@
     "name": "AQEEL SULIMAN MOHAMMED ALRIQABI",
     "position": "SECURITY GUARD",
     "project": "MGS3 Package 10/14 Secondment",
-    "completedCount": 9,
-    "missingCount": 4,
+    "completedCount": 10,
+    "missingCount": 3,
     "totalMandatory": 12,
-    "complianceRate": 67,
+    "complianceRate": 75,
     "courses": [
       {
         "sn": 1,
@@ -57026,8 +57026,8 @@
       {
         "sn": 15,
         "title": "Radio and Telephone Ethics",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Dec 13, 2026",
         "isMandatory": true
       },
       {
@@ -57416,10 +57416,10 @@
     "name": "HASSAN MOHAMMED ASOAN ALAMMARI",
     "position": "SECURITY GUARD",
     "project": "KAEC IV Phase 2.2 & 2.3 Infras",
-    "completedCount": 6,
-    "missingCount": 6,
+    "completedCount": 7,
+    "missingCount": 5,
     "totalMandatory": 12,
-    "complianceRate": 50,
+    "complianceRate": 58,
     "courses": [
       {
         "sn": 1,
@@ -57522,8 +57522,8 @@
       {
         "sn": 15,
         "title": "Radio and Telephone Ethics",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Dec 13, 2026",
         "isMandatory": true
       },
       {
@@ -58532,10 +58532,10 @@
     "name": "HAIDER NASSER HASSAN ALMUAYBID",
     "position": "SECURITY GUARD",
     "project": "OMPP2- SA2",
-    "completedCount": 12,
-    "missingCount": 1,
+    "completedCount": 13,
+    "missingCount": 0,
     "totalMandatory": 12,
-    "complianceRate": 92,
+    "complianceRate": 100,
     "courses": [
       {
         "sn": 1,
@@ -58575,8 +58575,8 @@
       {
         "sn": 6,
         "title": "Patrolling / Security Supervision",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Dec 14, 2026",
         "isMandatory": true
       },
       {
@@ -61880,10 +61880,10 @@
     "name": "FAHAD SAUD HADHIDH ALOTAIBI",
     "position": "SECURITY GUARD",
     "project": "MGS3 Package 10/14 Secondment",
-    "completedCount": 10,
-    "missingCount": 3,
+    "completedCount": 11,
+    "missingCount": 2,
     "totalMandatory": 12,
-    "complianceRate": 75,
+    "complianceRate": 83,
     "courses": [
       {
         "sn": 1,
@@ -61986,8 +61986,8 @@
       {
         "sn": 15,
         "title": "Radio and Telephone Ethics",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Dec 13, 2026",
         "isMandatory": true
       },
       {
@@ -76016,10 +76016,10 @@
     "name": "FAISAL NAWAF HSEEN ALBALWI",
     "position": "SECURITY GUARD",
     "project": "Jizan Refinery Restoration",
-    "completedCount": 10,
-    "missingCount": 2,
+    "completedCount": 11,
+    "missingCount": 1,
     "totalMandatory": 12,
-    "complianceRate": 83,
+    "complianceRate": 92,
     "courses": [
       {
         "sn": 1,
@@ -76059,8 +76059,8 @@
       {
         "sn": 6,
         "title": "Patrolling / Security Supervision",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Dec 14, 2026",
         "isMandatory": true
       },
       {
@@ -76556,7 +76556,7 @@
         "sn": 6,
         "title": "Patrolling / Security Supervision",
         "status": "Completed",
-        "date": "Aug 25, 2026",
+        "date": "Dec 14, 2026",
         "isMandatory": true
       },
       {
@@ -76680,7 +76680,7 @@
         "sn": 6,
         "title": "Patrolling / Security Supervision",
         "status": "Completed",
-        "date": "May 05, 2026",
+        "date": "Dec 14, 2026",
         "isMandatory": true
       },
       {
@@ -81720,10 +81720,10 @@
     "name": "FESAL ABDULRHMAN MHMOOD ALSHAREF",
     "position": "SECURITY GUARD",
     "project": "MGS3 Package 10/14 Secondment",
-    "completedCount": 8,
-    "missingCount": 5,
+    "completedCount": 9,
+    "missingCount": 4,
     "totalMandatory": 12,
-    "complianceRate": 58,
+    "complianceRate": 67,
     "courses": [
       {
         "sn": 1,
@@ -81826,8 +81826,8 @@
       {
         "sn": 15,
         "title": "Radio and Telephone Ethics",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Dec 13, 2026",
         "isMandatory": true
       },
       {
@@ -86291,7 +86291,7 @@
         "sn": 15,
         "title": "Radio and Telephone Ethics",
         "status": "Completed",
-        "date": "Oct 19, 2026",
+        "date": "Dec 13, 2026",
         "isMandatory": true
       },
       {
@@ -90524,10 +90524,10 @@
     "name": "BADER ABDULLAH SAAD ALMALKI",
     "position": "SECURITY GUARD",
     "project": "Jizan Refinery Restoration",
-    "completedCount": 11,
-    "missingCount": 3,
+    "completedCount": 12,
+    "missingCount": 2,
     "totalMandatory": 12,
-    "complianceRate": 75,
+    "complianceRate": 83,
     "courses": [
       {
         "sn": 1,
@@ -90630,8 +90630,8 @@
       {
         "sn": 15,
         "title": "Radio and Telephone Ethics",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Dec 13, 2026",
         "isMandatory": true
       },
       {
@@ -90772,10 +90772,10 @@
     "name": "MOHAMMED YOUSEF HUSSAIN ALSHAYEB",
     "position": "SECURITY GUARD",
     "project": "OMPP2- SA2",
-    "completedCount": 12,
-    "missingCount": 1,
+    "completedCount": 13,
+    "missingCount": 0,
     "totalMandatory": 12,
-    "complianceRate": 92,
+    "complianceRate": 100,
     "courses": [
       {
         "sn": 1,
@@ -90815,8 +90815,8 @@
       {
         "sn": 6,
         "title": "Patrolling / Security Supervision",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Dec 14, 2026",
         "isMandatory": true
       },
       {
@@ -91640,10 +91640,10 @@
     "name": "ABDULRAHMAN DAKHILALLAH BAKHIT ALMALKI",
     "position": "SECURITY GUARD",
     "project": "MGS3 Package 10/14 Secondment",
-    "completedCount": 8,
-    "missingCount": 5,
+    "completedCount": 9,
+    "missingCount": 4,
     "totalMandatory": 12,
-    "complianceRate": 58,
+    "complianceRate": 67,
     "courses": [
       {
         "sn": 1,
@@ -91746,8 +91746,8 @@
       {
         "sn": 15,
         "title": "Radio and Telephone Ethics",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Dec 13, 2026",
         "isMandatory": true
       },
       {
@@ -100196,10 +100196,10 @@
     "name": "MOHAMMED ALI MOHAMMED ALAMRI",
     "position": "SITE SECURITY SUPERVISOR",
     "project": "MGS3 Package 10/14 Secondment",
-    "completedCount": 3,
-    "missingCount": 13,
+    "completedCount": 4,
+    "missingCount": 12,
     "totalMandatory": 16,
-    "complianceRate": 19,
+    "complianceRate": 25,
     "courses": [
       {
         "sn": 1,
@@ -100302,8 +100302,8 @@
       {
         "sn": 15,
         "title": "Radio and Telephone Ethics",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Dec 13, 2026",
         "isMandatory": true
       },
       {
