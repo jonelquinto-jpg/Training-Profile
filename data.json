@@ -23936,10 +23936,10 @@
     "name": "HAMAD AWAID MUBARAK ALHWITY",
     "position": "SHIFT SECURITY SUPERVISOR",
     "project": "NEOM AREA SHARED INDIRECT &PRE",
-    "completedCount": 15,
-    "missingCount": 1,
+    "completedCount": 16,
+    "missingCount": 0,
     "totalMandatory": 15,
-    "complianceRate": 93,
+    "complianceRate": 100,
     "courses": [
       {
         "sn": 1,
@@ -23980,7 +23980,7 @@
         "sn": 6,
         "title": "Patrolling / Security Supervision",
         "status": "Completed",
-        "date": "Oct 25, 2026",
+        "date": "Dec 14, 2026",
         "isMandatory": true
       },
       {
@@ -24028,8 +24028,8 @@
       {
         "sn": 13,
         "title": "Traffic Control",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Dec 09, 2026",
         "isMandatory": true
       },
       {
@@ -81596,10 +81596,10 @@
     "name": "SALAMAH MOTAIR SLAMAH ALATAWI",
     "position": "SITE SECURITY SUPERVISOR",
     "project": "WO69-Hidden Marina Dewatering",
-    "completedCount": 14,
-    "missingCount": 2,
+    "completedCount": 15,
+    "missingCount": 1,
     "totalMandatory": 16,
-    "complianceRate": 88,
+    "complianceRate": 94,
     "courses": [
       {
         "sn": 1,
@@ -81640,7 +81640,7 @@
         "sn": 6,
         "title": "Patrolling / Security Supervision",
         "status": "Completed",
-        "date": "Oct 25, 2026",
+        "date": "Dec 14, 2026",
         "isMandatory": true
       },
       {
@@ -81688,8 +81688,8 @@
       {
         "sn": 13,
         "title": "Traffic Control",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Dec 09, 2026",
         "isMandatory": true
       },
       {
