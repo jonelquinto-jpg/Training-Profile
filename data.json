@@ -4964,10 +4964,10 @@
     "name": "SHOAAEB MUSA SUFYANI",
     "position": "SECURITY GUARD",
     "project": "MGS3 Package 10/14 Secondment",
-    "completedCount": 6,
-    "missingCount": 7,
+    "completedCount": 7,
+    "missingCount": 6,
     "totalMandatory": 12,
-    "complianceRate": 42,
+    "complianceRate": 50,
     "courses": [
       {
         "sn": 1,
@@ -5049,8 +5049,8 @@
       {
         "sn": 12,
         "title": "Seizure and Power of Arrest",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Dec 15, 2026",
         "isMandatory": true
       },
       {
@@ -5212,10 +5212,10 @@
     "name": "RAAD ALI YAHYA ALHAKAMI",
     "position": "SECURITY GUARD",
     "project": "MGS3 Package 10/14 Secondment",
-    "completedCount": 13,
-    "missingCount": 1,
+    "completedCount": 14,
+    "missingCount": 0,
     "totalMandatory": 12,
-    "complianceRate": 92,
+    "complianceRate": 100,
     "courses": [
       {
         "sn": 1,
@@ -5297,8 +5297,8 @@
       {
         "sn": 12,
         "title": "Seizure and Power of Arrest",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Dec 15, 2026",
         "isMandatory": true
       },
       {
@@ -5422,7 +5422,7 @@
         "sn": 12,
         "title": "Seizure and Power of Arrest",
         "status": "Completed",
-        "date": "Dec 30, 1899",
+        "date": "Dec 15, 2026",
         "isMandatory": true
       },
       {
@@ -6414,7 +6414,7 @@
         "sn": 12,
         "title": "Seizure and Power of Arrest",
         "status": "Completed",
-        "date": "Dec 30, 1899",
+        "date": "Dec 15, 2026",
         "isMandatory": true
       },
       {
@@ -7034,7 +7034,7 @@
         "sn": 12,
         "title": "Seizure and Power of Arrest",
         "status": "Completed",
-        "date": "Dec 30, 1899",
+        "date": "Dec 15, 2026",
         "isMandatory": true
       },
       {
@@ -7444,10 +7444,10 @@
     "name": "ADEL SOWILEM MOHAMMED AL ALOQMANI",
     "position": "SECURITY GUARD",
     "project": "MGS3 Package 10/14 Secondment",
-    "completedCount": 12,
-    "missingCount": 1,
+    "completedCount": 13,
+    "missingCount": 0,
     "totalMandatory": 12,
-    "complianceRate": 92,
+    "complianceRate": 100,
     "courses": [
       {
         "sn": 1,
@@ -7529,8 +7529,8 @@
       {
         "sn": 12,
         "title": "Seizure and Power of Arrest",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Dec 15, 2026",
         "isMandatory": true
       },
       {
@@ -8026,7 +8026,7 @@
         "sn": 12,
         "title": "Seizure and Power of Arrest",
         "status": "Completed",
-        "date": "Dec 30, 1899",
+        "date": "Dec 15, 2026",
         "isMandatory": true
       },
       {
@@ -8064,10 +8064,10 @@
     "name": "MAATOQ DAWOOD ABDULLAH ALREMI",
     "position": "SECURITY GUARD",
     "project": "MGS3 Package 10/14 Secondment",
-    "completedCount": 12,
-    "missingCount": 2,
+    "completedCount": 13,
+    "missingCount": 1,
     "totalMandatory": 12,
-    "complianceRate": 83,
+    "complianceRate": 92,
     "courses": [
       {
         "sn": 1,
@@ -8149,8 +8149,8 @@
       {
         "sn": 12,
         "title": "Seizure and Power of Arrest",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Dec 15, 2026",
         "isMandatory": true
       },
       {
@@ -14598,7 +14598,7 @@
         "sn": 12,
         "title": "Seizure and Power of Arrest",
         "status": "Completed",
-        "date": "Dec 30, 1899",
+        "date": "Dec 15, 2026",
         "isMandatory": true
       },
       {
@@ -15380,10 +15380,10 @@
     "name": "RAED ATIYAH TALEA ALFADHLI",
     "position": "SECURITY GUARD",
     "project": "MGS3 Package 10/14 Secondment",
-    "completedCount": 12,
-    "missingCount": 2,
+    "completedCount": 13,
+    "missingCount": 1,
     "totalMandatory": 12,
-    "complianceRate": 83,
+    "complianceRate": 92,
     "courses": [
       {
         "sn": 1,
@@ -15465,8 +15465,8 @@
       {
         "sn": 12,
         "title": "Seizure and Power of Arrest",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Dec 15, 2026",
         "isMandatory": true
       },
       {
@@ -17078,7 +17078,7 @@
         "sn": 12,
         "title": "Seizure and Power of Arrest",
         "status": "Completed",
-        "date": "Dec 30, 1899",
+        "date": "Dec 15, 2026",
         "isMandatory": true
       },
       {
@@ -17488,10 +17488,10 @@
     "name": "BANDER UBAID MASOUD ALMUQATI",
     "position": "SECURITY GUARD",
     "project": "MGS3 Package 10/14 Secondment",
-    "completedCount": 8,
-    "missingCount": 5,
+    "completedCount": 9,
+    "missingCount": 4,
     "totalMandatory": 12,
-    "complianceRate": 58,
+    "complianceRate": 67,
     "courses": [
       {
         "sn": 1,
@@ -17573,8 +17573,8 @@
       {
         "sn": 12,
         "title": "Seizure and Power of Arrest",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Dec 15, 2026",
         "isMandatory": true
       },
       {
@@ -20340,10 +20340,10 @@
     "name": "ADEEB MABREK MESFER ALHARBI",
     "position": "SECURITY GUARD",
     "project": "MGS3 Package 10/14 Secondment",
-    "completedCount": 10,
-    "missingCount": 4,
+    "completedCount": 11,
+    "missingCount": 3,
     "totalMandatory": 12,
-    "complianceRate": 67,
+    "complianceRate": 75,
     "courses": [
       {
         "sn": 1,
@@ -20425,8 +20425,8 @@
       {
         "sn": 12,
         "title": "Seizure and Power of Arrest",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Dec 15, 2026",
         "isMandatory": true
       },
       {
@@ -22410,7 +22410,7 @@
         "sn": 12,
         "title": "Seizure and Power of Arrest",
         "status": "Completed",
-        "date": "Dec 30, 1899",
+        "date": "Dec 15, 2026",
         "isMandatory": true
       },
       {
@@ -27370,7 +27370,7 @@
         "sn": 12,
         "title": "Seizure and Power of Arrest",
         "status": "Completed",
-        "date": "Dec 30, 1899",
+        "date": "Dec 15, 2026",
         "isMandatory": true
       },
       {
@@ -31214,7 +31214,7 @@
         "sn": 12,
         "title": "Seizure and Power of Arrest",
         "status": "Completed",
-        "date": "Dec 30, 1899",
+        "date": "Dec 15, 2026",
         "isMandatory": true
       },
       {
@@ -31252,10 +31252,10 @@
     "name": "FAHAD DAKHEEL MOHAMMED ALZUBALAI",
     "position": "SECURITY GUARD",
     "project": "MGS3 Package 10/14 Secondment",
-    "completedCount": 11,
-    "missingCount": 2,
+    "completedCount": 12,
+    "missingCount": 1,
     "totalMandatory": 12,
-    "complianceRate": 83,
+    "complianceRate": 92,
     "courses": [
       {
         "sn": 1,
@@ -31337,8 +31337,8 @@
       {
         "sn": 12,
         "title": "Seizure and Power of Arrest",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Dec 15, 2026",
         "isMandatory": true
       },
       {
@@ -36298,7 +36298,7 @@
         "sn": 12,
         "title": "Seizure and Power of Arrest",
         "status": "Completed",
-        "date": "Dec 30, 1899",
+        "date": "Dec 15, 2026",
         "isMandatory": true
       },
       {
@@ -43490,7 +43490,7 @@
         "sn": 12,
         "title": "Seizure and Power of Arrest",
         "status": "Completed",
-        "date": "Dec 30, 1899",
+        "date": "Dec 15, 2026",
         "isMandatory": true
       },
       {
@@ -46962,7 +46962,7 @@
         "sn": 12,
         "title": "Seizure and Power of Arrest",
         "status": "Completed",
-        "date": "Dec 30, 1899",
+        "date": "Dec 15, 2026",
         "isMandatory": true
       },
       {
@@ -47744,10 +47744,10 @@
     "name": "SAAD OWAIDH MASOOD ALOMAYRI",
     "position": "SECURITY GUARD",
     "project": "MGS3 Package 10/14 Secondment",
-    "completedCount": 11,
-    "missingCount": 2,
+    "completedCount": 12,
+    "missingCount": 1,
     "totalMandatory": 12,
-    "complianceRate": 83,
+    "complianceRate": 92,
     "courses": [
       {
         "sn": 1,
@@ -47829,8 +47829,8 @@
       {
         "sn": 12,
         "title": "Seizure and Power of Arrest",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Dec 15, 2026",
         "isMandatory": true
       },
       {
@@ -54192,10 +54192,10 @@
     "name": "SULTAN AWDAH SAEED ALBALAWI",
     "position": "SECURITY GUARD",
     "project": "MGS3 Package 10/14 Secondment",
-    "completedCount": 10,
-    "missingCount": 3,
+    "completedCount": 11,
+    "missingCount": 2,
     "totalMandatory": 12,
-    "complianceRate": 75,
+    "complianceRate": 83,
     "courses": [
       {
         "sn": 1,
@@ -54277,8 +54277,8 @@
       {
         "sn": 12,
         "title": "Seizure and Power of Arrest",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Dec 15, 2026",
         "isMandatory": true
       },
       {
@@ -60144,10 +60144,10 @@
     "name": "ABDULRAHMAN HAMEED SALEM ALAMRANI",
     "position": "SECURITY GUARD",
     "project": "MGS3 Package 10/14 Secondment",
-    "completedCount": 13,
-    "missingCount": 1,
+    "completedCount": 14,
+    "missingCount": 0,
     "totalMandatory": 12,
-    "complianceRate": 92,
+    "complianceRate": 100,
     "courses": [
       {
         "sn": 1,
@@ -60229,8 +60229,8 @@
       {
         "sn": 12,
         "title": "Seizure and Power of Arrest",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Dec 15, 2026",
         "isMandatory": true
       },
       {
@@ -64112,10 +64112,10 @@
     "name": "MUTEB ABDULLAH EID ALBALAWI",
     "position": "SECURITY GUARD",
     "project": "MGS3 Package 10/14 Secondment",
-    "completedCount": 13,
-    "missingCount": 1,
+    "completedCount": 14,
+    "missingCount": 0,
     "totalMandatory": 12,
-    "complianceRate": 92,
+    "complianceRate": 100,
     "courses": [
       {
         "sn": 1,
@@ -64197,8 +64197,8 @@
       {
         "sn": 12,
         "title": "Seizure and Power of Arrest",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Dec 15, 2026",
         "isMandatory": true
       },
       {
@@ -76512,10 +76512,10 @@
     "name": "SAAD ABDULLAH SAAD ALSUBIAI",
     "position": "SECURITY GUARD",
     "project": "MGS3 Package 10/14 Secondment",
-    "completedCount": 12,
-    "missingCount": 1,
+    "completedCount": 13,
+    "missingCount": 0,
     "totalMandatory": 12,
-    "complianceRate": 92,
+    "complianceRate": 100,
     "courses": [
       {
         "sn": 1,
@@ -76597,8 +76597,8 @@
       {
         "sn": 12,
         "title": "Seizure and Power of Arrest",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Dec 15, 2026",
         "isMandatory": true
       },
       {
@@ -79116,10 +79116,10 @@
     "name": "MOHAMMAD ALI AWAAD SHAWEESH",
     "position": "SECURITY GUARD",
     "project": "MGS3 Package 10/14 Secondment",
-    "completedCount": 8,
-    "missingCount": 5,
+    "completedCount": 9,
+    "missingCount": 4,
     "totalMandatory": 12,
-    "complianceRate": 58,
+    "complianceRate": 67,
     "courses": [
       {
         "sn": 1,
@@ -79201,8 +79201,8 @@
       {
         "sn": 12,
         "title": "Seizure and Power of Arrest",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Dec 15, 2026",
         "isMandatory": true
       },
       {
@@ -79612,10 +79612,10 @@
     "name": "BANDAR AWAD OUDAH ALHAWITI",
     "position": "SECURITY GUARD",
     "project": "MGS3 Package 10/14 Secondment",
-    "completedCount": 10,
-    "missingCount": 3,
+    "completedCount": 11,
+    "missingCount": 2,
     "totalMandatory": 12,
-    "complianceRate": 75,
+    "complianceRate": 83,
     "courses": [
       {
         "sn": 1,
@@ -79697,8 +79697,8 @@
       {
         "sn": 12,
         "title": "Seizure and Power of Arrest",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Dec 15, 2026",
         "isMandatory": true
       },
       {
@@ -86270,7 +86270,7 @@
         "sn": 12,
         "title": "Seizure and Power of Arrest",
         "status": "Completed",
-        "date": "Dec 30, 1899",
+        "date": "Dec 15, 2026",
         "isMandatory": true
       },
       {
@@ -87014,7 +87014,7 @@
         "sn": 12,
         "title": "Seizure and Power of Arrest",
         "status": "Completed",
-        "date": "Dec 30, 1899",
+        "date": "Dec 15, 2026",
         "isMandatory": true
       },
       {
@@ -90524,10 +90524,10 @@
     "name": "BADER ABDULLAH SAAD ALMALKI",
     "position": "SECURITY GUARD",
     "project": "Jizan Refinery Restoration",
-    "completedCount": 12,
-    "missingCount": 2,
+    "completedCount": 13,
+    "missingCount": 1,
     "totalMandatory": 12,
-    "complianceRate": 83,
+    "complianceRate": 92,
     "courses": [
       {
         "sn": 1,
@@ -90609,8 +90609,8 @@
       {
         "sn": 12,
         "title": "Seizure and Power of Arrest",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Dec 15, 2026",
         "isMandatory": true
       },
       {
@@ -96190,7 +96190,7 @@
         "sn": 12,
         "title": "Seizure and Power of Arrest",
         "status": "Completed",
-        "date": "Dec 30, 1899",
+        "date": "Dec 15, 2026",
         "isMandatory": true
       },
       {
@@ -100196,10 +100196,10 @@
     "name": "MOHAMMED ALI MOHAMMED ALAMRI",
     "position": "SITE SECURITY SUPERVISOR",
     "project": "MGS3 Package 10/14 Secondment",
-    "completedCount": 5,
-    "missingCount": 11,
+    "completedCount": 6,
+    "missingCount": 10,
     "totalMandatory": 16,
-    "complianceRate": 31,
+    "complianceRate": 38,
     "courses": [
       {
         "sn": 1,
@@ -100281,8 +100281,8 @@
       {
         "sn": 12,
         "title": "Seizure and Power of Arrest",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Dec 15, 2026",
         "isMandatory": true
       },
       {
@@ -100444,10 +100444,10 @@
     "name": "ABDULMAJEED BAKHEET SAFEER ALTHIYABI",
     "position": "SECURITY GUARD",
     "project": "MGS3 Package 10/14 Secondment",
-    "completedCount": 5,
-    "missingCount": 7,
+    "completedCount": 6,
+    "missingCount": 6,
     "totalMandatory": 12,
-    "complianceRate": 42,
+    "complianceRate": 50,
     "courses": [
       {
         "sn": 1,
@@ -100529,8 +100529,8 @@
       {
         "sn": 12,
         "title": "Seizure and Power of Arrest",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Dec 15, 2026",
         "isMandatory": true
       },
       {
