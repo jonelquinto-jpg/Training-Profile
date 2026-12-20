@@ -13634,7 +13634,7 @@
         "sn": 16,
         "title": "Security Sense & Body Language",
         "status": "Completed",
-        "date": "Dec 30, 1899",
+        "date": "Dec 16, 2026",
         "isMandatory": true
       }
     ]
@@ -28648,10 +28648,10 @@
     "name": "MOUSA AMUBARAK IBRAHIM ALAMARI",
     "position": "SECURITY GUARD",
     "project": "DIRIYAH SUNDRY-DISWL",
-    "completedCount": 8,
-    "missingCount": 5,
+    "completedCount": 9,
+    "missingCount": 4,
     "totalMandatory": 12,
-    "complianceRate": 58,
+    "complianceRate": 67,
     "courses": [
       {
         "sn": 1,
@@ -28761,8 +28761,8 @@
       {
         "sn": 16,
         "title": "Security Sense & Body Language",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Dec 16, 2026",
         "isMandatory": true
       }
     ]
