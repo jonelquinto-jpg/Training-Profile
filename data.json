@@ -25424,10 +25424,10 @@
     "name": "NASSER HAMED AL QURANI",
     "position": "SHIFT SECURITY SUPERVISOR",
     "project": "SINDAHLAVILLAGE WO22-ASSETS1&2",
-    "completedCount": 14,
-    "missingCount": 2,
+    "completedCount": 15,
+    "missingCount": 1,
     "totalMandatory": 15,
-    "complianceRate": 87,
+    "complianceRate": 93,
     "courses": [
       {
         "sn": 1,
@@ -25468,7 +25468,7 @@
         "sn": 6,
         "title": "Patrolling / Security Supervision",
         "status": "Completed",
-        "date": "Dec 30, 1899",
+        "date": "Dec 14, 2026",
         "isMandatory": true
       },
       {
@@ -25530,8 +25530,8 @@
       {
         "sn": 15,
         "title": "Radio and Telephone Ethics",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Dec 13, 2026",
         "isMandatory": true
       },
       {
@@ -29127,7 +29127,7 @@
         "sn": 15,
         "title": "Radio and Telephone Ethics",
         "status": "Completed",
-        "date": "Dec 30, 1899",
+        "date": "Dec 13, 2026",
         "isMandatory": true
       },
       {
@@ -47912,7 +47912,7 @@
         "sn": 6,
         "title": "Patrolling / Security Supervision",
         "status": "Completed",
-        "date": "Dec 30, 1899",
+        "date": "Dec 14, 2026",
         "isMandatory": true
       },
       {
@@ -49356,10 +49356,10 @@
     "name": "RAAD AHMED ALI ALATAWI",
     "position": "SECURITY GUARD",
     "project": "SINDAHLAVILLAGE WO22-ASSETS1&2",
-    "completedCount": 8,
-    "missingCount": 4,
+    "completedCount": 9,
+    "missingCount": 3,
     "totalMandatory": 12,
-    "complianceRate": 67,
+    "complianceRate": 75,
     "courses": [
       {
         "sn": 1,
@@ -49399,8 +49399,8 @@
       {
         "sn": 6,
         "title": "Patrolling / Security Supervision",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Dec 14, 2026",
         "isMandatory": true
       },
       {
@@ -49587,7 +49587,7 @@
         "sn": 15,
         "title": "Radio and Telephone Ethics",
         "status": "Completed",
-        "date": "Dec 30, 1899",
+        "date": "Dec 13, 2026",
         "isMandatory": true
       },
       {
@@ -51960,10 +51960,10 @@
     "name": "YOUSEF AHMED MASOUD ALHARBI",
     "position": "SECURITY GUARD",
     "project": "SINDAHLAVILLAGE WO22-ASSETS1&2",
-    "completedCount": 12,
-    "missingCount": 2,
+    "completedCount": 13,
+    "missingCount": 1,
     "totalMandatory": 12,
-    "complianceRate": 83,
+    "complianceRate": 92,
     "courses": [
       {
         "sn": 1,
@@ -52045,8 +52045,8 @@
       {
         "sn": 12,
         "title": "Seizure and Power of Arrest",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Dec 15, 2026",
         "isMandatory": true
       },
       {
@@ -59011,7 +59011,7 @@
         "sn": 15,
         "title": "Radio and Telephone Ethics",
         "status": "Completed",
-        "date": "Dec 30, 1899",
+        "date": "Dec 13, 2026",
         "isMandatory": true
       },
       {
@@ -63120,10 +63120,10 @@
     "name": "FIEASL RAEAED MOHAMMED ALAMIERI",
     "position": "SECURITY GUARD",
     "project": "SINDAHLAVILLAGE WO22-ASSETS1&2",
-    "completedCount": 11,
-    "missingCount": 2,
+    "completedCount": 13,
+    "missingCount": 0,
     "totalMandatory": 12,
-    "complianceRate": 83,
+    "complianceRate": 100,
     "courses": [
       {
         "sn": 1,
@@ -63163,8 +63163,8 @@
       {
         "sn": 6,
         "title": "Patrolling / Security Supervision",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Dec 14, 2026",
         "isMandatory": true
       },
       {
@@ -63233,8 +63233,8 @@
       {
         "sn": 16,
         "title": "Security Sense & Body Language",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Dec 16, 2026",
         "isMandatory": true
       }
     ]
@@ -63368,10 +63368,10 @@
     "name": "ABDULRAHMAN ALI FRJ ALOMAYRI",
     "position": "SECURITY GUARD",
     "project": "SINDAHLAVILLAGE WO22-ASSETS1&2",
-    "completedCount": 13,
-    "missingCount": 1,
+    "completedCount": 14,
+    "missingCount": 0,
     "totalMandatory": 12,
-    "complianceRate": 92,
+    "complianceRate": 100,
     "courses": [
       {
         "sn": 1,
@@ -63474,8 +63474,8 @@
       {
         "sn": 15,
         "title": "Radio and Telephone Ethics",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Dec 13, 2026",
         "isMandatory": true
       },
       {
@@ -63599,7 +63599,7 @@
         "sn": 15,
         "title": "Radio and Telephone Ethics",
         "status": "Completed",
-        "date": "Dec 30, 1899",
+        "date": "Dec 13, 2026",
         "isMandatory": true
       },
       {
@@ -66468,10 +66468,10 @@
     "name": "SAYED SALEM MADI ALOMAIRI",
     "position": "SECURITY GUARD",
     "project": "SINDAHLAVILLAGE WO22-ASSETS1&2",
-    "completedCount": 12,
-    "missingCount": 1,
+    "completedCount": 13,
+    "missingCount": 0,
     "totalMandatory": 12,
-    "complianceRate": 92,
+    "complianceRate": 100,
     "courses": [
       {
         "sn": 1,
@@ -66574,8 +66574,8 @@
       {
         "sn": 15,
         "title": "Radio and Telephone Ethics",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Dec 13, 2026",
         "isMandatory": true
       },
       {
@@ -69444,10 +69444,10 @@
     "name": "MESHAL IBRAHEM SLAMA ALHAWATI",
     "position": "SECURITY GUARD",
     "project": "SINDAHLAVILLAGE WO22-ASSETS1&2",
-    "completedCount": 8,
-    "missingCount": 4,
+    "completedCount": 11,
+    "missingCount": 1,
     "totalMandatory": 12,
-    "complianceRate": 67,
+    "complianceRate": 92,
     "courses": [
       {
         "sn": 1,
@@ -69487,8 +69487,8 @@
       {
         "sn": 6,
         "title": "Patrolling / Security Supervision",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Dec 14, 2026",
         "isMandatory": true
       },
       {
@@ -69550,15 +69550,15 @@
       {
         "sn": 15,
         "title": "Radio and Telephone Ethics",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Dec 13, 2026",
         "isMandatory": true
       },
       {
         "sn": 16,
         "title": "Security Sense & Body Language",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Dec 16, 2026",
         "isMandatory": true
       }
     ]
@@ -73908,10 +73908,10 @@
     "name": "ALI MOHAMMED MOHOUD ALQASIR",
     "position": "SECURITY GUARD",
     "project": "SINDAHLAVILLAGE WO22-ASSETS1&2",
-    "completedCount": 13,
-    "missingCount": 1,
+    "completedCount": 14,
+    "missingCount": 0,
     "totalMandatory": 12,
-    "complianceRate": 92,
+    "complianceRate": 100,
     "courses": [
       {
         "sn": 1,
@@ -73951,8 +73951,8 @@
       {
         "sn": 6,
         "title": "Patrolling / Security Supervision",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Dec 14, 2026",
         "isMandatory": true
       },
       {
@@ -74652,10 +74652,10 @@
     "name": "MOHAMOUD SALEM SALIMAN ALMASOUD",
     "position": "SECURITY GUARD",
     "project": "SINDAHLAVILLAGE WO22-ASSETS1&2",
-    "completedCount": 13,
-    "missingCount": 1,
+    "completedCount": 14,
+    "missingCount": 0,
     "totalMandatory": 12,
-    "complianceRate": 92,
+    "complianceRate": 100,
     "courses": [
       {
         "sn": 1,
@@ -74758,8 +74758,8 @@
       {
         "sn": 15,
         "title": "Radio and Telephone Ethics",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Dec 13, 2026",
         "isMandatory": true
       },
       {
@@ -80463,7 +80463,7 @@
         "sn": 15,
         "title": "Radio and Telephone Ethics",
         "status": "Completed",
-        "date": "Dec 30, 1899",
+        "date": "Dec 13, 2026",
         "isMandatory": true
       },
       {
@@ -88151,7 +88151,7 @@
         "sn": 15,
         "title": "Radio and Telephone Ethics",
         "status": "Completed",
-        "date": "Dec 30, 1899",
+        "date": "Dec 13, 2026",
         "isMandatory": true
       },
       {
@@ -89532,10 +89532,10 @@
     "name": "HAZIM AHMED NAIF ALSHARIF",
     "position": "SECURITY GUARD",
     "project": "SINDAHLAVILLAGE WO22-ASSETS1&2",
-    "completedCount": 12,
-    "missingCount": 1,
+    "completedCount": 13,
+    "missingCount": 0,
     "totalMandatory": 12,
-    "complianceRate": 92,
+    "complianceRate": 100,
     "courses": [
       {
         "sn": 1,
@@ -89575,8 +89575,8 @@
       {
         "sn": 6,
         "title": "Patrolling / Security Supervision",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Dec 14, 2026",
         "isMandatory": true
       },
       {
@@ -91144,10 +91144,10 @@
     "name": "MAQBOOL EID SALMAN ALOMRANI",
     "position": "SECURITY GUARD",
     "project": "SINDAHLAVILLAGE WO22-ASSETS1&2",
-    "completedCount": 13,
-    "missingCount": 1,
+    "completedCount": 14,
+    "missingCount": 0,
     "totalMandatory": 12,
-    "complianceRate": 92,
+    "complianceRate": 100,
     "courses": [
       {
         "sn": 1,
@@ -91187,8 +91187,8 @@
       {
         "sn": 6,
         "title": "Patrolling / Security Supervision",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Dec 14, 2026",
         "isMandatory": true
       },
       {
@@ -91251,7 +91251,7 @@
         "sn": 15,
         "title": "Radio and Telephone Ethics",
         "status": "Completed",
-        "date": "Dec 30, 1899",
+        "date": "Dec 13, 2026",
         "isMandatory": true
       },
       {
@@ -93376,10 +93376,10 @@
     "name": "NAWAF HULAYYIL DHAHER ALATAWI",
     "position": "SECURITY GUARD",
     "project": "SINDAHLAVILLAGE WO22-ASSETS1&2",
-    "completedCount": 12,
-    "missingCount": 2,
+    "completedCount": 13,
+    "missingCount": 1,
     "totalMandatory": 12,
-    "complianceRate": 83,
+    "complianceRate": 92,
     "courses": [
       {
         "sn": 1,
@@ -93419,8 +93419,8 @@
       {
         "sn": 6,
         "title": "Patrolling / Security Supervision",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Dec 14, 2026",
         "isMandatory": true
       },
       {
