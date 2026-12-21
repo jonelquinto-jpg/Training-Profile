@@ -2732,10 +2732,10 @@
     "name": "NAIF MAHDI ALBOQAMI",
     "position": "SECURITY GUARD",
     "project": "MGS3 Package 10/14 Secondment",
-    "completedCount": 10,
-    "missingCount": 4,
+    "completedCount": 11,
+    "missingCount": 3,
     "totalMandatory": 12,
-    "complianceRate": 67,
+    "complianceRate": 75,
     "courses": [
       {
         "sn": 1,
@@ -2831,8 +2831,8 @@
       {
         "sn": 14,
         "title": "Protecting a Crime Scene",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Dec 20, 2026",
         "isMandatory": true
       },
       {
@@ -7048,7 +7048,7 @@
         "sn": 14,
         "title": "Protecting a Crime Scene",
         "status": "Completed",
-        "date": "Oct 19, 2026",
+        "date": "Dec 20, 2026",
         "isMandatory": true
       },
       {
@@ -10520,7 +10520,7 @@
         "sn": 14,
         "title": "Protecting a Crime Scene",
         "status": "Completed",
-        "date": "Oct 19, 2026",
+        "date": "Dec 20, 2026",
         "isMandatory": true
       },
       {
@@ -10916,10 +10916,10 @@
     "name": "ABDULLAH HILLAN ALHARBI",
     "position": "SHIFT SECURITY SUPERVISOR",
     "project": "Qiddiya Performing Arts Center",
-    "completedCount": 13,
-    "missingCount": 3,
+    "completedCount": 14,
+    "missingCount": 2,
     "totalMandatory": 15,
-    "complianceRate": 80,
+    "complianceRate": 87,
     "courses": [
       {
         "sn": 1,
@@ -11015,8 +11015,8 @@
       {
         "sn": 14,
         "title": "Protecting a Crime Scene",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Dec 20, 2026",
         "isMandatory": true
       },
       {
@@ -14636,10 +14636,10 @@
     "name": "SAAD MAHMOUD MOHAMMED FALLATAH",
     "position": "SITE SECURITY SUPERVISOR",
     "project": "MGS3 Package 10/14 Secondment",
-    "completedCount": 11,
-    "missingCount": 5,
+    "completedCount": 12,
+    "missingCount": 4,
     "totalMandatory": 16,
-    "complianceRate": 69,
+    "complianceRate": 75,
     "courses": [
       {
         "sn": 1,
@@ -14735,8 +14735,8 @@
       {
         "sn": 14,
         "title": "Protecting a Crime Scene",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Dec 20, 2026",
         "isMandatory": true
       },
       {
@@ -20340,10 +20340,10 @@
     "name": "ADEEB MABREK MESFER ALHARBI",
     "position": "SECURITY GUARD",
     "project": "MGS3 Package 10/14 Secondment",
-    "completedCount": 12,
-    "missingCount": 2,
+    "completedCount": 13,
+    "missingCount": 1,
     "totalMandatory": 12,
-    "complianceRate": 83,
+    "complianceRate": 92,
     "courses": [
       {
         "sn": 1,
@@ -20439,8 +20439,8 @@
       {
         "sn": 14,
         "title": "Protecting a Crime Scene",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Dec 20, 2026",
         "isMandatory": true
       },
       {
@@ -31748,10 +31748,10 @@
     "name": "ABDULAZIZ ALI AHMED ALDALAWI",
     "position": "SHIFT SECURITY SUPERVISOR",
     "project": "Qiddiya Performing Arts Center",
-    "completedCount": 14,
-    "missingCount": 2,
+    "completedCount": 15,
+    "missingCount": 1,
     "totalMandatory": 15,
-    "complianceRate": 87,
+    "complianceRate": 93,
     "courses": [
       {
         "sn": 1,
@@ -31847,8 +31847,8 @@
       {
         "sn": 14,
         "title": "Protecting a Crime Scene",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Dec 20, 2026",
         "isMandatory": true
       },
       {
@@ -42140,7 +42140,7 @@
         "sn": 14,
         "title": "Protecting a Crime Scene",
         "status": "Completed",
-        "date": "Oct 19, 2026",
+        "date": "Dec 20, 2026",
         "isMandatory": true
       },
       {
@@ -47372,10 +47372,10 @@
     "name": "FAHAD SAAD ABAS ALDOOSARI",
     "position": "SECURITY GUARD",
     "project": "Qiddiya Performing Arts Center",
-    "completedCount": 12,
-    "missingCount": 2,
+    "completedCount": 13,
+    "missingCount": 1,
     "totalMandatory": 12,
-    "complianceRate": 83,
+    "complianceRate": 92,
     "courses": [
       {
         "sn": 1,
@@ -47471,8 +47471,8 @@
       {
         "sn": 14,
         "title": "Protecting a Crime Scene",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Dec 20, 2026",
         "isMandatory": true
       },
       {
@@ -56796,10 +56796,10 @@
     "name": "MOHAMMED SALMAN SUILIM ALATAWI",
     "position": "SECURITY GUARD",
     "project": "MGS3 Package 10/14 Secondment",
-    "completedCount": 13,
-    "missingCount": 1,
+    "completedCount": 14,
+    "missingCount": 0,
     "totalMandatory": 12,
-    "complianceRate": 92,
+    "complianceRate": 100,
     "courses": [
       {
         "sn": 1,
@@ -56895,8 +56895,8 @@
       {
         "sn": 14,
         "title": "Protecting a Crime Scene",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Dec 20, 2026",
         "isMandatory": true
       },
       {
@@ -64608,10 +64608,10 @@
     "name": "AMAL MOHAMMED MAQBOL ALAMRANI",
     "position": "SECURITY COORDINATOR",
     "project": "Qiddiya Performing Arts Center",
-    "completedCount": 8,
-    "missingCount": 3,
+    "completedCount": 9,
+    "missingCount": 2,
     "totalMandatory": 8,
-    "complianceRate": 63,
+    "complianceRate": 75,
     "courses": [
       {
         "sn": 1,
@@ -64707,8 +64707,8 @@
       {
         "sn": 14,
         "title": "Protecting a Crime Scene",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Dec 20, 2026",
         "isMandatory": true
       },
       {
@@ -81100,10 +81100,10 @@
     "name": "MOHAMMED IBRAHIM MOHAMMED HATTAN",
     "position": "SHIFT SECURITY SUPERVISOR",
     "project": "Qiddiya Performing Arts Center",
-    "completedCount": 13,
-    "missingCount": 3,
+    "completedCount": 14,
+    "missingCount": 2,
     "totalMandatory": 15,
-    "complianceRate": 80,
+    "complianceRate": 87,
     "courses": [
       {
         "sn": 1,
@@ -81199,8 +81199,8 @@
       {
         "sn": 14,
         "title": "Protecting a Crime Scene",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Dec 20, 2026",
         "isMandatory": true
       },
       {
@@ -82588,10 +82588,10 @@
     "name": "SANAD HAMAD MOHAMMED ZED",
     "position": "SECURITY GUARD",
     "project": "Qiddiya Performing Arts Center",
-    "completedCount": 13,
-    "missingCount": 2,
+    "completedCount": 14,
+    "missingCount": 1,
     "totalMandatory": 12,
-    "complianceRate": 83,
+    "complianceRate": 92,
     "courses": [
       {
         "sn": 1,
@@ -82687,8 +82687,8 @@
       {
         "sn": 14,
         "title": "Protecting a Crime Scene",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Dec 20, 2026",
         "isMandatory": true
       },
       {
@@ -85192,10 +85192,10 @@
     "name": "RAED RUQAN MOHAMMED ALBIN MARI",
     "position": "SECURITY GUARD",
     "project": "Qiddiya Performing Arts Center",
-    "completedCount": 9,
-    "missingCount": 3,
+    "completedCount": 10,
+    "missingCount": 2,
     "totalMandatory": 12,
-    "complianceRate": 75,
+    "complianceRate": 83,
     "courses": [
       {
         "sn": 1,
@@ -85291,8 +85291,8 @@
       {
         "sn": 14,
         "title": "Protecting a Crime Scene",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Dec 20, 2026",
         "isMandatory": true
       },
       {
@@ -87052,10 +87052,10 @@
     "name": "MANSOUR SALEH HAMAD ALHUWAITI",
     "position": "SECURITY GUARD",
     "project": "MGS3 Package 10/14 Secondment",
-    "completedCount": 10,
-    "missingCount": 4,
+    "completedCount": 11,
+    "missingCount": 3,
     "totalMandatory": 12,
-    "complianceRate": 67,
+    "complianceRate": 75,
     "courses": [
       {
         "sn": 1,
@@ -87151,8 +87151,8 @@
       {
         "sn": 14,
         "title": "Protecting a Crime Scene",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Dec 20, 2026",
         "isMandatory": true
       },
       {
@@ -88416,10 +88416,10 @@
     "name": "RAED OWAIDH AWAD ALOSAIMI",
     "position": "SECURITY GUARD",
     "project": "MGS3 Package 10/14 Secondment",
-    "completedCount": 6,
-    "missingCount": 7,
+    "completedCount": 7,
+    "missingCount": 6,
     "totalMandatory": 12,
-    "complianceRate": 42,
+    "complianceRate": 50,
     "courses": [
       {
         "sn": 1,
@@ -88515,8 +88515,8 @@
       {
         "sn": 14,
         "title": "Protecting a Crime Scene",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Dec 20, 2026",
         "isMandatory": true
       },
       {
@@ -92508,10 +92508,10 @@
     "name": "ABDULLATIF HAMAD NAEL ALSHAMMARI",
     "position": "SECURITY GUARD",
     "project": "Qiddiya Performing Arts Center",
-    "completedCount": 12,
-    "missingCount": 2,
+    "completedCount": 13,
+    "missingCount": 1,
     "totalMandatory": 12,
-    "complianceRate": 83,
+    "complianceRate": 92,
     "courses": [
       {
         "sn": 1,
@@ -92607,8 +92607,8 @@
       {
         "sn": 14,
         "title": "Protecting a Crime Scene",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Dec 20, 2026",
         "isMandatory": true
       },
       {
@@ -92632,10 +92632,10 @@
     "name": "FARRAJ MAJED ALOOSH ALQAHTANI",
     "position": "SECURITY GUARD",
     "project": "Qiddiya Performing Arts Center",
-    "completedCount": 8,
-    "missingCount": 4,
+    "completedCount": 9,
+    "missingCount": 3,
     "totalMandatory": 12,
-    "complianceRate": 67,
+    "complianceRate": 75,
     "courses": [
       {
         "sn": 1,
@@ -92731,8 +92731,8 @@
       {
         "sn": 14,
         "title": "Protecting a Crime Scene",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Dec 20, 2026",
         "isMandatory": true
       },
       {
@@ -94368,10 +94368,10 @@
     "name": "IBRAHIM ALI ESSA HAWSAWI",
     "position": "SECURITY GUARD",
     "project": "MGS3 Package 10/14 Secondment",
-    "completedCount": 6,
-    "missingCount": 7,
+    "completedCount": 7,
+    "missingCount": 6,
     "totalMandatory": 12,
-    "complianceRate": 42,
+    "complianceRate": 50,
     "courses": [
       {
         "sn": 1,
@@ -94467,8 +94467,8 @@
       {
         "sn": 14,
         "title": "Protecting a Crime Scene",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Dec 20, 2026",
         "isMandatory": true
       },
       {
@@ -95484,10 +95484,10 @@
     "name": "AHMED ZAID SALIMAN ALFAIFI",
     "position": "SECURITY GUARD",
     "project": "Qiddiya Performing Arts Center",
-    "completedCount": 11,
-    "missingCount": 2,
+    "completedCount": 12,
+    "missingCount": 1,
     "totalMandatory": 12,
-    "complianceRate": 83,
+    "complianceRate": 92,
     "courses": [
       {
         "sn": 1,
@@ -95583,8 +95583,8 @@
       {
         "sn": 14,
         "title": "Protecting a Crime Scene",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Dec 20, 2026",
         "isMandatory": true
       },
       {
@@ -96204,7 +96204,7 @@
         "sn": 14,
         "title": "Protecting a Crime Scene",
         "status": "Completed",
-        "date": "Apr 02, 2026",
+        "date": "Dec 20, 2026",
         "isMandatory": true
       },
       {
@@ -99452,10 +99452,10 @@
     "name": "ABDULLAH THEYAB MOHAMMED ALWUTHAYNANI",
     "position": "SITE SECURITY SUPERVISOR",
     "project": "Qiddiya Performing Arts Center",
-    "completedCount": 14,
-    "missingCount": 2,
+    "completedCount": 15,
+    "missingCount": 1,
     "totalMandatory": 16,
-    "complianceRate": 88,
+    "complianceRate": 94,
     "courses": [
       {
         "sn": 1,
@@ -99551,8 +99551,8 @@
       {
         "sn": 14,
         "title": "Protecting a Crime Scene",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Dec 20, 2026",
         "isMandatory": true
       },
       {
@@ -100196,10 +100196,10 @@
     "name": "MOHAMMED ALI MOHAMMED ALAMRI",
     "position": "SITE SECURITY SUPERVISOR",
     "project": "MGS3 Package 10/14 Secondment",
-    "completedCount": 6,
-    "missingCount": 10,
+    "completedCount": 7,
+    "missingCount": 9,
     "totalMandatory": 16,
-    "complianceRate": 38,
+    "complianceRate": 44,
     "courses": [
       {
         "sn": 1,
@@ -100295,8 +100295,8 @@
       {
         "sn": 14,
         "title": "Protecting a Crime Scene",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Dec 20, 2026",
         "isMandatory": true
       },
       {
