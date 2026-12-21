@@ -2460,7 +2460,7 @@
         "sn": 14,
         "title": "Protecting a Crime Scene",
         "status": "Completed",
-        "date": "Nov 19, 2026",
+        "date": "Dec 20, 2026",
         "isMandatory": true
       },
       {
@@ -12380,7 +12380,7 @@
         "sn": 14,
         "title": "Protecting a Crime Scene",
         "status": "Completed",
-        "date": "Apr 10, 2026",
+        "date": "Dec 20, 2026",
         "isMandatory": true
       },
       {
@@ -13868,7 +13868,7 @@
         "sn": 14,
         "title": "Protecting a Crime Scene",
         "status": "Completed",
-        "date": "Oct 07, 2026",
+        "date": "Dec 20, 2026",
         "isMandatory": true
       },
       {
@@ -29392,10 +29392,10 @@
     "name": "AHMED BADER HAILI ALMUTAIRI",
     "position": "SECURITY GUARD",
     "project": "Qurain Culture Dist-Secondment",
-    "completedCount": 12,
-    "missingCount": 1,
+    "completedCount": 13,
+    "missingCount": 0,
     "totalMandatory": 12,
-    "complianceRate": 92,
+    "complianceRate": 100,
     "courses": [
       {
         "sn": 1,
@@ -29491,8 +29491,8 @@
       {
         "sn": 14,
         "title": "Protecting a Crime Scene",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Dec 20, 2026",
         "isMandatory": true
       },
       {
@@ -41644,7 +41644,7 @@
         "sn": 14,
         "title": "Protecting a Crime Scene",
         "status": "Completed",
-        "date": "Oct 07, 2026",
+        "date": "Dec 20, 2026",
         "isMandatory": true
       },
       {
@@ -45512,10 +45512,10 @@
     "name": "RAKAN MOHAMMED OBAID ALHARBI",
     "position": "SECURITY GUARD",
     "project": "KSP CP6-Common Indirect Costs",
-    "completedCount": 10,
-    "missingCount": 4,
+    "completedCount": 11,
+    "missingCount": 3,
     "totalMandatory": 12,
-    "complianceRate": 67,
+    "complianceRate": 75,
     "courses": [
       {
         "sn": 1,
@@ -45611,8 +45611,8 @@
       {
         "sn": 14,
         "title": "Protecting a Crime Scene",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Dec 20, 2026",
         "isMandatory": true
       },
       {
@@ -47496,10 +47496,10 @@
     "name": "RASHED FAISAL KHASMAN ALBAQAMI",
     "position": "SECURITY GUARD",
     "project": "Qurain Culture Dist-Secondment",
-    "completedCount": 11,
-    "missingCount": 2,
+    "completedCount": 12,
+    "missingCount": 1,
     "totalMandatory": 12,
-    "complianceRate": 83,
+    "complianceRate": 92,
     "courses": [
       {
         "sn": 1,
@@ -47595,8 +47595,8 @@
       {
         "sn": 14,
         "title": "Protecting a Crime Scene",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Dec 20, 2026",
         "isMandatory": true
       },
       {
@@ -51936,7 +51936,7 @@
         "sn": 14,
         "title": "Protecting a Crime Scene",
         "status": "Completed",
-        "date": "Oct 07, 2026",
+        "date": "Dec 20, 2026",
         "isMandatory": true
       },
       {
@@ -58508,7 +58508,7 @@
         "sn": 14,
         "title": "Protecting a Crime Scene",
         "status": "Completed",
-        "date": "Nov 19, 2026",
+        "date": "Dec 20, 2026",
         "isMandatory": true
       },
       {
@@ -63243,7 +63243,7 @@
     "empId": "79871",
     "name": "SALEH FARAJ SALEEM ALOMAYRI",
     "position": "SECURITY GUARD",
-    "project": "MGS3 Package 10/14 Secondment",
+    "project": "WO69-Hidden Marina Dewatering",
     "completedCount": 14,
     "missingCount": 0,
     "totalMandatory": 12,
@@ -70164,7 +70164,7 @@
         "sn": 14,
         "title": "Protecting a Crime Scene",
         "status": "Completed",
-        "date": "Oct 07, 2026",
+        "date": "Dec 20, 2026",
         "isMandatory": true
       },
       {
@@ -70560,10 +70560,10 @@
     "name": "MOHAMMED ABDULLAH ABDULALHADI ALQAHTANI",
     "position": "SECURITY GUARD",
     "project": "DGII - Infrastructure Package",
-    "completedCount": 12,
-    "missingCount": 2,
+    "completedCount": 13,
+    "missingCount": 1,
     "totalMandatory": 12,
-    "complianceRate": 83,
+    "complianceRate": 92,
     "courses": [
       {
         "sn": 1,
@@ -70659,8 +70659,8 @@
       {
         "sn": 14,
         "title": "Protecting a Crime Scene",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Dec 20, 2026",
         "isMandatory": true
       },
       {
@@ -70908,7 +70908,7 @@
         "sn": 14,
         "title": "Protecting a Crime Scene",
         "status": "Completed",
-        "date": "Oct 07, 2026",
+        "date": "Dec 20, 2026",
         "isMandatory": true
       },
       {
@@ -71404,7 +71404,7 @@
         "sn": 14,
         "title": "Protecting a Crime Scene",
         "status": "Completed",
-        "date": "Oct 07, 2026",
+        "date": "Dec 20, 2026",
         "isMandatory": true
       },
       {
@@ -73264,7 +73264,7 @@
         "sn": 14,
         "title": "Protecting a Crime Scene",
         "status": "Completed",
-        "date": "Apr 06, 2026",
+        "date": "Dec 20, 2026",
         "isMandatory": true
       },
       {
@@ -73388,7 +73388,7 @@
         "sn": 14,
         "title": "Protecting a Crime Scene",
         "status": "Completed",
-        "date": "Oct 07, 2026",
+        "date": "Dec 20, 2026",
         "isMandatory": true
       },
       {
@@ -73636,7 +73636,7 @@
         "sn": 14,
         "title": "Protecting a Crime Scene",
         "status": "Completed",
-        "date": "Oct 07, 2026",
+        "date": "Dec 20, 2026",
         "isMandatory": true
       },
       {
@@ -78100,7 +78100,7 @@
         "sn": 14,
         "title": "Protecting a Crime Scene",
         "status": "Completed",
-        "date": "Nov 19, 2026",
+        "date": "Dec 20, 2026",
         "isMandatory": true
       },
       {
@@ -82092,10 +82092,10 @@
     "name": "ISMAIL ABDU MOHAMMED HASSAN",
     "position": "SECURITY GUARD",
     "project": "KSP CP6-Common Indirect Costs",
-    "completedCount": 9,
-    "missingCount": 4,
+    "completedCount": 10,
+    "missingCount": 3,
     "totalMandatory": 12,
-    "complianceRate": 67,
+    "complianceRate": 75,
     "courses": [
       {
         "sn": 1,
@@ -82191,8 +82191,8 @@
       {
         "sn": 14,
         "title": "Protecting a Crime Scene",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Dec 20, 2026",
         "isMandatory": true
       },
       {
@@ -87524,7 +87524,7 @@
         "sn": 14,
         "title": "Protecting a Crime Scene",
         "status": "Completed",
-        "date": "Apr 10, 2026",
+        "date": "Dec 20, 2026",
         "isMandatory": true
       },
       {
@@ -91864,7 +91864,7 @@
         "sn": 14,
         "title": "Protecting a Crime Scene",
         "status": "Completed",
-        "date": "Oct 07, 2026",
+        "date": "Dec 20, 2026",
         "isMandatory": true
       },
       {
@@ -92484,7 +92484,7 @@
         "sn": 14,
         "title": "Protecting a Crime Scene",
         "status": "Completed",
-        "date": "Oct 07, 2026",
+        "date": "Dec 20, 2026",
         "isMandatory": true
       },
       {
@@ -93872,10 +93872,10 @@
     "name": "AYED DHAIDAN GHALAB ALOTAIBI",
     "position": "SHIFT SECURITY SUPERVISOR",
     "project": "Qurain Culture Dist-Secondment",
-    "completedCount": 8,
-    "missingCount": 7,
+    "completedCount": 9,
+    "missingCount": 6,
     "totalMandatory": 15,
-    "complianceRate": 53,
+    "complianceRate": 60,
     "courses": [
       {
         "sn": 1,
@@ -93971,8 +93971,8 @@
       {
         "sn": 14,
         "title": "Protecting a Crime Scene",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Dec 20, 2026",
         "isMandatory": true
       },
       {
@@ -95607,7 +95607,7 @@
     "empId": "161495",
     "name": "SAEED ALI ABDULLAH ALQAHTANI",
     "position": "SECURITY GUARD",
-    "project": "DG11 Indirect & Prelimns -DG1",
+    "project": "DGII - Infrastructure Package",
     "completedCount": 11,
     "missingCount": 2,
     "totalMandatory": 12,
@@ -98312,7 +98312,7 @@
         "sn": 14,
         "title": "Protecting a Crime Scene",
         "status": "Completed",
-        "date": "Oct 07, 2026",
+        "date": "Dec 20, 2026",
         "isMandatory": true
       },
       {
@@ -99823,7 +99823,7 @@
     "empId": "163288",
     "name": "Hesham Bushaje",
     "position": "SECURITY GUARD",
-    "project": "OMPP2- SA1",
+    "project": "UR South Ghawar",
     "completedCount": 0,
     "missingCount": 12,
     "totalMandatory": 12,
