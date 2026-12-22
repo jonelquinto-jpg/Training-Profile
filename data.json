@@ -1943,7 +1943,7 @@
         "sn": 11,
         "title": "Search or Inspection",
         "status": "Completed",
-        "date": "Dec 08, 2026",
+        "date": "Dec 21, 2026",
         "isMandatory": true
       },
       {
@@ -11491,7 +11491,7 @@
         "sn": 11,
         "title": "Search or Inspection",
         "status": "Completed",
-        "date": "Dec 08, 2026",
+        "date": "Dec 21, 2026",
         "isMandatory": true
       },
       {
@@ -31455,7 +31455,7 @@
         "sn": 11,
         "title": "Search or Inspection",
         "status": "Completed",
-        "date": "Dec 08, 2026",
+        "date": "Dec 21, 2026",
         "isMandatory": true
       },
       {
@@ -47000,10 +47000,10 @@
     "name": "RASHED GHAREEB AYADAH ALHARBI",
     "position": "SECURITY GUARD",
     "project": "KAFD Camp - Riyadh",
-    "completedCount": 12,
-    "missingCount": 1,
+    "completedCount": 13,
+    "missingCount": 0,
     "totalMandatory": 12,
-    "complianceRate": 92,
+    "complianceRate": 100,
     "courses": [
       {
         "sn": 1,
@@ -47078,8 +47078,8 @@
       {
         "sn": 11,
         "title": "Search or Inspection",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Dec 21, 2026",
         "isMandatory": true
       },
       {
@@ -66964,10 +66964,10 @@
     "name": "FADEL ABBAS MOHAMMED ALHELAL",
     "position": "SITE SECURITY SUPERVISOR",
     "project": "Lower Plateau Site Preparation",
-    "completedCount": 11,
-    "missingCount": 5,
+    "completedCount": 12,
+    "missingCount": 4,
     "totalMandatory": 16,
-    "complianceRate": 69,
+    "complianceRate": 75,
     "courses": [
       {
         "sn": 1,
@@ -67042,8 +67042,8 @@
       {
         "sn": 11,
         "title": "Search or Inspection",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Dec 21, 2026",
         "isMandatory": true
       },
       {
@@ -75351,7 +75351,7 @@
         "sn": 11,
         "title": "Search or Inspection",
         "status": "Completed",
-        "date": "Dec 08, 2026",
+        "date": "Dec 21, 2026",
         "isMandatory": true
       },
       {
@@ -75768,10 +75768,10 @@
     "name": "ABDULLAH KHALAF AWDH ALOTAIBI",
     "position": "SECURITY GUARD",
     "project": "Lower Plateau Site Preparation",
-    "completedCount": 11,
-    "missingCount": 2,
+    "completedCount": 12,
+    "missingCount": 1,
     "totalMandatory": 12,
-    "complianceRate": 83,
+    "complianceRate": 92,
     "courses": [
       {
         "sn": 1,
@@ -75846,8 +75846,8 @@
       {
         "sn": 11,
         "title": "Search or Inspection",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Dec 21, 2026",
         "isMandatory": true
       },
       {
@@ -76264,10 +76264,10 @@
     "name": "ABDULLAH IBRAHIM JABREEL JAAFARI",
     "position": "SECURITY GUARD",
     "project": "PMBS-P3 East Stand Superstruct",
-    "completedCount": 11,
-    "missingCount": 3,
+    "completedCount": 12,
+    "missingCount": 2,
     "totalMandatory": 12,
-    "complianceRate": 75,
+    "complianceRate": 83,
     "courses": [
       {
         "sn": 1,
@@ -76342,8 +76342,8 @@
       {
         "sn": 11,
         "title": "Search or Inspection",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Dec 21, 2026",
         "isMandatory": true
       },
       {
@@ -85271,7 +85271,7 @@
         "sn": 11,
         "title": "Search or Inspection",
         "status": "Completed",
-        "date": "Dec 08, 2026",
+        "date": "Dec 21, 2026",
         "isMandatory": true
       },
       {
