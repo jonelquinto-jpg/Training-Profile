@@ -2856,10 +2856,10 @@
     "name": "SALEM MOHAMMED SALEM ALHARTHI",
     "position": "SITE SECURITY SUPERVISOR",
     "project": "Security",
-    "completedCount": 13,
-    "missingCount": 3,
+    "completedCount": 14,
+    "missingCount": 2,
     "totalMandatory": 16,
-    "complianceRate": 81,
+    "complianceRate": 88,
     "courses": [
       {
         "sn": 1,
@@ -2955,8 +2955,8 @@
       {
         "sn": 14,
         "title": "Protecting a Crime Scene",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Dec 20, 2026",
         "isMandatory": true
       },
       {
@@ -3724,10 +3724,10 @@
     "name": "JABER HUSSAIN MASHRI HARBI",
     "position": "SITE SECURITY SUPERVISOR",
     "project": "Security",
-    "completedCount": 15,
-    "missingCount": 1,
+    "completedCount": 16,
+    "missingCount": 0,
     "totalMandatory": 16,
-    "complianceRate": 94,
+    "complianceRate": 100,
     "courses": [
       {
         "sn": 1,
@@ -3823,8 +3823,8 @@
       {
         "sn": 14,
         "title": "Protecting a Crime Scene",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Dec 20, 2026",
         "isMandatory": true
       },
       {
@@ -17364,10 +17364,10 @@
     "name": "SALMAN MOHAMMED SALMAN ALSAID",
     "position": "SECURITY GUARD",
     "project": "OMPP2- SA4",
-    "completedCount": 6,
-    "missingCount": 7,
+    "completedCount": 7,
+    "missingCount": 6,
     "totalMandatory": 12,
-    "complianceRate": 42,
+    "complianceRate": 50,
     "courses": [
       {
         "sn": 1,
@@ -17442,8 +17442,8 @@
       {
         "sn": 11,
         "title": "Search or Inspection",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Dec 21, 2026",
         "isMandatory": true
       },
       {
@@ -20836,10 +20836,10 @@
     "name": "AHMED MOHAMMED ALI ABO KHODER",
     "position": "SHIFT SECURITY SUPERVISOR",
     "project": "OMPP2- SA4",
-    "completedCount": 13,
-    "missingCount": 3,
+    "completedCount": 14,
+    "missingCount": 2,
     "totalMandatory": 15,
-    "complianceRate": 80,
+    "complianceRate": 87,
     "courses": [
       {
         "sn": 1,
@@ -20914,8 +20914,8 @@
       {
         "sn": 11,
         "title": "Search or Inspection",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Dec 21, 2026",
         "isMandatory": true
       },
       {
@@ -27408,10 +27408,10 @@
     "name": "MEDKER OMAIR MAFRAH ALBISHI",
     "position": "SECURITY GUARD",
     "project": "KBP Building Office Setup",
-    "completedCount": 12,
-    "missingCount": 1,
+    "completedCount": 13,
+    "missingCount": 0,
     "totalMandatory": 12,
-    "complianceRate": 92,
+    "complianceRate": 100,
     "courses": [
       {
         "sn": 1,
@@ -27507,8 +27507,8 @@
       {
         "sn": 14,
         "title": "Protecting a Crime Scene",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Dec 20, 2026",
         "isMandatory": true
       },
       {
@@ -27532,10 +27532,10 @@
     "name": "ABDULLAH ALI ABDULLAH ALRAMADHAN",
     "position": "SHIFT SECURITY SUPERVISOR",
     "project": "OMPP2- SA4",
-    "completedCount": 12,
-    "missingCount": 3,
+    "completedCount": 13,
+    "missingCount": 2,
     "totalMandatory": 15,
-    "complianceRate": 80,
+    "complianceRate": 87,
     "courses": [
       {
         "sn": 1,
@@ -27631,8 +27631,8 @@
       {
         "sn": 14,
         "title": "Protecting a Crime Scene",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Dec 20, 2026",
         "isMandatory": true
       },
       {
@@ -32864,10 +32864,10 @@
     "name": "HUSSAIN TAHER JASSIM ALKHALEFAH",
     "position": "SHIFT SECURITY SUPERVISOR",
     "project": "OMPP2- SA4",
-    "completedCount": 13,
-    "missingCount": 2,
+    "completedCount": 14,
+    "missingCount": 1,
     "totalMandatory": 15,
-    "complianceRate": 87,
+    "complianceRate": 93,
     "courses": [
       {
         "sn": 1,
@@ -32963,8 +32963,8 @@
       {
         "sn": 14,
         "title": "Protecting a Crime Scene",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Dec 20, 2026",
         "isMandatory": true
       },
       {
@@ -41916,10 +41916,10 @@
     "name": "NASSER MOHAMMED NASSER ALQAHTANI",
     "position": "SECURITY GUARD",
     "project": "Camp 2 - Jubail",
-    "completedCount": 5,
-    "missingCount": 9,
+    "completedCount": 8,
+    "missingCount": 6,
     "totalMandatory": 12,
-    "complianceRate": 25,
+    "complianceRate": 50,
     "courses": [
       {
         "sn": 1,
@@ -41960,7 +41960,7 @@
         "sn": 6,
         "title": "Patrolling / Security Supervision",
         "status": "Completed",
-        "date": "May 05, 2026",
+        "date": "Dec 14, 2026",
         "isMandatory": true
       },
       {
@@ -42001,8 +42001,8 @@
       {
         "sn": 12,
         "title": "Seizure and Power of Arrest",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Dec 15, 2026",
         "isMandatory": true
       },
       {
@@ -42022,15 +42022,15 @@
       {
         "sn": 15,
         "title": "Radio and Telephone Ethics",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Dec 13, 2026",
         "isMandatory": true
       },
       {
         "sn": 16,
         "title": "Security Sense & Body Language",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Dec 16, 2026",
         "isMandatory": true
       }
     ]
@@ -62376,10 +62376,10 @@
     "name": "NAWAF AHMED HSEEN ALMOUSA",
     "position": "SECURITY GUARD",
     "project": "Camp 2 - Jubail",
-    "completedCount": 9,
-    "missingCount": 5,
+    "completedCount": 10,
+    "missingCount": 4,
     "totalMandatory": 12,
-    "complianceRate": 58,
+    "complianceRate": 67,
     "courses": [
       {
         "sn": 1,
@@ -62420,7 +62420,7 @@
         "sn": 6,
         "title": "Patrolling / Security Supervision",
         "status": "Completed",
-        "date": "May 05, 2026",
+        "date": "Dec 14, 2026",
         "isMandatory": true
       },
       {
@@ -62461,8 +62461,8 @@
       {
         "sn": 12,
         "title": "Seizure and Power of Arrest",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Dec 15, 2026",
         "isMandatory": true
       },
       {
@@ -62483,14 +62483,14 @@
         "sn": 15,
         "title": "Radio and Telephone Ethics",
         "status": "Completed",
-        "date": "Apr 08, 2026",
+        "date": "Dec 13, 2026",
         "isMandatory": true
       },
       {
         "sn": 16,
         "title": "Security Sense & Body Language",
         "status": "Completed",
-        "date": "Jul 09, 2026",
+        "date": "Dec 16, 2026",
         "isMandatory": true
       }
     ]
@@ -72420,10 +72420,10 @@
     "name": "NIZAR MAHDI ALI ALALWIYAT",
     "position": "SECURITY GUARD",
     "project": "KBP Building Office Setup",
-    "completedCount": 12,
-    "missingCount": 1,
+    "completedCount": 13,
+    "missingCount": 0,
     "totalMandatory": 12,
-    "complianceRate": 92,
+    "complianceRate": 100,
     "courses": [
       {
         "sn": 1,
@@ -72519,8 +72519,8 @@
       {
         "sn": 14,
         "title": "Protecting a Crime Scene",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Dec 20, 2026",
         "isMandatory": true
       },
       {
@@ -89036,10 +89036,10 @@
     "name": "ALI ABDULLAH ALI ALRAMADHAN",
     "position": "SECURITY GUARD",
     "project": "KBP Building Office Setup",
-    "completedCount": 11,
-    "missingCount": 1,
+    "completedCount": 12,
+    "missingCount": 0,
     "totalMandatory": 12,
-    "complianceRate": 92,
+    "complianceRate": 100,
     "courses": [
       {
         "sn": 1,
@@ -89135,8 +89135,8 @@
       {
         "sn": 14,
         "title": "Protecting a Crime Scene",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Dec 20, 2026",
         "isMandatory": true
       },
       {
@@ -100320,10 +100320,10 @@
     "name": "HUSSAIN HABIB MAKI MUHESSIN",
     "position": "SECURITY GUARD",
     "project": "OMPP2- NA2 WUR",
-    "completedCount": 8,
-    "missingCount": 4,
+    "completedCount": 9,
+    "missingCount": 3,
     "totalMandatory": 12,
-    "complianceRate": 67,
+    "complianceRate": 75,
     "courses": [
       {
         "sn": 1,
@@ -100419,8 +100419,8 @@
       {
         "sn": 14,
         "title": "Protecting a Crime Scene",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Dec 20, 2026",
         "isMandatory": true
       },
       {
@@ -101188,10 +101188,10 @@
     "name": "NAUIF ALMUSALIM",
     "position": "SECURITY GUARD",
     "project": "Security",
-    "completedCount": 0,
-    "missingCount": 12,
+    "completedCount": 1,
+    "missingCount": 11,
     "totalMandatory": 12,
-    "complianceRate": 0,
+    "complianceRate": 8,
     "courses": [
       {
         "sn": 1,
@@ -101287,8 +101287,8 @@
       {
         "sn": 14,
         "title": "Protecting a Crime Scene",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Dec 20, 2026",
         "isMandatory": true
       },
       {
@@ -101312,10 +101312,10 @@
     "name": "KHALIFAH ALKHALIFAH",
     "position": "SECURITY GUARD",
     "project": "OMPP2- SA2",
-    "completedCount": 0,
-    "missingCount": 12,
+    "completedCount": 1,
+    "missingCount": 11,
     "totalMandatory": 12,
-    "complianceRate": 0,
+    "complianceRate": 8,
     "courses": [
       {
         "sn": 1,
@@ -101411,8 +101411,8 @@
       {
         "sn": 14,
         "title": "Protecting a Crime Scene",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Dec 20, 2026",
         "isMandatory": true
       },
       {
