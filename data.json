@@ -7196,10 +7196,10 @@
     "name": "HATEM AHMED ALLOGMANI",
     "position": "SHIFT SECURITY SUPERVISOR",
     "project": "CENTRAL ARABIA DEVELOPMENT-NUA",
-    "completedCount": 6,
-    "missingCount": 9,
+    "completedCount": 7,
+    "missingCount": 8,
     "totalMandatory": 15,
-    "complianceRate": 40,
+    "complianceRate": 47,
     "courses": [
       {
         "sn": 1,
@@ -7246,8 +7246,8 @@
       {
         "sn": 7,
         "title": "Alarm Systems",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Dec 22, 2026",
         "isMandatory": true
       },
       {
@@ -14884,10 +14884,10 @@
     "name": "HASHIM ABDULLAH HASHIM ALMAKKI",
     "position": "SITE SECURITY SUPERVISOR",
     "project": "CENTRAL ARABIA DEVELOPMENT-NUA",
-    "completedCount": 6,
-    "missingCount": 10,
+    "completedCount": 7,
+    "missingCount": 9,
     "totalMandatory": 16,
-    "complianceRate": 38,
+    "complianceRate": 44,
     "courses": [
       {
         "sn": 1,
@@ -14934,8 +14934,8 @@
       {
         "sn": 7,
         "title": "Alarm Systems",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Dec 22, 2026",
         "isMandatory": true
       },
       {
@@ -21580,10 +21580,10 @@
     "name": "ABDULKAREEM QAED JAHZ ALSAMIRI",
     "position": "SHIFT SECURITY SUPERVISOR",
     "project": "CENTRAL ARABIA DEVELOPMENT-NUA",
-    "completedCount": 6,
-    "missingCount": 9,
+    "completedCount": 7,
+    "missingCount": 8,
     "totalMandatory": 15,
-    "complianceRate": 40,
+    "complianceRate": 47,
     "courses": [
       {
         "sn": 1,
@@ -21630,8 +21630,8 @@
       {
         "sn": 7,
         "title": "Alarm Systems",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Dec 22, 2026",
         "isMandatory": true
       },
       {
@@ -34600,10 +34600,10 @@
     "name": "SALAH HANI MUSLIM ALMOUSA",
     "position": "SHIFT SECURITY SUPERVISOR",
     "project": "CENTRAL ARABIA DEVELOPMENT-NUA",
-    "completedCount": 5,
-    "missingCount": 10,
+    "completedCount": 6,
+    "missingCount": 9,
     "totalMandatory": 15,
-    "complianceRate": 33,
+    "complianceRate": 40,
     "courses": [
       {
         "sn": 1,
@@ -34650,8 +34650,8 @@
       {
         "sn": 7,
         "title": "Alarm Systems",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Dec 22, 2026",
         "isMandatory": true
       },
       {
@@ -47248,10 +47248,10 @@
     "name": "KHALID MAHAL MOHAMMED ALBAQAMI",
     "position": "SECURITY GUARD",
     "project": "KSP CP6-Common Indirect Costs",
-    "completedCount": 10,
-    "missingCount": 3,
+    "completedCount": 11,
+    "missingCount": 2,
     "totalMandatory": 12,
-    "complianceRate": 75,
+    "complianceRate": 83,
     "courses": [
       {
         "sn": 1,
@@ -47298,8 +47298,8 @@
       {
         "sn": 7,
         "title": "Alarm Systems",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Dec 22, 2026",
         "isMandatory": true
       },
       {
@@ -58160,10 +58160,10 @@
     "name": "MOHAMMED THAAR ALADBAS ALANAZI",
     "position": "SHIFT SECURITY SUPERVISOR",
     "project": "Qurain Culture Dist-Secondment",
-    "completedCount": 4,
-    "missingCount": 11,
+    "completedCount": 7,
+    "missingCount": 8,
     "totalMandatory": 15,
-    "complianceRate": 27,
+    "complianceRate": 47,
     "courses": [
       {
         "sn": 1,
@@ -58210,8 +58210,8 @@
       {
         "sn": 7,
         "title": "Alarm Systems",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Dec 22, 2026",
         "isMandatory": true
       },
       {
@@ -58238,8 +58238,8 @@
       {
         "sn": 11,
         "title": "Search or Inspection",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Dec 21, 2026",
         "isMandatory": true
       },
       {
@@ -58259,8 +58259,8 @@
       {
         "sn": 14,
         "title": "Protecting a Crime Scene",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Dec 20, 2026",
         "isMandatory": true
       },
       {
@@ -75272,10 +75272,10 @@
     "name": "AHMED HASSAN YAHYA ALKHALDI",
     "position": "SECURITY GUARD",
     "project": "KSP CP6-Common Indirect Costs",
-    "completedCount": 10,
-    "missingCount": 3,
+    "completedCount": 11,
+    "missingCount": 2,
     "totalMandatory": 12,
-    "complianceRate": 75,
+    "complianceRate": 83,
     "courses": [
       {
         "sn": 1,
@@ -75322,8 +75322,8 @@
       {
         "sn": 7,
         "title": "Alarm Systems",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Dec 22, 2026",
         "isMandatory": true
       },
       {
@@ -99328,10 +99328,10 @@
     "name": "ABDULKAREEM IBRAHIM ABDULMOHSEN ALHAMED",
     "position": "SECURITY TEAM LEADER",
     "project": "Qurain Culture Dist-Secondment",
-    "completedCount": 4,
-    "missingCount": 11,
+    "completedCount": 7,
+    "missingCount": 8,
     "totalMandatory": 14,
-    "complianceRate": 21,
+    "complianceRate": 43,
     "courses": [
       {
         "sn": 1,
@@ -99378,8 +99378,8 @@
       {
         "sn": 7,
         "title": "Alarm Systems",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Dec 22, 2026",
         "isMandatory": true
       },
       {
@@ -99406,8 +99406,8 @@
       {
         "sn": 11,
         "title": "Search or Inspection",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Dec 21, 2026",
         "isMandatory": true
       },
       {
@@ -99427,8 +99427,8 @@
       {
         "sn": 14,
         "title": "Protecting a Crime Scene",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Dec 20, 2026",
         "isMandatory": true
       },
       {
