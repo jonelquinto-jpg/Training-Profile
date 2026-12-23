@@ -4096,10 +4096,10 @@
     "name": "ABDULHAKIM AMER HAJI ALTHAWADI",
     "position": "SHIFT SECURITY SUPERVISOR",
     "project": "Main Camp - Dhahran",
-    "completedCount": 15,
-    "missingCount": 1,
+    "completedCount": 16,
+    "missingCount": 0,
     "totalMandatory": 15,
-    "complianceRate": 93,
+    "complianceRate": 100,
     "courses": [
       {
         "sn": 1,
@@ -4195,8 +4195,8 @@
       {
         "sn": 14,
         "title": "Protecting a Crime Scene",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Dec 20, 2026",
         "isMandatory": true
       },
       {
@@ -12111,7 +12111,7 @@
         "sn": 11,
         "title": "Search or Inspection",
         "status": "Completed",
-        "date": "Dec 08, 2026",
+        "date": "Dec 21, 2026",
         "isMandatory": true
       },
       {
@@ -12156,10 +12156,10 @@
     "name": "MOQBEL SULTAN SAAD ALBESHI",
     "position": "SITE SECURITY SUPERVISOR",
     "project": "Camp 2 - Jubail",
-    "completedCount": 15,
-    "missingCount": 1,
+    "completedCount": 16,
+    "missingCount": 0,
     "totalMandatory": 16,
-    "complianceRate": 94,
+    "complianceRate": 100,
     "courses": [
       {
         "sn": 1,
@@ -12255,8 +12255,8 @@
       {
         "sn": 14,
         "title": "Protecting a Crime Scene",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Dec 20, 2026",
         "isMandatory": true
       },
       {
@@ -41916,10 +41916,10 @@
     "name": "NASSER MOHAMMED NASSER ALQAHTANI",
     "position": "SECURITY GUARD",
     "project": "Camp 2 - Jubail",
-    "completedCount": 8,
-    "missingCount": 6,
+    "completedCount": 9,
+    "missingCount": 5,
     "totalMandatory": 12,
-    "complianceRate": 50,
+    "complianceRate": 58,
     "courses": [
       {
         "sn": 1,
@@ -42015,8 +42015,8 @@
       {
         "sn": 14,
         "title": "Protecting a Crime Scene",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Dec 20, 2026",
         "isMandatory": true
       },
       {
@@ -45884,10 +45884,10 @@
     "name": "MOHAMMED KHALIL IBRAHIM ALAWWAS",
     "position": "SECURITY GUARD",
     "project": "OMPP2- SA2",
-    "completedCount": 10,
-    "missingCount": 4,
+    "completedCount": 11,
+    "missingCount": 3,
     "totalMandatory": 12,
-    "complianceRate": 67,
+    "complianceRate": 75,
     "courses": [
       {
         "sn": 1,
@@ -45934,8 +45934,8 @@
       {
         "sn": 7,
         "title": "Alarm Systems",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Dec 21, 2026",
         "isMandatory": true
       },
       {
@@ -69196,10 +69196,10 @@
     "name": "ALI AHMED MOHAMMED ALGHALLAB",
     "position": "SECURITY GUARD",
     "project": "UPGRADE TANK DEWATERING RASTNU",
-    "completedCount": 12,
-    "missingCount": 1,
+    "completedCount": 13,
+    "missingCount": 0,
     "totalMandatory": 12,
-    "complianceRate": 92,
+    "complianceRate": 100,
     "courses": [
       {
         "sn": 1,
@@ -69246,8 +69246,8 @@
       {
         "sn": 7,
         "title": "Alarm Systems",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Dec 22, 2026",
         "isMandatory": true
       },
       {
@@ -100320,10 +100320,10 @@
     "name": "HUSSAIN HABIB MAKI MUHESSIN",
     "position": "SECURITY GUARD",
     "project": "OMPP2- NA2 WUR",
-    "completedCount": 9,
-    "missingCount": 3,
+    "completedCount": 10,
+    "missingCount": 2,
     "totalMandatory": 12,
-    "complianceRate": 75,
+    "complianceRate": 83,
     "courses": [
       {
         "sn": 1,
@@ -100370,8 +100370,8 @@
       {
         "sn": 7,
         "title": "Alarm Systems",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Dec 22, 2026",
         "isMandatory": true
       },
       {
@@ -101312,10 +101312,10 @@
     "name": "KHALIFAH ALKHALIFAH",
     "position": "SECURITY GUARD",
     "project": "OMPP2- SA2",
-    "completedCount": 1,
-    "missingCount": 11,
+    "completedCount": 2,
+    "missingCount": 10,
     "totalMandatory": 12,
-    "complianceRate": 8,
+    "complianceRate": 17,
     "courses": [
       {
         "sn": 1,
@@ -101362,8 +101362,8 @@
       {
         "sn": 7,
         "title": "Alarm Systems",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Dec 21, 2026",
         "isMandatory": true
       },
       {
