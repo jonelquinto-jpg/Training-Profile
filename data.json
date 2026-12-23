@@ -1915,7 +1915,7 @@
         "sn": 7,
         "title": "Alarm Systems",
         "status": "Completed",
-        "date": "Oct 14, 2026",
+        "date": "Dec 22, 2026",
         "isMandatory": true
       },
       {
@@ -2608,10 +2608,10 @@
     "name": "KHALED SAHMEI MUTLAQ AL SUBAIE",
     "position": "SHIFT SECURITY SUPERVISOR",
     "project": "Nesma Riyadh Central Camp1",
-    "completedCount": 12,
-    "missingCount": 4,
+    "completedCount": 13,
+    "missingCount": 3,
     "totalMandatory": 15,
-    "complianceRate": 73,
+    "complianceRate": 80,
     "courses": [
       {
         "sn": 1,
@@ -2658,8 +2658,8 @@
       {
         "sn": 7,
         "title": "Alarm Systems",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Dec 22, 2026",
         "isMandatory": true
       },
       {
@@ -12331,7 +12331,7 @@
         "sn": 7,
         "title": "Alarm Systems",
         "status": "Completed",
-        "date": "Oct 14, 2026",
+        "date": "Dec 22, 2026",
         "isMandatory": true
       },
       {
@@ -13819,7 +13819,7 @@
         "sn": 7,
         "title": "Alarm Systems",
         "status": "Completed",
-        "date": "Aug 24, 2026",
+        "date": "Dec 22, 2026",
         "isMandatory": true
       },
       {
@@ -45563,7 +45563,7 @@
         "sn": 7,
         "title": "Alarm Systems",
         "status": "Completed",
-        "date": "Dec 02, 2026",
+        "date": "Dec 22, 2026",
         "isMandatory": true
       },
       {
@@ -51887,7 +51887,7 @@
         "sn": 7,
         "title": "Alarm Systems",
         "status": "Completed",
-        "date": "Dec 02, 2026",
+        "date": "Dec 22, 2026",
         "isMandatory": true
       },
       {
@@ -84499,7 +84499,7 @@
         "sn": 7,
         "title": "Alarm Systems",
         "status": "Completed",
-        "date": "Dec 02, 2026",
+        "date": "Dec 22, 2026",
         "isMandatory": true
       },
       {
@@ -87475,7 +87475,7 @@
         "sn": 7,
         "title": "Alarm Systems",
         "status": "Completed",
-        "date": "Dec 02, 2026",
+        "date": "Dec 22, 2026",
         "isMandatory": true
       },
       {
@@ -90896,10 +90896,10 @@
     "name": "MOHAMMED JAMAN ABDULLAH ALDAWSARI",
     "position": "SHIFT SECURITY SUPERVISOR",
     "project": "Nesma Riyadh Central Camp1",
-    "completedCount": 12,
-    "missingCount": 4,
+    "completedCount": 13,
+    "missingCount": 3,
     "totalMandatory": 15,
-    "complianceRate": 73,
+    "complianceRate": 80,
     "courses": [
       {
         "sn": 1,
@@ -90946,8 +90946,8 @@
       {
         "sn": 7,
         "title": "Alarm Systems",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Dec 22, 2026",
         "isMandatory": true
       },
       {
@@ -92435,7 +92435,7 @@
         "sn": 7,
         "title": "Alarm Systems",
         "status": "Completed",
-        "date": "Dec 02, 2026",
+        "date": "Dec 22, 2026",
         "isMandatory": true
       },
       {
@@ -93872,10 +93872,10 @@
     "name": "AYED DHAIDAN GHALAB ALOTAIBI",
     "position": "SHIFT SECURITY SUPERVISOR",
     "project": "Qurain Culture Dist-Secondment",
-    "completedCount": 9,
-    "missingCount": 6,
+    "completedCount": 10,
+    "missingCount": 5,
     "totalMandatory": 15,
-    "complianceRate": 60,
+    "complianceRate": 67,
     "courses": [
       {
         "sn": 1,
@@ -93922,8 +93922,8 @@
       {
         "sn": 7,
         "title": "Alarm Systems",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Dec 22, 2026",
         "isMandatory": true
       },
       {
@@ -96775,7 +96775,7 @@
         "sn": 7,
         "title": "Alarm Systems",
         "status": "Completed",
-        "date": "Dec 02, 2026",
+        "date": "Dec 22, 2026",
         "isMandatory": true
       },
       {
