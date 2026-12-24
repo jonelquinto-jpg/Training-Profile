@@ -2453,7 +2453,7 @@
         "sn": 13,
         "title": "Traffic Control",
         "status": "Completed",
-        "date": "Nov 03, 2026",
+        "date": "Dec 23, 2026",
         "isMandatory": true
       },
       {
@@ -7196,10 +7196,10 @@
     "name": "HATEM AHMED ALLOGMANI",
     "position": "SHIFT SECURITY SUPERVISOR",
     "project": "CENTRAL ARABIA DEVELOPMENT-NUA",
-    "completedCount": 7,
-    "missingCount": 8,
+    "completedCount": 8,
+    "missingCount": 7,
     "totalMandatory": 15,
-    "complianceRate": 47,
+    "complianceRate": 53,
     "courses": [
       {
         "sn": 1,
@@ -7288,8 +7288,8 @@
       {
         "sn": 13,
         "title": "Traffic Control",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Dec 23, 2026",
         "isMandatory": true
       },
       {
@@ -12373,7 +12373,7 @@
         "sn": 13,
         "title": "Traffic Control",
         "status": "Completed",
-        "date": "Oct 28, 2026",
+        "date": "Dec 23, 2026",
         "isMandatory": true
       },
       {
@@ -14884,10 +14884,10 @@
     "name": "HASHIM ABDULLAH HASHIM ALMAKKI",
     "position": "SITE SECURITY SUPERVISOR",
     "project": "CENTRAL ARABIA DEVELOPMENT-NUA",
-    "completedCount": 7,
-    "missingCount": 9,
+    "completedCount": 8,
+    "missingCount": 8,
     "totalMandatory": 16,
-    "complianceRate": 44,
+    "complianceRate": 50,
     "courses": [
       {
         "sn": 1,
@@ -14976,8 +14976,8 @@
       {
         "sn": 13,
         "title": "Traffic Control",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Dec 23, 2026",
         "isMandatory": true
       },
       {
@@ -21580,10 +21580,10 @@
     "name": "ABDULKAREEM QAED JAHZ ALSAMIRI",
     "position": "SHIFT SECURITY SUPERVISOR",
     "project": "CENTRAL ARABIA DEVELOPMENT-NUA",
-    "completedCount": 7,
-    "missingCount": 8,
+    "completedCount": 8,
+    "missingCount": 7,
     "totalMandatory": 15,
-    "complianceRate": 47,
+    "complianceRate": 53,
     "courses": [
       {
         "sn": 1,
@@ -21672,8 +21672,8 @@
       {
         "sn": 13,
         "title": "Traffic Control",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Dec 23, 2026",
         "isMandatory": true
       },
       {
@@ -29485,7 +29485,7 @@
         "sn": 13,
         "title": "Traffic Control",
         "status": "Completed",
-        "date": "Sep 08, 2026",
+        "date": "Dec 23, 2026",
         "isMandatory": true
       },
       {
@@ -34600,10 +34600,10 @@
     "name": "SALAH HANI MUSLIM ALMOUSA",
     "position": "SHIFT SECURITY SUPERVISOR",
     "project": "CENTRAL ARABIA DEVELOPMENT-NUA",
-    "completedCount": 6,
-    "missingCount": 9,
+    "completedCount": 7,
+    "missingCount": 8,
     "totalMandatory": 15,
-    "complianceRate": 40,
+    "complianceRate": 47,
     "courses": [
       {
         "sn": 1,
@@ -34692,8 +34692,8 @@
       {
         "sn": 13,
         "title": "Traffic Control",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Dec 23, 2026",
         "isMandatory": true
       },
       {
@@ -37204,10 +37204,10 @@
     "name": "KHALID ALHUMAYDI AAED ALENZI",
     "position": "SECURITY GUARD",
     "project": "KSP CP6-Common Indirect Costs",
-    "completedCount": 10,
-    "missingCount": 3,
+    "completedCount": 11,
+    "missingCount": 2,
     "totalMandatory": 12,
-    "complianceRate": 75,
+    "complianceRate": 83,
     "courses": [
       {
         "sn": 1,
@@ -37296,8 +37296,8 @@
       {
         "sn": 13,
         "title": "Traffic Control",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Dec 23, 2026",
         "isMandatory": true
       },
       {
@@ -45605,7 +45605,7 @@
         "sn": 13,
         "title": "Traffic Control",
         "status": "Completed",
-        "date": "Nov 03, 2026",
+        "date": "Dec 23, 2026",
         "isMandatory": true
       },
       {
@@ -49356,10 +49356,10 @@
     "name": "RAAD AHMED ALI ALATAWI",
     "position": "SECURITY GUARD",
     "project": "SINDAHLAVILLAGE WO22-ASSETS1&2",
-    "completedCount": 10,
-    "missingCount": 2,
+    "completedCount": 11,
+    "missingCount": 1,
     "totalMandatory": 12,
-    "complianceRate": 83,
+    "complianceRate": 92,
     "courses": [
       {
         "sn": 1,
@@ -49406,8 +49406,8 @@
       {
         "sn": 7,
         "title": "Alarm Systems",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Dec 22, 2026",
         "isMandatory": true
       },
       {
@@ -51929,7 +51929,7 @@
         "sn": 13,
         "title": "Traffic Control",
         "status": "Completed",
-        "date": "Sep 08, 2026",
+        "date": "Dec 23, 2026",
         "isMandatory": true
       },
       {
@@ -69568,10 +69568,10 @@
     "name": "MESHAL IBRAHEM SLAMA ALHAWATI",
     "position": "SECURITY GUARD",
     "project": "SINDAHLAVILLAGE WO22-ASSETS1&2",
-    "completedCount": 11,
-    "missingCount": 1,
+    "completedCount": 12,
+    "missingCount": 0,
     "totalMandatory": 12,
-    "complianceRate": 92,
+    "complianceRate": 100,
     "courses": [
       {
         "sn": 1,
@@ -69618,8 +69618,8 @@
       {
         "sn": 7,
         "title": "Alarm Systems",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Dec 22, 2026",
         "isMandatory": true
       },
       {
@@ -71645,7 +71645,7 @@
         "sn": 13,
         "title": "Traffic Control",
         "status": "Completed",
-        "date": "Sep 08, 2026",
+        "date": "Dec 23, 2026",
         "isMandatory": true
       },
       {
@@ -73753,7 +73753,7 @@
         "sn": 13,
         "title": "Traffic Control",
         "status": "Completed",
-        "date": "Nov 03, 2026",
+        "date": "Dec 23, 2026",
         "isMandatory": true
       },
       {
@@ -78217,7 +78217,7 @@
         "sn": 13,
         "title": "Traffic Control",
         "status": "Completed",
-        "date": "Sep 08, 2026",
+        "date": "Dec 23, 2026",
         "isMandatory": true
       },
       {
@@ -87641,7 +87641,7 @@
         "sn": 13,
         "title": "Traffic Control",
         "status": "Completed",
-        "date": "Nov 03, 2026",
+        "date": "Dec 23, 2026",
         "isMandatory": true
       },
       {
@@ -92508,10 +92508,10 @@
     "name": "SALMAN ATEEQ EID ALRASHIDI",
     "position": "SECURITY GUARD",
     "project": "KSP CP6-Common Indirect Costs",
-    "completedCount": 11,
-    "missingCount": 2,
+    "completedCount": 12,
+    "missingCount": 1,
     "totalMandatory": 12,
-    "complianceRate": 83,
+    "complianceRate": 92,
     "courses": [
       {
         "sn": 1,
@@ -92600,8 +92600,8 @@
       {
         "sn": 13,
         "title": "Traffic Control",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Dec 23, 2026",
         "isMandatory": true
       },
       {
@@ -93624,10 +93624,10 @@
     "name": "MESHAL ABDULLAH MOHAMMED BIN HELAL",
     "position": "SECURITY GUARD",
     "project": "KSP CP6-Common Indirect Costs",
-    "completedCount": 7,
-    "missingCount": 5,
+    "completedCount": 8,
+    "missingCount": 4,
     "totalMandatory": 12,
-    "complianceRate": 58,
+    "complianceRate": 67,
     "courses": [
       {
         "sn": 1,
@@ -93716,8 +93716,8 @@
       {
         "sn": 13,
         "title": "Traffic Control",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Dec 23, 2026",
         "isMandatory": true
       },
       {
