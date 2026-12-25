@@ -8436,10 +8436,10 @@
     "name": "HUSSAIN MOSSED SAAD ALMOWALED",
     "position": "SECURITY GUARD",
     "project": "MGS3 Package 10/14 Secondment",
-    "completedCount": 11,
-    "missingCount": 3,
+    "completedCount": 12,
+    "missingCount": 2,
     "totalMandatory": 12,
-    "complianceRate": 75,
+    "complianceRate": 83,
     "courses": [
       {
         "sn": 1,
@@ -8528,8 +8528,8 @@
       {
         "sn": 13,
         "title": "Traffic Control",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Dec 23, 2026",
         "isMandatory": true
       },
       {
@@ -17488,10 +17488,10 @@
     "name": "BANDER UBAID MASOUD ALMUQATI",
     "position": "SECURITY GUARD",
     "project": "MGS3 Package 10/14 Secondment",
-    "completedCount": 10,
-    "missingCount": 3,
+    "completedCount": 11,
+    "missingCount": 2,
     "totalMandatory": 12,
-    "complianceRate": 75,
+    "complianceRate": 83,
     "courses": [
       {
         "sn": 1,
@@ -17580,8 +17580,8 @@
       {
         "sn": 13,
         "title": "Traffic Control",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Dec 23, 2026",
         "isMandatory": true
       },
       {
@@ -22696,10 +22696,10 @@
     "name": "IBRAHIM AYEED AYED ALOMAYRI",
     "position": "SECURITY GUARD",
     "project": "MGS3 Package 10/14 Secondment",
-    "completedCount": 11,
-    "missingCount": 2,
+    "completedCount": 13,
+    "missingCount": 0,
     "totalMandatory": 12,
-    "complianceRate": 83,
+    "complianceRate": 100,
     "courses": [
       {
         "sn": 1,
@@ -22746,8 +22746,8 @@
       {
         "sn": 7,
         "title": "Alarm Systems",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Dec 22, 2026",
         "isMandatory": true
       },
       {
@@ -22788,8 +22788,8 @@
       {
         "sn": 13,
         "title": "Traffic Control",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Dec 23, 2026",
         "isMandatory": true
       },
       {
@@ -48240,10 +48240,10 @@
     "name": "SULTAN KHALIFAH SCALIA ALFAIDI",
     "position": "SECURITY GUARD",
     "project": "AL ULA CAMP",
-    "completedCount": 13,
-    "missingCount": 1,
+    "completedCount": 14,
+    "missingCount": 0,
     "totalMandatory": 12,
-    "complianceRate": 92,
+    "complianceRate": 100,
     "courses": [
       {
         "sn": 1,
@@ -48332,8 +48332,8 @@
       {
         "sn": 13,
         "title": "Traffic Control",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Dec 23, 2026",
         "isMandatory": true
       },
       {
@@ -72916,10 +72916,10 @@
     "name": "KHALIL IBRAHIM MAHMOUD ALKHAIBARI",
     "position": "SECURITY GUARD",
     "project": "MGS3 Package 10/14 Secondment",
-    "completedCount": 12,
-    "missingCount": 2,
+    "completedCount": 13,
+    "missingCount": 1,
     "totalMandatory": 12,
-    "complianceRate": 83,
+    "complianceRate": 92,
     "courses": [
       {
         "sn": 1,
@@ -73008,8 +73008,8 @@
       {
         "sn": 13,
         "title": "Traffic Control",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Dec 23, 2026",
         "isMandatory": true
       },
       {
@@ -87920,10 +87920,10 @@
     "name": "YOUSEF MUTIQ SALIMAN ALAMRANI",
     "position": "SECURITY GUARD",
     "project": "MGS3 Package 10/14 Secondment",
-    "completedCount": 4,
-    "missingCount": 9,
+    "completedCount": 5,
+    "missingCount": 8,
     "totalMandatory": 12,
-    "complianceRate": 25,
+    "complianceRate": 33,
     "courses": [
       {
         "sn": 1,
@@ -88012,8 +88012,8 @@
       {
         "sn": 13,
         "title": "Traffic Control",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Dec 23, 2026",
         "isMandatory": true
       },
       {
@@ -100320,10 +100320,10 @@
     "name": "MOHAMMED ALI MOHAMMED ALAMRI",
     "position": "SITE SECURITY SUPERVISOR",
     "project": "MGS3 Package 10/14 Secondment",
-    "completedCount": 7,
-    "missingCount": 9,
+    "completedCount": 8,
+    "missingCount": 8,
     "totalMandatory": 16,
-    "complianceRate": 44,
+    "complianceRate": 50,
     "courses": [
       {
         "sn": 1,
@@ -100370,8 +100370,8 @@
       {
         "sn": 7,
         "title": "Alarm Systems",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Dec 22, 2026",
         "isMandatory": true
       },
       {
