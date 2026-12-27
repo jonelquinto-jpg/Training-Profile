@@ -71800,10 +71800,10 @@
     "name": "ABDULMAJEED SAEED ALI ALSHEHRI",
     "position": "SECURITY GUARD",
     "project": "PMBS-P3 East Stand Superstruct",
-    "completedCount": 12,
-    "missingCount": 1,
+    "completedCount": 13,
+    "missingCount": 0,
     "totalMandatory": 12,
-    "complianceRate": 92,
+    "complianceRate": 100,
     "courses": [
       {
         "sn": 1,
@@ -71892,8 +71892,8 @@
       {
         "sn": 13,
         "title": "Traffic Control",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Dec 23, 2026",
         "isMandatory": true
       },
       {
