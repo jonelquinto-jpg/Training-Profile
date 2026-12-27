@@ -7568,10 +7568,10 @@
     "name": "SALAH OTHMAN ABDALAH ZEINY",
     "position": "SECURITY GUARD",
     "project": "MGS3 Package 10/14 Secondment",
-    "completedCount": 12,
-    "missingCount": 2,
+    "completedCount": 13,
+    "missingCount": 1,
     "totalMandatory": 12,
-    "complianceRate": 83,
+    "complianceRate": 92,
     "courses": [
       {
         "sn": 1,
@@ -7660,8 +7660,8 @@
       {
         "sn": 13,
         "title": "Traffic Control",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Dec 23, 2026",
         "isMandatory": true
       },
       {
@@ -10513,7 +10513,7 @@
         "sn": 13,
         "title": "Traffic Control",
         "status": "Completed",
-        "date": "Nov 02, 2026",
+        "date": "Dec 23, 2026",
         "isMandatory": true
       },
       {
@@ -20309,7 +20309,7 @@
         "sn": 13,
         "title": "Traffic Control",
         "status": "Completed",
-        "date": "Feb 04, 2026",
+        "date": "Dec 23, 2026",
         "isMandatory": true
       },
       {
@@ -31221,7 +31221,7 @@
         "sn": 13,
         "title": "Traffic Control",
         "status": "Completed",
-        "date": "Nov 02, 2026",
+        "date": "Dec 23, 2026",
         "isMandatory": true
       },
       {
@@ -49232,10 +49232,10 @@
     "name": "WALEED ALI MUTLAG ALATAWI",
     "position": "SECURITY GUARD",
     "project": "MGS3 Package 10/14 Secondment",
-    "completedCount": 5,
-    "missingCount": 8,
+    "completedCount": 6,
+    "missingCount": 7,
     "totalMandatory": 12,
-    "complianceRate": 33,
+    "complianceRate": 42,
     "courses": [
       {
         "sn": 1,
@@ -49324,8 +49324,8 @@
       {
         "sn": 13,
         "title": "Traffic Control",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Dec 23, 2026",
         "isMandatory": true
       },
       {
@@ -74249,7 +74249,7 @@
         "sn": 13,
         "title": "Traffic Control",
         "status": "Completed",
-        "date": "Dec 09, 2026",
+        "date": "Dec 23, 2026",
         "isMandatory": true
       },
       {
@@ -83797,7 +83797,7 @@
         "sn": 13,
         "title": "Traffic Control",
         "status": "Completed",
-        "date": "Dec 09, 2026",
+        "date": "Dec 23, 2026",
         "isMandatory": true
       },
       {
@@ -87145,7 +87145,7 @@
         "sn": 13,
         "title": "Traffic Control",
         "status": "Completed",
-        "date": "Nov 02, 2026",
+        "date": "Dec 23, 2026",
         "isMandatory": true
       },
       {
@@ -96228,10 +96228,10 @@
     "name": "MESHARI MOHAMMED KHLEWI ALSUWAT",
     "position": "SECURITY GUARD",
     "project": "MGS3 Package 10/14 Secondment",
-    "completedCount": 12,
-    "missingCount": 2,
+    "completedCount": 13,
+    "missingCount": 1,
     "totalMandatory": 12,
-    "complianceRate": 83,
+    "complianceRate": 92,
     "courses": [
       {
         "sn": 1,
@@ -96320,8 +96320,8 @@
       {
         "sn": 13,
         "title": "Traffic Control",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Dec 23, 2026",
         "isMandatory": true
       },
       {
@@ -100413,7 +100413,7 @@
         "sn": 13,
         "title": "Traffic Control",
         "status": "Completed",
-        "date": "Dec 09, 2026",
+        "date": "Dec 23, 2026",
         "isMandatory": true
       },
       {
