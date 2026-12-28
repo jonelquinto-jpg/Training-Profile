@@ -12207,7 +12207,7 @@
         "sn": 7,
         "title": "Alarm Systems",
         "status": "Completed",
-        "date": "Dec 02, 2026",
+        "date": "Dec 22, 2026",
         "isMandatory": true
       },
       {
@@ -12249,7 +12249,7 @@
         "sn": 13,
         "title": "Traffic Control",
         "status": "Completed",
-        "date": "Sep 29, 2026",
+        "date": "Dec 23, 2026",
         "isMandatory": true
       },
       {
@@ -16124,10 +16124,10 @@
     "name": "MAITHAM YOUSEF ABDULLAH ALHAMDI",
     "position": "SHIFT SECURITY SUPERVISOR",
     "project": "OMPP2- SA1",
-    "completedCount": 13,
-    "missingCount": 2,
+    "completedCount": 14,
+    "missingCount": 1,
     "totalMandatory": 15,
-    "complianceRate": 87,
+    "complianceRate": 93,
     "courses": [
       {
         "sn": 1,
@@ -16202,8 +16202,8 @@
       {
         "sn": 11,
         "title": "Search or Inspection",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Dec 21, 2026",
         "isMandatory": true
       },
       {
@@ -17415,7 +17415,7 @@
         "sn": 7,
         "title": "Alarm Systems",
         "status": "Completed",
-        "date": "Jan 04, 2026",
+        "date": "Dec 22, 2026",
         "isMandatory": true
       },
       {
@@ -17612,10 +17612,10 @@
     "name": "MOHAMMED TALEB AHMED ALSAMAIL",
     "position": "SECURITY TEAM LEADER",
     "project": "OMPP2- SA1",
-    "completedCount": 13,
-    "missingCount": 3,
+    "completedCount": 14,
+    "missingCount": 2,
     "totalMandatory": 14,
-    "complianceRate": 79,
+    "complianceRate": 86,
     "courses": [
       {
         "sn": 1,
@@ -17704,8 +17704,8 @@
       {
         "sn": 13,
         "title": "Traffic Control",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Dec 23, 2026",
         "isMandatory": true
       },
       {
@@ -18108,10 +18108,10 @@
     "name": "MOHAMMED HUSSAIN MOHAMMED ALKHAMIS",
     "position": "SECURITY GUARD",
     "project": "OMPP2- SA4",
-    "completedCount": 11,
-    "missingCount": 1,
+    "completedCount": 12,
+    "missingCount": 0,
     "totalMandatory": 12,
-    "complianceRate": 92,
+    "complianceRate": 100,
     "courses": [
       {
         "sn": 1,
@@ -18158,8 +18158,8 @@
       {
         "sn": 7,
         "title": "Alarm Systems",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Dec 22, 2026",
         "isMandatory": true
       },
       {
@@ -18356,10 +18356,10 @@
     "name": "TAWFIQ MOHAMMED ABDULLAH ALBELADI",
     "position": "SHIFT SECURITY SUPERVISOR",
     "project": "OMPP2- SA1",
-    "completedCount": 15,
-    "missingCount": 1,
+    "completedCount": 16,
+    "missingCount": 0,
     "totalMandatory": 15,
-    "complianceRate": 93,
+    "complianceRate": 100,
     "courses": [
       {
         "sn": 1,
@@ -18434,8 +18434,8 @@
       {
         "sn": 11,
         "title": "Search or Inspection",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Dec 21, 2026",
         "isMandatory": true
       },
       {
@@ -19100,10 +19100,10 @@
     "name": "MOHAMMED ALI HUSSAIN ALSALEM",
     "position": "SHIFT SECURITY SUPERVISOR",
     "project": "OMPP2- SA1",
-    "completedCount": 13,
-    "missingCount": 2,
+    "completedCount": 14,
+    "missingCount": 1,
     "totalMandatory": 15,
-    "complianceRate": 87,
+    "complianceRate": 93,
     "courses": [
       {
         "sn": 1,
@@ -19150,8 +19150,8 @@
       {
         "sn": 7,
         "title": "Alarm Systems",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Dec 22, 2026",
         "isMandatory": true
       },
       {
@@ -19348,10 +19348,10 @@
     "name": "YASSER AHMED KHALIFA ALREWISHED",
     "position": "SECURITY GUARD",
     "project": "OMPP2- SA4",
-    "completedCount": 11,
-    "missingCount": 1,
+    "completedCount": 12,
+    "missingCount": 0,
     "totalMandatory": 12,
-    "complianceRate": 92,
+    "complianceRate": 100,
     "courses": [
       {
         "sn": 1,
@@ -19398,8 +19398,8 @@
       {
         "sn": 7,
         "title": "Alarm Systems",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Dec 22, 2026",
         "isMandatory": true
       },
       {
@@ -20836,10 +20836,10 @@
     "name": "AHMED MOHAMMED ALI ABO KHODER",
     "position": "SHIFT SECURITY SUPERVISOR",
     "project": "OMPP2- SA4",
-    "completedCount": 14,
-    "missingCount": 2,
+    "completedCount": 15,
+    "missingCount": 1,
     "totalMandatory": 15,
-    "complianceRate": 87,
+    "complianceRate": 93,
     "courses": [
       {
         "sn": 1,
@@ -20886,8 +20886,8 @@
       {
         "sn": 7,
         "title": "Alarm Systems",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Dec 22, 2026",
         "isMandatory": true
       },
       {
@@ -24184,10 +24184,10 @@
     "name": "HUSSAIN MARZOUQ ALDELAIM",
     "position": "SECURITY GUARD",
     "project": "OMPP2- SA4",
-    "completedCount": 11,
-    "missingCount": 1,
+    "completedCount": 12,
+    "missingCount": 0,
     "totalMandatory": 12,
-    "complianceRate": 92,
+    "complianceRate": 100,
     "courses": [
       {
         "sn": 1,
@@ -24234,8 +24234,8 @@
       {
         "sn": 7,
         "title": "Alarm Systems",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Dec 22, 2026",
         "isMandatory": true
       },
       {
@@ -25300,10 +25300,10 @@
     "name": "SALEM DAKEELE AL MARRI",
     "position": "SECURITY GUARD",
     "project": "OMPP2- SA4",
-    "completedCount": 10,
-    "missingCount": 2,
+    "completedCount": 11,
+    "missingCount": 1,
     "totalMandatory": 12,
-    "complianceRate": 83,
+    "complianceRate": 92,
     "courses": [
       {
         "sn": 1,
@@ -25350,8 +25350,8 @@
       {
         "sn": 7,
         "title": "Alarm Systems",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Dec 22, 2026",
         "isMandatory": true
       },
       {
@@ -26664,10 +26664,10 @@
     "name": "TAHER JAFAR AHMED ALSAMAIL",
     "position": "SHIFT SECURITY SUPERVISOR",
     "project": "OMPP2- SA1",
-    "completedCount": 13,
-    "missingCount": 2,
+    "completedCount": 14,
+    "missingCount": 1,
     "totalMandatory": 15,
-    "complianceRate": 87,
+    "complianceRate": 93,
     "courses": [
       {
         "sn": 1,
@@ -26714,8 +26714,8 @@
       {
         "sn": 7,
         "title": "Alarm Systems",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Dec 22, 2026",
         "isMandatory": true
       },
       {
@@ -27532,10 +27532,10 @@
     "name": "ABDULLAH ALI ABDULLAH ALRAMADHAN",
     "position": "SHIFT SECURITY SUPERVISOR",
     "project": "OMPP2- SA4",
-    "completedCount": 13,
-    "missingCount": 2,
+    "completedCount": 14,
+    "missingCount": 1,
     "totalMandatory": 15,
-    "complianceRate": 87,
+    "complianceRate": 93,
     "courses": [
       {
         "sn": 1,
@@ -27582,8 +27582,8 @@
       {
         "sn": 7,
         "title": "Alarm Systems",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Dec 22, 2026",
         "isMandatory": true
       },
       {
@@ -28444,7 +28444,7 @@
         "sn": 6,
         "title": "Patrolling / Security Supervision",
         "status": "Completed",
-        "date": "May 05, 2026",
+        "date": "Dec 20, 2026",
         "isMandatory": true
       },
       {
@@ -29268,10 +29268,10 @@
     "name": "OBAID MOHASEN NASSER ALMARRI",
     "position": "SECURITY GUARD",
     "project": "OMPP2- SA4",
-    "completedCount": 11,
-    "missingCount": 1,
+    "completedCount": 12,
+    "missingCount": 0,
     "totalMandatory": 12,
-    "complianceRate": 92,
+    "complianceRate": 100,
     "courses": [
       {
         "sn": 1,
@@ -29318,8 +29318,8 @@
       {
         "sn": 7,
         "title": "Alarm Systems",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Dec 22, 2026",
         "isMandatory": true
       },
       {
@@ -29764,10 +29764,10 @@
     "name": "BASSEM ABDELMONEIM HABIB ALSAEED",
     "position": "SECURITY GUARD",
     "project": "OMPP2- SA4",
-    "completedCount": 11,
-    "missingCount": 1,
+    "completedCount": 12,
+    "missingCount": 0,
     "totalMandatory": 12,
-    "complianceRate": 92,
+    "complianceRate": 100,
     "courses": [
       {
         "sn": 1,
@@ -29814,8 +29814,8 @@
       {
         "sn": 7,
         "title": "Alarm Systems",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Dec 22, 2026",
         "isMandatory": true
       },
       {
@@ -30508,10 +30508,10 @@
     "name": "DAWOOD SALMAN SALEM ALBAKHAIT",
     "position": "SHIFT SECURITY SUPERVISOR",
     "project": "OMPP2- SA4",
-    "completedCount": 14,
-    "missingCount": 2,
+    "completedCount": 15,
+    "missingCount": 1,
     "totalMandatory": 15,
-    "complianceRate": 87,
+    "complianceRate": 93,
     "courses": [
       {
         "sn": 1,
@@ -30558,8 +30558,8 @@
       {
         "sn": 7,
         "title": "Alarm Systems",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Dec 22, 2026",
         "isMandatory": true
       },
       {
@@ -33236,10 +33236,10 @@
     "name": "ADEL ABBAS ALI ALRASHID",
     "position": "SECURITY GUARD",
     "project": "OMPP2- SA1",
-    "completedCount": 10,
-    "missingCount": 2,
+    "completedCount": 11,
+    "missingCount": 1,
     "totalMandatory": 12,
-    "complianceRate": 83,
+    "complianceRate": 92,
     "courses": [
       {
         "sn": 1,
@@ -33314,8 +33314,8 @@
       {
         "sn": 11,
         "title": "Search or Inspection",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Dec 21, 2026",
         "isMandatory": true
       },
       {
@@ -39064,10 +39064,10 @@
     "name": "SADIQ HUSSAIN ALI ALSALEH",
     "position": "SECURITY GUARD",
     "project": "OMPP2- SA4",
-    "completedCount": 12,
-    "missingCount": 1,
+    "completedCount": 13,
+    "missingCount": 0,
     "totalMandatory": 12,
-    "complianceRate": 92,
+    "complianceRate": 100,
     "courses": [
       {
         "sn": 1,
@@ -39114,8 +39114,8 @@
       {
         "sn": 7,
         "title": "Alarm Systems",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Dec 22, 2026",
         "isMandatory": true
       },
       {
@@ -40304,10 +40304,10 @@
     "name": "BADER SAHAL AHMED ALSUWAILEM",
     "position": "SECURITY GUARD",
     "project": "OMPP2- SA4",
-    "completedCount": 11,
-    "missingCount": 1,
+    "completedCount": 12,
+    "missingCount": 0,
     "totalMandatory": 12,
-    "complianceRate": 92,
+    "complianceRate": 100,
     "courses": [
       {
         "sn": 1,
@@ -40354,8 +40354,8 @@
       {
         "sn": 7,
         "title": "Alarm Systems",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Dec 22, 2026",
         "isMandatory": true
       },
       {
@@ -41916,10 +41916,10 @@
     "name": "NASSER MOHAMMED NASSER ALQAHTANI",
     "position": "SECURITY GUARD",
     "project": "Camp 2 - Jubail",
-    "completedCount": 9,
-    "missingCount": 5,
+    "completedCount": 10,
+    "missingCount": 4,
     "totalMandatory": 12,
-    "complianceRate": 58,
+    "complianceRate": 67,
     "courses": [
       {
         "sn": 1,
@@ -41967,7 +41967,7 @@
         "sn": 7,
         "title": "Alarm Systems",
         "status": "Completed",
-        "date": "Jan 05, 2026",
+        "date": "Dec 22, 2026",
         "isMandatory": true
       },
       {
@@ -42008,8 +42008,8 @@
       {
         "sn": 13,
         "title": "Traffic Control",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Dec 23, 2026",
         "isMandatory": true
       },
       {
@@ -44024,10 +44024,10 @@
     "name": "MURTADA ALI KHALIFAH ALMUSSA",
     "position": "SECURITY GUARD",
     "project": "OMPP2- SA4",
-    "completedCount": 10,
-    "missingCount": 2,
+    "completedCount": 11,
+    "missingCount": 1,
     "totalMandatory": 12,
-    "complianceRate": 83,
+    "complianceRate": 92,
     "courses": [
       {
         "sn": 1,
@@ -44074,8 +44074,8 @@
       {
         "sn": 7,
         "title": "Alarm Systems",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Dec 22, 2026",
         "isMandatory": true
       },
       {
@@ -46132,10 +46132,10 @@
     "name": "HASSAN RIDHA TAHER ALAWADH",
     "position": "SECURITY GUARD",
     "project": "OMPP2- SA4",
-    "completedCount": 11,
-    "missingCount": 1,
+    "completedCount": 12,
+    "missingCount": 0,
     "totalMandatory": 12,
-    "complianceRate": 92,
+    "complianceRate": 100,
     "courses": [
       {
         "sn": 1,
@@ -46182,8 +46182,8 @@
       {
         "sn": 7,
         "title": "Alarm Systems",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Dec 22, 2026",
         "isMandatory": true
       },
       {
@@ -65352,10 +65352,10 @@
     "name": "ABDULRAHMAN AYIDH ABDULRAHMAN BINATEEQ",
     "position": "SECURITY GUARD",
     "project": "OMPP2- SA1",
-    "completedCount": 4,
-    "missingCount": 9,
+    "completedCount": 6,
+    "missingCount": 7,
     "totalMandatory": 12,
-    "complianceRate": 25,
+    "complianceRate": 42,
     "courses": [
       {
         "sn": 1,
@@ -65430,8 +65430,8 @@
       {
         "sn": 11,
         "title": "Search or Inspection",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Dec 21, 2026",
         "isMandatory": true
       },
       {
@@ -65444,8 +65444,8 @@
       {
         "sn": 13,
         "title": "Traffic Control",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Dec 23, 2026",
         "isMandatory": true
       },
       {
@@ -88664,10 +88664,10 @@
     "name": "RAMI ABDULLAH AHMED HASSAN",
     "position": "SECURITY GUARD",
     "project": "Security",
-    "completedCount": 12,
-    "missingCount": 1,
+    "completedCount": 13,
+    "missingCount": 0,
     "totalMandatory": 12,
-    "complianceRate": 92,
+    "complianceRate": 100,
     "courses": [
       {
         "sn": 1,
@@ -88756,8 +88756,8 @@
       {
         "sn": 13,
         "title": "Traffic Control",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Dec 23, 2026",
         "isMandatory": true
       },
       {
@@ -94244,10 +94244,10 @@
     "name": "HAIDAR JAFAR MOHAMMED ALAHMED",
     "position": "SECURITY GUARD",
     "project": "OMPP2- SA1",
-    "completedCount": 12,
-    "missingCount": 1,
+    "completedCount": 13,
+    "missingCount": 0,
     "totalMandatory": 12,
-    "complianceRate": 92,
+    "complianceRate": 100,
     "courses": [
       {
         "sn": 1,
@@ -94294,8 +94294,8 @@
       {
         "sn": 7,
         "title": "Alarm Systems",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Dec 22, 2026",
         "isMandatory": true
       },
       {
@@ -97760,7 +97760,7 @@
         "sn": 6,
         "title": "Patrolling / Security Supervision",
         "status": "Completed",
-        "date": "Nov 16, 2026",
+        "date": "Dec 20, 2026",
         "isMandatory": true
       },
       {
@@ -99080,10 +99080,10 @@
     "name": "ADNAN HUSSAIN ABDULMOHSEN ALSULAYBIKH",
     "position": "SECURITY GUARD",
     "project": "OMPP2- SA1",
-    "completedCount": 13,
-    "missingCount": 1,
+    "completedCount": 14,
+    "missingCount": 0,
     "totalMandatory": 12,
-    "complianceRate": 92,
+    "complianceRate": 100,
     "courses": [
       {
         "sn": 1,
@@ -99172,8 +99172,8 @@
       {
         "sn": 13,
         "title": "Traffic Control",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Dec 23, 2026",
         "isMandatory": true
       },
       {
@@ -99204,10 +99204,10 @@
     "name": "HASSAN SAAD FAHAD ALSHUAYWIN",
     "position": "SECURITY GUARD",
     "project": "OMPP2- SA1",
-    "completedCount": 12,
-    "missingCount": 1,
+    "completedCount": 13,
+    "missingCount": 0,
     "totalMandatory": 12,
-    "complianceRate": 92,
+    "complianceRate": 100,
     "courses": [
       {
         "sn": 1,
@@ -99254,8 +99254,8 @@
       {
         "sn": 7,
         "title": "Alarm Systems",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Dec 22, 2026",
         "isMandatory": true
       },
       {
@@ -99328,10 +99328,10 @@
     "name": "ALI HUSSAIN ABDULLAH ALGUAIDAN",
     "position": "SECURITY GUARD",
     "project": "OMPP2- SA4",
-    "completedCount": 8,
-    "missingCount": 4,
+    "completedCount": 9,
+    "missingCount": 3,
     "totalMandatory": 12,
-    "complianceRate": 67,
+    "complianceRate": 75,
     "courses": [
       {
         "sn": 1,
@@ -99378,8 +99378,8 @@
       {
         "sn": 7,
         "title": "Alarm Systems",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Dec 22, 2026",
         "isMandatory": true
       },
       {
@@ -100072,10 +100072,10 @@
     "name": "Ali Alali",
     "position": "SECURITY GUARD",
     "project": "OMPP2- SA1",
-    "completedCount": 6,
-    "missingCount": 6,
+    "completedCount": 8,
+    "missingCount": 4,
     "totalMandatory": 12,
-    "complianceRate": 50,
+    "complianceRate": 67,
     "courses": [
       {
         "sn": 1,
@@ -100116,14 +100116,14 @@
         "sn": 6,
         "title": "Patrolling / Security Supervision",
         "status": "Completed",
-        "date": "Dec 14, 2026",
+        "date": "Dec 20, 2026",
         "isMandatory": true
       },
       {
         "sn": 7,
         "title": "Alarm Systems",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Dec 22, 2026",
         "isMandatory": true
       },
       {
@@ -100164,8 +100164,8 @@
       {
         "sn": 13,
         "title": "Traffic Control",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Dec 23, 2026",
         "isMandatory": true
       },
       {
@@ -100196,10 +100196,10 @@
     "name": "Abdulmohsen Almintakh",
     "position": "SECURITY GUARD",
     "project": "OMPP2- SA1",
-    "completedCount": 3,
-    "missingCount": 9,
+    "completedCount": 4,
+    "missingCount": 8,
     "totalMandatory": 12,
-    "complianceRate": 25,
+    "complianceRate": 33,
     "courses": [
       {
         "sn": 1,
@@ -100288,8 +100288,8 @@
       {
         "sn": 13,
         "title": "Traffic Control",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Dec 23, 2026",
         "isMandatory": true
       },
       {
@@ -100940,10 +100940,10 @@
     "name": "KAMAL ALI SALEH ALHAMAD",
     "position": "SECURITY GUARD",
     "project": "OMPP2- SA1",
-    "completedCount": 5,
-    "missingCount": 7,
+    "completedCount": 7,
+    "missingCount": 5,
     "totalMandatory": 12,
-    "complianceRate": 42,
+    "complianceRate": 58,
     "courses": [
       {
         "sn": 1,
@@ -100984,14 +100984,14 @@
         "sn": 6,
         "title": "Patrolling / Security Supervision",
         "status": "Completed",
-        "date": "Dec 14, 2026",
+        "date": "Dec 20, 2026",
         "isMandatory": true
       },
       {
         "sn": 7,
         "title": "Alarm Systems",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Dec 22, 2026",
         "isMandatory": true
       },
       {
@@ -101032,8 +101032,8 @@
       {
         "sn": 13,
         "title": "Traffic Control",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Dec 23, 2026",
         "isMandatory": true
       },
       {
@@ -101064,10 +101064,10 @@
     "name": "ABDULATHIM ABDULWAHAB SALEH ALMUHANNA",
     "position": "SECURITY GUARD",
     "project": "OMPP2- SA1",
-    "completedCount": 5,
-    "missingCount": 7,
+    "completedCount": 6,
+    "missingCount": 6,
     "totalMandatory": 12,
-    "complianceRate": 42,
+    "complianceRate": 50,
     "courses": [
       {
         "sn": 1,
@@ -101156,8 +101156,8 @@
       {
         "sn": 13,
         "title": "Traffic Control",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Dec 23, 2026",
         "isMandatory": true
       },
       {
@@ -101312,10 +101312,10 @@
     "name": "NAUIF ALMUSALIM",
     "position": "SECURITY GUARD",
     "project": "Security",
-    "completedCount": 1,
-    "missingCount": 11,
+    "completedCount": 4,
+    "missingCount": 8,
     "totalMandatory": 12,
-    "complianceRate": 8,
+    "complianceRate": 33,
     "courses": [
       {
         "sn": 1,
@@ -101362,8 +101362,8 @@
       {
         "sn": 7,
         "title": "Alarm Systems",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Dec 22, 2026",
         "isMandatory": true
       },
       {
@@ -101390,8 +101390,8 @@
       {
         "sn": 11,
         "title": "Search or Inspection",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Dec 21, 2026",
         "isMandatory": true
       },
       {
@@ -101404,8 +101404,8 @@
       {
         "sn": 13,
         "title": "Traffic Control",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Dec 23, 2026",
         "isMandatory": true
       },
       {
@@ -101560,10 +101560,10 @@
     "name": "ABDULHAMID ALKHALDI",
     "position": "SECURITY GUARD",
     "project": "OMPP2- SA1",
-    "completedCount": 0,
-    "missingCount": 12,
+    "completedCount": 3,
+    "missingCount": 9,
     "totalMandatory": 12,
-    "complianceRate": 0,
+    "complianceRate": 25,
     "courses": [
       {
         "sn": 1,
@@ -101603,15 +101603,15 @@
       {
         "sn": 6,
         "title": "Patrolling / Security Supervision",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Dec 20, 2026",
         "isMandatory": true
       },
       {
         "sn": 7,
         "title": "Alarm Systems",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Dec 22, 2026",
         "isMandatory": true
       },
       {
@@ -101652,8 +101652,8 @@
       {
         "sn": 13,
         "title": "Traffic Control",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Dec 23, 2026",
         "isMandatory": true
       },
       {
@@ -101808,10 +101808,10 @@
     "name": "SUWAYYID ALDAWSARI",
     "position": "SECURITY GUARD",
     "project": "OMPP2- SA1",
-    "completedCount": 0,
-    "missingCount": 12,
+    "completedCount": 1,
+    "missingCount": 11,
     "totalMandatory": 12,
-    "complianceRate": 0,
+    "complianceRate": 8,
     "courses": [
       {
         "sn": 1,
@@ -101900,8 +101900,8 @@
       {
         "sn": 13,
         "title": "Traffic Control",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Dec 23, 2026",
         "isMandatory": true
       },
       {
