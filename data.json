@@ -2112,16 +2112,16 @@
     "name": "ABDALAZIZ MANWER MAZI AL ANIZI",
     "position": "SITE SECURITY SUPERVISOR",
     "project": "DGII - Infrastructure Package",
-    "completedCount": 15,
-    "missingCount": 1,
+    "completedCount": 16,
+    "missingCount": 0,
     "totalMandatory": 16,
-    "complianceRate": 94,
+    "complianceRate": 100,
     "courses": [
       {
         "sn": 1,
         "title": "Basic Principles of Security",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Dec 28, 2026",
         "isMandatory": true
       },
       {
@@ -3104,16 +3104,16 @@
     "name": "MUZIL JADA KHALAF ALSHAMMARI",
     "position": "SHIFT SECURITY SUPERVISOR",
     "project": "DGII - Infrastructure Package",
-    "completedCount": 15,
-    "missingCount": 1,
+    "completedCount": 16,
+    "missingCount": 0,
     "totalMandatory": 15,
-    "complianceRate": 93,
+    "complianceRate": 100,
     "courses": [
       {
         "sn": 1,
         "title": "Basic Principles of Security",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Dec 28, 2026",
         "isMandatory": true
       },
       {
@@ -24060,16 +24060,16 @@
     "name": "IBRAHIM MOHAMMED HASSAN MAEDI",
     "position": "SHIFT SECURITY SUPERVISOR",
     "project": "DGII - Infrastructure Package",
-    "completedCount": 15,
-    "missingCount": 1,
+    "completedCount": 16,
+    "missingCount": 0,
     "totalMandatory": 15,
-    "complianceRate": 93,
+    "complianceRate": 100,
     "courses": [
       {
         "sn": 1,
         "title": "Basic Principles of Security",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Dec 28, 2026",
         "isMandatory": true
       },
       {
@@ -52456,16 +52456,16 @@
     "name": "MAJED FUDHAYL ASHAWI ALANAZI",
     "position": "SECURITY GUARD",
     "project": "DGII - Infrastructure Package",
-    "completedCount": 12,
-    "missingCount": 1,
+    "completedCount": 13,
+    "missingCount": 0,
     "totalMandatory": 12,
-    "complianceRate": 92,
+    "complianceRate": 100,
     "courses": [
       {
         "sn": 1,
         "title": "Basic Principles of Security",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Dec 28, 2026",
         "isMandatory": true
       },
       {
@@ -53324,16 +53324,16 @@
     "name": "SAAD ABDULLAH MSFR ALQAHTANI",
     "position": "SECURITY GUARD",
     "project": "Lower Plateau Site Preparation",
-    "completedCount": 13,
-    "missingCount": 1,
+    "completedCount": 14,
+    "missingCount": 0,
     "totalMandatory": 12,
-    "complianceRate": 92,
+    "complianceRate": 100,
     "courses": [
       {
         "sn": 1,
         "title": "Basic Principles of Security",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Dec 28, 2026",
         "isMandatory": true
       },
       {
@@ -54316,16 +54316,16 @@
     "name": "SULTAN MOUSA IBRAHIM ALALYANI",
     "position": "SECURITY GUARD",
     "project": "DGII - Infrastructure Package",
-    "completedCount": 12,
-    "missingCount": 1,
+    "completedCount": 13,
+    "missingCount": 0,
     "totalMandatory": 12,
-    "complianceRate": 92,
+    "complianceRate": 100,
     "courses": [
       {
         "sn": 1,
         "title": "Basic Principles of Security",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Dec 28, 2026",
         "isMandatory": true
       },
       {
@@ -55060,16 +55060,16 @@
     "name": "MOHAMMED MAJED FAHAD ALQAHTANI",
     "position": "SECURITY GUARD",
     "project": "DGII - Infrastructure Package",
-    "completedCount": 12,
-    "missingCount": 1,
+    "completedCount": 13,
+    "missingCount": 0,
     "totalMandatory": 12,
-    "complianceRate": 92,
+    "complianceRate": 100,
     "courses": [
       {
         "sn": 1,
         "title": "Basic Principles of Security",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Dec 28, 2026",
         "isMandatory": true
       },
       {
@@ -57912,16 +57912,16 @@
     "name": "HAMOUD SAUD FLAH ALDAWSARI",
     "position": "SECURITY GUARD",
     "project": "Nesma Riyadh Central Camp1",
-    "completedCount": 12,
-    "missingCount": 1,
+    "completedCount": 13,
+    "missingCount": 0,
     "totalMandatory": 12,
-    "complianceRate": 92,
+    "complianceRate": 100,
     "courses": [
       {
         "sn": 1,
         "title": "Basic Principles of Security",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Dec 28, 2026",
         "isMandatory": true
       },
       {
@@ -58169,7 +58169,7 @@
         "sn": 1,
         "title": "Basic Principles of Security",
         "status": "Completed",
-        "date": "Jul 21, 2026",
+        "date": "Dec 27, 2026",
         "isMandatory": true
       },
       {
@@ -58211,7 +58211,7 @@
         "sn": 7,
         "title": "Alarm Systems",
         "status": "Completed",
-        "date": "Dec 22, 2026",
+        "date": "Dec 27, 2026",
         "isMandatory": true
       },
       {
@@ -59152,16 +59152,16 @@
     "name": "FEHAID FAHAD HABNAN ALQAHTANI",
     "position": "SECURITY GUARD",
     "project": "DGII - Infrastructure Package",
-    "completedCount": 12,
-    "missingCount": 1,
+    "completedCount": 13,
+    "missingCount": 0,
     "totalMandatory": 12,
-    "complianceRate": 92,
+    "complianceRate": 100,
     "courses": [
       {
         "sn": 1,
         "title": "Basic Principles of Security",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Dec 28, 2026",
         "isMandatory": true
       },
       {
@@ -59203,7 +59203,7 @@
         "sn": 7,
         "title": "Alarm Systems",
         "status": "Completed",
-        "date": "Dec 22, 2026",
+        "date": "Dec 28, 2026",
         "isMandatory": true
       },
       {
@@ -59400,16 +59400,16 @@
     "name": "SALMAN SHUBAT NAJR ALBAQAMI",
     "position": "SECURITY GUARD",
     "project": "DGII - Infrastructure Package",
-    "completedCount": 12,
-    "missingCount": 1,
+    "completedCount": 13,
+    "missingCount": 0,
     "totalMandatory": 12,
-    "complianceRate": 92,
+    "complianceRate": 100,
     "courses": [
       {
         "sn": 1,
         "title": "Basic Principles of Security",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Dec 28, 2026",
         "isMandatory": true
       },
       {
@@ -66220,16 +66220,16 @@
     "name": "MUAATH MAJED ABDULAZIZ ALSUMARI",
     "position": "SECURITY GUARD",
     "project": "DGII - Infrastructure Package",
-    "completedCount": 12,
-    "missingCount": 1,
+    "completedCount": 13,
+    "missingCount": 0,
     "totalMandatory": 12,
-    "complianceRate": 92,
+    "complianceRate": 100,
     "courses": [
       {
         "sn": 1,
         "title": "Basic Principles of Security",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Dec 28, 2026",
         "isMandatory": true
       },
       {
@@ -69072,16 +69072,16 @@
     "name": "YOUSEF MOHAMMED FARIH ALNUKHAYSH",
     "position": "SECURITY GUARD",
     "project": "Nesma Riyadh Central Camp1",
-    "completedCount": 12,
-    "missingCount": 1,
+    "completedCount": 13,
+    "missingCount": 0,
     "totalMandatory": 12,
-    "complianceRate": 92,
+    "complianceRate": 100,
     "courses": [
       {
         "sn": 1,
         "title": "Basic Principles of Security",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Dec 28, 2026",
         "isMandatory": true
       },
       {
@@ -69123,7 +69123,7 @@
         "sn": 7,
         "title": "Alarm Systems",
         "status": "Completed",
-        "date": "Dec 22, 2026",
+        "date": "Dec 28, 2026",
         "isMandatory": true
       },
       {
@@ -69940,16 +69940,16 @@
     "name": "SALEM HUSSAIN ATIAN ALQAHTANI",
     "position": "SECURITY GUARD",
     "project": "THE AVENUES RIYADH PH-1 MALL",
-    "completedCount": 11,
-    "missingCount": 1,
+    "completedCount": 12,
+    "missingCount": 0,
     "totalMandatory": 12,
-    "complianceRate": 92,
+    "complianceRate": 100,
     "courses": [
       {
         "sn": 1,
         "title": "Basic Principles of Security",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Dec 28, 2026",
         "isMandatory": true
       },
       {
@@ -77927,7 +77927,7 @@
         "sn": 7,
         "title": "Alarm Systems",
         "status": "Completed",
-        "date": "Dec 22, 2026",
+        "date": "Dec 28, 2026",
         "isMandatory": true
       },
       {
@@ -83332,16 +83332,16 @@
     "name": "THAAR MUSHARRI THAAR ALSUBAIE",
     "position": "SECURITY GUARD",
     "project": "DGII - Infrastructure Package",
-    "completedCount": 11,
-    "missingCount": 2,
+    "completedCount": 12,
+    "missingCount": 1,
     "totalMandatory": 12,
-    "complianceRate": 83,
+    "complianceRate": 92,
     "courses": [
       {
         "sn": 1,
         "title": "Basic Principles of Security",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Dec 28, 2026",
         "isMandatory": true
       },
       {
@@ -92384,16 +92384,16 @@
     "name": "KHALID SUGHAYIR KHALIF ALENEZI",
     "position": "SECURITY GUARD",
     "project": "DGII - Infrastructure Package",
-    "completedCount": 12,
-    "missingCount": 1,
+    "completedCount": 13,
+    "missingCount": 0,
     "totalMandatory": 12,
-    "complianceRate": 92,
+    "complianceRate": 100,
     "courses": [
       {
         "sn": 1,
         "title": "Basic Principles of Security",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Dec 28, 2026",
         "isMandatory": true
       },
       {
@@ -95741,7 +95741,7 @@
         "sn": 1,
         "title": "Basic Principles of Security",
         "status": "Completed",
-        "date": "Jun 16, 2026",
+        "date": "Dec 28, 2026",
         "isMandatory": true
       },
       {
@@ -99461,7 +99461,7 @@
         "sn": 1,
         "title": "Basic Principles of Security",
         "status": "Completed (Optional)",
-        "date": "Jul 21, 2026",
+        "date": "Dec 27, 2026",
         "isMandatory": false
       },
       {
@@ -99503,7 +99503,7 @@
         "sn": 7,
         "title": "Alarm Systems",
         "status": "Completed",
-        "date": "Dec 22, 2026",
+        "date": "Dec 27, 2026",
         "isMandatory": true
       },
       {
