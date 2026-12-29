@@ -5584,16 +5584,16 @@
     "name": "SALEH MOHAMMED ALZAHRANI",
     "position": "SHIFT SECURITY SUPERVISOR",
     "project": "MGS3 Package 10/14 Secondment",
-    "completedCount": 11,
-    "missingCount": 5,
+    "completedCount": 13,
+    "missingCount": 3,
     "totalMandatory": 15,
-    "complianceRate": 67,
+    "complianceRate": 80,
     "courses": [
       {
         "sn": 1,
         "title": "Basic Principles of Security",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Dec 28, 2026",
         "isMandatory": true
       },
       {
@@ -5634,8 +5634,8 @@
       {
         "sn": 7,
         "title": "Alarm Systems",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Dec 28, 2026",
         "isMandatory": true
       },
       {
@@ -6400,7 +6400,7 @@
         "sn": 10,
         "title": "Writing Reports",
         "status": "Completed",
-        "date": "Aug 18, 2026",
+        "date": "Dec 27, 2026",
         "isMandatory": true
       },
       {
@@ -6428,7 +6428,7 @@
         "sn": 14,
         "title": "Protecting a Crime Scene",
         "status": "Completed",
-        "date": "Dec 20, 2026",
+        "date": "Dec 27, 2026",
         "isMandatory": true
       },
       {
@@ -6772,7 +6772,7 @@
         "sn": 10,
         "title": "Writing Reports",
         "status": "Completed",
-        "date": "Aug 24, 2026",
+        "date": "Dec 27, 2026",
         "isMandatory": true
       },
       {
@@ -6800,7 +6800,7 @@
         "sn": 14,
         "title": "Protecting a Crime Scene",
         "status": "Completed",
-        "date": "Oct 19, 2026",
+        "date": "Dec 27, 2026",
         "isMandatory": true
       },
       {
@@ -8632,7 +8632,7 @@
         "sn": 10,
         "title": "Writing Reports",
         "status": "Completed",
-        "date": "Aug 18, 2026",
+        "date": "Dec 27, 2026",
         "isMandatory": true
       },
       {
@@ -8660,7 +8660,7 @@
         "sn": 14,
         "title": "Protecting a Crime Scene",
         "status": "Completed",
-        "date": "Oct 19, 2026",
+        "date": "Dec 27, 2026",
         "isMandatory": true
       },
       {
@@ -9252,7 +9252,7 @@
         "sn": 10,
         "title": "Writing Reports",
         "status": "Completed",
-        "date": "Dec 07, 2026",
+        "date": "Dec 27, 2026",
         "isMandatory": true
       },
       {
@@ -9280,7 +9280,7 @@
         "sn": 14,
         "title": "Protecting a Crime Scene",
         "status": "Completed",
-        "date": "Oct 19, 2026",
+        "date": "Dec 27, 2026",
         "isMandatory": true
       },
       {
@@ -10172,16 +10172,16 @@
     "name": "MAJED RASHED HUSAIN ALMALKI",
     "position": "SECURITY GUARD",
     "project": "MGS3 Package 10/14 Secondment",
-    "completedCount": 11,
-    "missingCount": 2,
+    "completedCount": 12,
+    "missingCount": 1,
     "totalMandatory": 12,
-    "complianceRate": 83,
+    "complianceRate": 92,
     "courses": [
       {
         "sn": 1,
         "title": "Basic Principles of Security",
         "status": "Completed",
-        "date": "Nov 17, 2026",
+        "date": "Dec 28, 2026",
         "isMandatory": true
       },
       {
@@ -10222,8 +10222,8 @@
       {
         "sn": 7,
         "title": "Alarm Systems",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Dec 28, 2026",
         "isMandatory": true
       },
       {
@@ -13272,16 +13272,16 @@
     "name": "AHMED SAEED AHMED ALSHEHRI",
     "position": "SECURITY GUARD",
     "project": "MGS3 Package 10/14 Secondment",
-    "completedCount": 7,
-    "missingCount": 6,
+    "completedCount": 9,
+    "missingCount": 4,
     "totalMandatory": 12,
-    "complianceRate": 50,
+    "complianceRate": 67,
     "courses": [
       {
         "sn": 1,
         "title": "Basic Principles of Security",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Dec 28, 2026",
         "isMandatory": true
       },
       {
@@ -13322,8 +13322,8 @@
       {
         "sn": 7,
         "title": "Alarm Systems",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Dec 28, 2026",
         "isMandatory": true
       },
       {
@@ -14264,16 +14264,16 @@
     "name": "RIZK MURAYZEY HAMED ALSUBHI",
     "position": "SECURITY GUARD",
     "project": "MGS3 Package 10/14 Secondment",
-    "completedCount": 9,
-    "missingCount": 4,
+    "completedCount": 11,
+    "missingCount": 2,
     "totalMandatory": 12,
-    "complianceRate": 67,
+    "complianceRate": 83,
     "courses": [
       {
         "sn": 1,
         "title": "Basic Principles of Security",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Dec 28, 2026",
         "isMandatory": true
       },
       {
@@ -14314,8 +14314,8 @@
       {
         "sn": 7,
         "title": "Alarm Systems",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Dec 28, 2026",
         "isMandatory": true
       },
       {
@@ -16992,16 +16992,16 @@
     "name": "SUAD ALI MOHAMMED MADKHALI",
     "position": "SECURITY GUARD",
     "project": "MGS3 Package 10/14 Secondment",
-    "completedCount": 12,
-    "missingCount": 2,
+    "completedCount": 13,
+    "missingCount": 1,
     "totalMandatory": 12,
-    "complianceRate": 83,
+    "complianceRate": 92,
     "courses": [
       {
         "sn": 1,
         "title": "Basic Principles of Security",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Dec 28, 2026",
         "isMandatory": true
       },
       {
@@ -17043,7 +17043,7 @@
         "sn": 7,
         "title": "Alarm Systems",
         "status": "Completed",
-        "date": "Sep 07, 2026",
+        "date": "Dec 28, 2026",
         "isMandatory": true
       },
       {
@@ -17560,7 +17560,7 @@
         "sn": 10,
         "title": "Writing Reports",
         "status": "Completed",
-        "date": "Aug 25, 2026",
+        "date": "Dec 27, 2026",
         "isMandatory": true
       },
       {
@@ -17588,7 +17588,7 @@
         "sn": 14,
         "title": "Protecting a Crime Scene",
         "status": "Completed",
-        "date": "Dec 20, 2026",
+        "date": "Dec 27, 2026",
         "isMandatory": true
       },
       {
@@ -20340,16 +20340,16 @@
     "name": "ADEEB MABREK MESFER ALHARBI",
     "position": "SECURITY GUARD",
     "project": "MGS3 Package 10/14 Secondment",
-    "completedCount": 13,
-    "missingCount": 1,
+    "completedCount": 14,
+    "missingCount": 0,
     "totalMandatory": 12,
-    "complianceRate": 92,
+    "complianceRate": 100,
     "courses": [
       {
         "sn": 1,
         "title": "Basic Principles of Security",
         "status": "Completed",
-        "date": "Nov 24, 2026",
+        "date": "Dec 28, 2026",
         "isMandatory": true
       },
       {
@@ -20390,8 +20390,8 @@
       {
         "sn": 7,
         "title": "Alarm Systems",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Dec 28, 2026",
         "isMandatory": true
       },
       {
@@ -22333,7 +22333,7 @@
         "sn": 1,
         "title": "Basic Principles of Security",
         "status": "Completed",
-        "date": "Nov 29, 2026",
+        "date": "Dec 28, 2026",
         "isMandatory": true
       },
       {
@@ -22375,7 +22375,7 @@
         "sn": 7,
         "title": "Alarm Systems",
         "status": "Completed",
-        "date": "Sep 07, 2026",
+        "date": "Dec 28, 2026",
         "isMandatory": true
       },
       {
@@ -22768,7 +22768,7 @@
         "sn": 10,
         "title": "Writing Reports",
         "status": "Completed",
-        "date": "Aug 23, 2026",
+        "date": "Dec 27, 2026",
         "isMandatory": true
       },
       {
@@ -22796,7 +22796,7 @@
         "sn": 14,
         "title": "Protecting a Crime Scene",
         "status": "Completed",
-        "date": "Oct 18, 2026",
+        "date": "Dec 27, 2026",
         "isMandatory": true
       },
       {
@@ -23812,16 +23812,16 @@
     "name": "ALI ATTIEH MAEANAF ALFAHMI",
     "position": "SECURITY GUARD",
     "project": "MASAR - DEDICATED TO MAKKAH",
-    "completedCount": 12,
-    "missingCount": 2,
+    "completedCount": 13,
+    "missingCount": 1,
     "totalMandatory": 12,
-    "complianceRate": 83,
+    "complianceRate": 92,
     "courses": [
       {
         "sn": 1,
         "title": "Basic Principles of Security",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Dec 28, 2026",
         "isMandatory": true
       },
       {
@@ -23863,7 +23863,7 @@
         "sn": 7,
         "title": "Alarm Systems",
         "status": "Completed",
-        "date": "Sep 07, 2026",
+        "date": "Dec 28, 2026",
         "isMandatory": true
       },
       {
@@ -26416,16 +26416,16 @@
     "name": "SAMI HASSAN ALSHARIF",
     "position": "SECURITY GUARD",
     "project": "MGS3 Package 10/14 Secondment",
-    "completedCount": 10,
-    "missingCount": 3,
+    "completedCount": 12,
+    "missingCount": 1,
     "totalMandatory": 12,
-    "complianceRate": 75,
+    "complianceRate": 92,
     "courses": [
       {
         "sn": 1,
         "title": "Basic Principles of Security",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Dec 28, 2026",
         "isMandatory": true
       },
       {
@@ -26466,8 +26466,8 @@
       {
         "sn": 7,
         "title": "Alarm Systems",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Dec 28, 2026",
         "isMandatory": true
       },
       {
@@ -26488,7 +26488,7 @@
         "sn": 10,
         "title": "Writing Reports",
         "status": "Completed",
-        "date": "Aug 24, 2026",
+        "date": "Dec 27, 2026",
         "isMandatory": true
       },
       {
@@ -26516,7 +26516,7 @@
         "sn": 14,
         "title": "Protecting a Crime Scene",
         "status": "Completed",
-        "date": "Oct 19, 2026",
+        "date": "Dec 27, 2026",
         "isMandatory": true
       },
       {
@@ -31128,16 +31128,16 @@
     "name": "ADNAN MOHAMMED SIDDIQ MAQRABI",
     "position": "SECURITY GUARD",
     "project": "MGS3 Package 10/14 Secondment",
-    "completedCount": 13,
-    "missingCount": 1,
+    "completedCount": 14,
+    "missingCount": 0,
     "totalMandatory": 12,
-    "complianceRate": 92,
+    "complianceRate": 100,
     "courses": [
       {
         "sn": 1,
         "title": "Basic Principles of Security",
         "status": "Completed",
-        "date": "Nov 24, 2026",
+        "date": "Dec 28, 2026",
         "isMandatory": true
       },
       {
@@ -31178,8 +31178,8 @@
       {
         "sn": 7,
         "title": "Alarm Systems",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Dec 28, 2026",
         "isMandatory": true
       },
       {
@@ -31572,7 +31572,7 @@
         "sn": 10,
         "title": "Writing Reports",
         "status": "Completed",
-        "date": "Aug 18, 2026",
+        "date": "Dec 27, 2026",
         "isMandatory": true
       },
       {
@@ -31600,7 +31600,7 @@
         "sn": 14,
         "title": "Protecting a Crime Scene",
         "status": "Completed",
-        "date": "Oct 19, 2026",
+        "date": "Dec 27, 2026",
         "isMandatory": true
       },
       {
@@ -31696,7 +31696,7 @@
         "sn": 10,
         "title": "Writing Reports",
         "status": "Completed",
-        "date": "Dec 07, 2026",
+        "date": "Dec 27, 2026",
         "isMandatory": true
       },
       {
@@ -31724,7 +31724,7 @@
         "sn": 14,
         "title": "Protecting a Crime Scene",
         "status": "Completed",
-        "date": "Oct 19, 2026",
+        "date": "Dec 27, 2026",
         "isMandatory": true
       },
       {
@@ -42040,16 +42040,16 @@
     "name": "IBRAHIM KHALAF JAR ALLAH ALHATHLA",
     "position": "SECURITY GUARD",
     "project": "MGS3 Package 10/14 Secondment",
-    "completedCount": 11,
-    "missingCount": 2,
+    "completedCount": 13,
+    "missingCount": 0,
     "totalMandatory": 12,
-    "complianceRate": 83,
+    "complianceRate": 100,
     "courses": [
       {
         "sn": 1,
         "title": "Basic Principles of Security",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Dec 28, 2026",
         "isMandatory": true
       },
       {
@@ -42090,8 +42090,8 @@
       {
         "sn": 7,
         "title": "Alarm Systems",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Dec 28, 2026",
         "isMandatory": true
       },
       {
@@ -43413,7 +43413,7 @@
         "sn": 1,
         "title": "Basic Principles of Security",
         "status": "Completed",
-        "date": "Jul 11, 2026",
+        "date": "Dec 28, 2026",
         "isMandatory": true
       },
       {
@@ -43455,7 +43455,7 @@
         "sn": 7,
         "title": "Alarm Systems",
         "status": "Completed",
-        "date": "Sep 07, 2026",
+        "date": "Dec 28, 2026",
         "isMandatory": true
       },
       {
@@ -43537,7 +43537,7 @@
         "sn": 1,
         "title": "Basic Principles of Security",
         "status": "Completed",
-        "date": "Nov 29, 2026",
+        "date": "Dec 28, 2026",
         "isMandatory": true
       },
       {
@@ -43579,7 +43579,7 @@
         "sn": 7,
         "title": "Alarm Systems",
         "status": "Completed",
-        "date": "Sep 07, 2026",
+        "date": "Dec 28, 2026",
         "isMandatory": true
       },
       {
@@ -46876,16 +46876,16 @@
     "name": "SALIM SULAIMAN AWAD LHOWAITI",
     "position": "SECURITY GUARD",
     "project": "MGS3 Package 10/14 Secondment",
-    "completedCount": 8,
-    "missingCount": 5,
+    "completedCount": 9,
+    "missingCount": 4,
     "totalMandatory": 12,
-    "complianceRate": 58,
+    "complianceRate": 67,
     "courses": [
       {
         "sn": 1,
         "title": "Basic Principles of Security",
         "status": "Completed",
-        "date": "Nov 24, 2026",
+        "date": "Dec 28, 2026",
         "isMandatory": true
       },
       {
@@ -46926,8 +46926,8 @@
       {
         "sn": 7,
         "title": "Alarm Systems",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Dec 28, 2026",
         "isMandatory": true
       },
       {
@@ -49232,16 +49232,16 @@
     "name": "WALEED ALI MUTLAG ALATAWI",
     "position": "SECURITY GUARD",
     "project": "MGS3 Package 10/14 Secondment",
-    "completedCount": 6,
-    "missingCount": 7,
+    "completedCount": 8,
+    "missingCount": 5,
     "totalMandatory": 12,
-    "complianceRate": 42,
+    "complianceRate": 58,
     "courses": [
       {
         "sn": 1,
         "title": "Basic Principles of Security",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Dec 28, 2026",
         "isMandatory": true
       },
       {
@@ -49282,8 +49282,8 @@
       {
         "sn": 7,
         "title": "Alarm Systems",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Dec 28, 2026",
         "isMandatory": true
       },
       {
@@ -49924,7 +49924,7 @@
         "sn": 10,
         "title": "Writing Reports",
         "status": "Completed",
-        "date": "Aug 18, 2026",
+        "date": "Dec 27, 2026",
         "isMandatory": true
       },
       {
@@ -49952,7 +49952,7 @@
         "sn": 14,
         "title": "Protecting a Crime Scene",
         "status": "Completed",
-        "date": "Oct 19, 2026",
+        "date": "Dec 27, 2026",
         "isMandatory": true
       },
       {
@@ -52952,16 +52952,16 @@
     "name": "SAIF MOHAMMAD HUSSAIN DAGHRIR",
     "position": "SECURITY GUARD",
     "project": "MGS3 Package 10/14 Secondment",
-    "completedCount": 9,
-    "missingCount": 4,
+    "completedCount": 11,
+    "missingCount": 2,
     "totalMandatory": 12,
-    "complianceRate": 67,
+    "complianceRate": 83,
     "courses": [
       {
         "sn": 1,
         "title": "Basic Principles of Security",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Dec 28, 2026",
         "isMandatory": true
       },
       {
@@ -53002,8 +53002,8 @@
       {
         "sn": 7,
         "title": "Alarm Systems",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Dec 28, 2026",
         "isMandatory": true
       },
       {
@@ -54201,7 +54201,7 @@
         "sn": 1,
         "title": "Basic Principles of Security",
         "status": "Completed",
-        "date": "Nov 24, 2026",
+        "date": "Dec 28, 2026",
         "isMandatory": true
       },
       {
@@ -54243,7 +54243,7 @@
         "sn": 7,
         "title": "Alarm Systems",
         "status": "Completed",
-        "date": "Dec 02, 2026",
+        "date": "Dec 28, 2026",
         "isMandatory": true
       },
       {
@@ -54264,7 +54264,7 @@
         "sn": 10,
         "title": "Writing Reports",
         "status": "Completed",
-        "date": "Dec 07, 2026",
+        "date": "Dec 27, 2026",
         "isMandatory": true
       },
       {
@@ -54292,7 +54292,7 @@
         "sn": 14,
         "title": "Protecting a Crime Scene",
         "status": "Completed",
-        "date": "Dec 20, 2026",
+        "date": "Dec 27, 2026",
         "isMandatory": true
       },
       {
@@ -56000,7 +56000,7 @@
         "sn": 10,
         "title": "Writing Reports",
         "status": "Completed",
-        "date": "Aug 24, 2026",
+        "date": "Dec 27, 2026",
         "isMandatory": true
       },
       {
@@ -56028,7 +56028,7 @@
         "sn": 14,
         "title": "Protecting a Crime Scene",
         "status": "Completed",
-        "date": "Oct 19, 2026",
+        "date": "Dec 27, 2026",
         "isMandatory": true
       },
       {
@@ -56744,7 +56744,7 @@
         "sn": 10,
         "title": "Writing Reports",
         "status": "Completed",
-        "date": "Aug 18, 2026",
+        "date": "Dec 27, 2026",
         "isMandatory": true
       },
       {
@@ -56772,7 +56772,7 @@
         "sn": 14,
         "title": "Protecting a Crime Scene",
         "status": "Completed",
-        "date": "Dec 20, 2026",
+        "date": "Dec 27, 2026",
         "isMandatory": true
       },
       {
@@ -60216,7 +60216,7 @@
         "sn": 10,
         "title": "Writing Reports",
         "status": "Completed",
-        "date": "Aug 18, 2026",
+        "date": "Dec 27, 2026",
         "isMandatory": true
       },
       {
@@ -60244,7 +60244,7 @@
         "sn": 14,
         "title": "Protecting a Crime Scene",
         "status": "Completed",
-        "date": "Oct 19, 2026",
+        "date": "Dec 27, 2026",
         "isMandatory": true
       },
       {
@@ -61880,10 +61880,10 @@
     "name": "FAHAD SAUD HADHIDH ALOTAIBI",
     "position": "SECURITY GUARD",
     "project": "MGS3 Package 10/14 Secondment",
-    "completedCount": 11,
-    "missingCount": 2,
+    "completedCount": 12,
+    "missingCount": 1,
     "totalMandatory": 12,
-    "complianceRate": 83,
+    "complianceRate": 92,
     "courses": [
       {
         "sn": 1,
@@ -61952,7 +61952,7 @@
         "sn": 10,
         "title": "Writing Reports",
         "status": "Completed",
-        "date": "Dec 07, 2026",
+        "date": "Dec 27, 2026",
         "isMandatory": true
       },
       {
@@ -61979,8 +61979,8 @@
       {
         "sn": 14,
         "title": "Protecting a Crime Scene",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Dec 27, 2026",
         "isMandatory": true
       },
       {
@@ -62872,10 +62872,10 @@
     "name": "SULTAN AHMED HAMED ALAMRANI",
     "position": "SECURITY GUARD",
     "project": "KAEC IV Phase 2.2 & 2.3 Infras",
-    "completedCount": 9,
-    "missingCount": 5,
+    "completedCount": 10,
+    "missingCount": 4,
     "totalMandatory": 12,
-    "complianceRate": 58,
+    "complianceRate": 67,
     "courses": [
       {
         "sn": 1,
@@ -62943,8 +62943,8 @@
       {
         "sn": 10,
         "title": "Writing Reports",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Dec 27, 2026",
         "isMandatory": true
       },
       {
@@ -62972,7 +62972,7 @@
         "sn": 14,
         "title": "Protecting a Crime Scene",
         "status": "Completed",
-        "date": "Oct 19, 2026",
+        "date": "Dec 27, 2026",
         "isMandatory": true
       },
       {
@@ -63688,7 +63688,7 @@
         "sn": 10,
         "title": "Writing Reports",
         "status": "Completed",
-        "date": "Aug 25, 2026",
+        "date": "Dec 27, 2026",
         "isMandatory": true
       },
       {
@@ -63716,7 +63716,7 @@
         "sn": 14,
         "title": "Protecting a Crime Scene",
         "status": "Completed",
-        "date": "Oct 19, 2026",
+        "date": "Dec 27, 2026",
         "isMandatory": true
       },
       {
@@ -66716,16 +66716,16 @@
     "name": "ZAYED SALAMAH SHAEN ALOMIRI",
     "position": "SECURITY GUARD",
     "project": "MGS3 Package 10/14 Secondment",
-    "completedCount": 10,
-    "missingCount": 4,
+    "completedCount": 11,
+    "missingCount": 3,
     "totalMandatory": 12,
-    "complianceRate": 67,
+    "complianceRate": 75,
     "courses": [
       {
         "sn": 1,
         "title": "Basic Principles of Security",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Dec 28, 2026",
         "isMandatory": true
       },
       {
@@ -66767,7 +66767,7 @@
         "sn": 7,
         "title": "Alarm Systems",
         "status": "Completed",
-        "date": "Sep 07, 2026",
+        "date": "Dec 28, 2026",
         "isMandatory": true
       },
       {
@@ -68028,7 +68028,7 @@
         "sn": 10,
         "title": "Writing Reports",
         "status": "Completed",
-        "date": "Aug 18, 2026",
+        "date": "Dec 27, 2026",
         "isMandatory": true
       },
       {
@@ -68056,7 +68056,7 @@
         "sn": 14,
         "title": "Protecting a Crime Scene",
         "status": "Completed",
-        "date": "Oct 19, 2026",
+        "date": "Dec 27, 2026",
         "isMandatory": true
       },
       {
@@ -74156,16 +74156,16 @@
     "name": "SALEEM SUMAYM SALEM ALRIQABI",
     "position": "SECURITY GUARD",
     "project": "MGS3 Package 10/14 Secondment",
-    "completedCount": 11,
-    "missingCount": 2,
+    "completedCount": 12,
+    "missingCount": 1,
     "totalMandatory": 12,
-    "complianceRate": 83,
+    "complianceRate": 92,
     "courses": [
       {
         "sn": 1,
         "title": "Basic Principles of Security",
         "status": "Completed",
-        "date": "Nov 29, 2026",
+        "date": "Dec 28, 2026",
         "isMandatory": true
       },
       {
@@ -74206,8 +74206,8 @@
       {
         "sn": 7,
         "title": "Alarm Systems",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Dec 28, 2026",
         "isMandatory": true
       },
       {
@@ -74528,16 +74528,16 @@
     "name": "KHALID OUDAH RAHIL ALATAWI",
     "position": "SECURITY GUARD",
     "project": "MGS3 Package 10/14 Secondment",
-    "completedCount": 7,
-    "missingCount": 6,
+    "completedCount": 9,
+    "missingCount": 4,
     "totalMandatory": 12,
-    "complianceRate": 50,
+    "complianceRate": 67,
     "courses": [
       {
         "sn": 1,
         "title": "Basic Principles of Security",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Dec 28, 2026",
         "isMandatory": true
       },
       {
@@ -74578,8 +74578,8 @@
       {
         "sn": 7,
         "title": "Alarm Systems",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Dec 28, 2026",
         "isMandatory": true
       },
       {
@@ -74724,7 +74724,7 @@
         "sn": 10,
         "title": "Writing Reports",
         "status": "Completed",
-        "date": "Aug 24, 2026",
+        "date": "Dec 27, 2026",
         "isMandatory": true
       },
       {
@@ -74752,7 +74752,7 @@
         "sn": 14,
         "title": "Protecting a Crime Scene",
         "status": "Completed",
-        "date": "Oct 19, 2026",
+        "date": "Dec 27, 2026",
         "isMandatory": true
       },
       {
@@ -74900,16 +74900,16 @@
     "name": "WALEED OUDAH SALIM ALHAWITI",
     "position": "SECURITY GUARD",
     "project": "MGS3 Package 10/14 Secondment",
-    "completedCount": 8,
-    "missingCount": 6,
+    "completedCount": 9,
+    "missingCount": 5,
     "totalMandatory": 12,
-    "complianceRate": 50,
+    "complianceRate": 58,
     "courses": [
       {
         "sn": 1,
         "title": "Basic Principles of Security",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Dec 28, 2026",
         "isMandatory": true
       },
       {
@@ -74951,7 +74951,7 @@
         "sn": 7,
         "title": "Alarm Systems",
         "status": "Completed",
-        "date": "Sep 07, 2026",
+        "date": "Dec 28, 2026",
         "isMandatory": true
       },
       {
@@ -77080,7 +77080,7 @@
         "sn": 10,
         "title": "Writing Reports",
         "status": "Completed",
-        "date": "Dec 07, 2026",
+        "date": "Dec 27, 2026",
         "isMandatory": true
       },
       {
@@ -77108,7 +77108,7 @@
         "sn": 14,
         "title": "Protecting a Crime Scene",
         "status": "Completed",
-        "date": "Oct 19, 2026",
+        "date": "Dec 27, 2026",
         "isMandatory": true
       },
       {
@@ -78248,16 +78248,16 @@
     "name": "MALAK SULAIMAN SWELEEM ALSHARARI",
     "position": "SECURITY GUARD",
     "project": "MGS3 Package 10/14 Secondment",
-    "completedCount": 6,
-    "missingCount": 7,
+    "completedCount": 8,
+    "missingCount": 5,
     "totalMandatory": 12,
-    "complianceRate": 42,
+    "complianceRate": 58,
     "courses": [
       {
         "sn": 1,
         "title": "Basic Principles of Security",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Dec 28, 2026",
         "isMandatory": true
       },
       {
@@ -78298,8 +78298,8 @@
       {
         "sn": 7,
         "title": "Alarm Systems",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Dec 28, 2026",
         "isMandatory": true
       },
       {
@@ -78692,7 +78692,7 @@
         "sn": 10,
         "title": "Writing Reports",
         "status": "Completed",
-        "date": "Aug 16, 2026",
+        "date": "Dec 27, 2026",
         "isMandatory": true
       },
       {
@@ -78720,7 +78720,7 @@
         "sn": 14,
         "title": "Protecting a Crime Scene",
         "status": "Completed",
-        "date": "Oct 18, 2026",
+        "date": "Dec 27, 2026",
         "isMandatory": true
       },
       {
@@ -81844,10 +81844,10 @@
     "name": "FESAL ABDULRHMAN MHMOOD ALSHAREF",
     "position": "SECURITY GUARD",
     "project": "MGS3 Package 10/14 Secondment",
-    "completedCount": 9,
-    "missingCount": 4,
+    "completedCount": 10,
+    "missingCount": 3,
     "totalMandatory": 12,
-    "complianceRate": 67,
+    "complianceRate": 75,
     "courses": [
       {
         "sn": 1,
@@ -81916,7 +81916,7 @@
         "sn": 10,
         "title": "Writing Reports",
         "status": "Completed",
-        "date": "Aug 19, 2026",
+        "date": "Dec 27, 2026",
         "isMandatory": true
       },
       {
@@ -81943,8 +81943,8 @@
       {
         "sn": 14,
         "title": "Protecting a Crime Scene",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Dec 27, 2026",
         "isMandatory": true
       },
       {
@@ -84155,7 +84155,7 @@
         "sn": 11,
         "title": "Search or Inspection",
         "status": "Completed",
-        "date": "Dec 08, 2026",
+        "date": "Dec 21, 2026",
         "isMandatory": true
       },
       {
@@ -86317,7 +86317,7 @@
         "sn": 1,
         "title": "Basic Principles of Security",
         "status": "Completed",
-        "date": "Nov 29, 2026",
+        "date": "Dec 28, 2026",
         "isMandatory": true
       },
       {
@@ -86359,7 +86359,7 @@
         "sn": 7,
         "title": "Alarm Systems",
         "status": "Completed",
-        "date": "Sep 07, 2026",
+        "date": "Dec 28, 2026",
         "isMandatory": true
       },
       {
@@ -89036,16 +89036,16 @@
     "name": "HUSSAIN NUWAYJI AWAD ALOMAYRI",
     "position": "SECURITY GUARD",
     "project": "MGS3 Package 10/14 Secondment",
-    "completedCount": 8,
-    "missingCount": 6,
+    "completedCount": 9,
+    "missingCount": 5,
     "totalMandatory": 12,
-    "complianceRate": 50,
+    "complianceRate": 58,
     "courses": [
       {
         "sn": 1,
         "title": "Basic Principles of Security",
         "status": "Completed",
-        "date": "Jul 11, 2026",
+        "date": "Dec 28, 2026",
         "isMandatory": true
       },
       {
@@ -89086,8 +89086,8 @@
       {
         "sn": 7,
         "title": "Alarm Systems",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Dec 28, 2026",
         "isMandatory": true
       },
       {
@@ -90037,7 +90037,7 @@
         "sn": 1,
         "title": "Basic Principles of Security",
         "status": "Completed",
-        "date": "Nov 24, 2026",
+        "date": "Dec 28, 2026",
         "isMandatory": true
       },
       {
@@ -90079,7 +90079,7 @@
         "sn": 7,
         "title": "Alarm Systems",
         "status": "Completed",
-        "date": "Sep 07, 2026",
+        "date": "Dec 28, 2026",
         "isMandatory": true
       },
       {
@@ -90152,16 +90152,16 @@
     "name": "MOHAMMED ALI MOHAMMED ALASIRI",
     "position": "SECURITY GUARD",
     "project": "MGS3 Package 10/14 Secondment",
-    "completedCount": 12,
-    "missingCount": 2,
+    "completedCount": 13,
+    "missingCount": 1,
     "totalMandatory": 12,
-    "complianceRate": 83,
+    "complianceRate": 92,
     "courses": [
       {
         "sn": 1,
         "title": "Basic Principles of Security",
         "status": "Completed",
-        "date": "Nov 17, 2026",
+        "date": "Dec 28, 2026",
         "isMandatory": true
       },
       {
@@ -90202,8 +90202,8 @@
       {
         "sn": 7,
         "title": "Alarm Systems",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Dec 28, 2026",
         "isMandatory": true
       },
       {
@@ -90224,7 +90224,7 @@
         "sn": 10,
         "title": "Writing Reports",
         "status": "Completed",
-        "date": "Aug 24, 2026",
+        "date": "Dec 27, 2026",
         "isMandatory": true
       },
       {
@@ -90252,7 +90252,7 @@
         "sn": 14,
         "title": "Protecting a Crime Scene",
         "status": "Completed",
-        "date": "Oct 19, 2026",
+        "date": "Dec 27, 2026",
         "isMandatory": true
       },
       {
@@ -92084,7 +92084,7 @@
         "sn": 10,
         "title": "Writing Reports",
         "status": "Completed",
-        "date": "Aug 18, 2026",
+        "date": "Dec 27, 2026",
         "isMandatory": true
       },
       {
@@ -92112,7 +92112,7 @@
         "sn": 14,
         "title": "Protecting a Crime Scene",
         "status": "Completed",
-        "date": "Oct 19, 2026",
+        "date": "Dec 27, 2026",
         "isMandatory": true
       },
       {
@@ -96228,16 +96228,16 @@
     "name": "MESHARI MOHAMMED KHLEWI ALSUWAT",
     "position": "SECURITY GUARD",
     "project": "MGS3 Package 10/14 Secondment",
-    "completedCount": 13,
-    "missingCount": 1,
+    "completedCount": 14,
+    "missingCount": 0,
     "totalMandatory": 12,
-    "complianceRate": 92,
+    "complianceRate": 100,
     "courses": [
       {
         "sn": 1,
         "title": "Basic Principles of Security",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Dec 28, 2026",
         "isMandatory": true
       },
       {
@@ -96279,7 +96279,7 @@
         "sn": 7,
         "title": "Alarm Systems",
         "status": "Completed",
-        "date": "Sep 07, 2026",
+        "date": "Dec 28, 2026",
         "isMandatory": true
       },
       {
@@ -96972,16 +96972,16 @@
     "name": "HAMZAH MOHAMMED MADHI ALZAHRANI",
     "position": "SECURITY GUARD",
     "project": "MGS3 Package 10/14 Secondment",
-    "completedCount": 11,
-    "missingCount": 2,
+    "completedCount": 13,
+    "missingCount": 0,
     "totalMandatory": 12,
-    "complianceRate": 83,
+    "complianceRate": 100,
     "courses": [
       {
         "sn": 1,
         "title": "Basic Principles of Security",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Dec 28, 2026",
         "isMandatory": true
       },
       {
@@ -97022,8 +97022,8 @@
       {
         "sn": 7,
         "title": "Alarm Systems",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Dec 28, 2026",
         "isMandatory": true
       },
       {
@@ -97344,16 +97344,16 @@
     "name": "TAIL ABDULLATIF ABDULLAH ALYAMANI",
     "position": "SECURITY GUARD",
     "project": "MGS3 Package 10/14 Secondment",
-    "completedCount": 12,
-    "missingCount": 2,
+    "completedCount": 13,
+    "missingCount": 1,
     "totalMandatory": 12,
-    "complianceRate": 83,
+    "complianceRate": 92,
     "courses": [
       {
         "sn": 1,
         "title": "Basic Principles of Security",
         "status": "Completed",
-        "date": "Nov 29, 2026",
+        "date": "Dec 28, 2026",
         "isMandatory": true
       },
       {
@@ -97394,8 +97394,8 @@
       {
         "sn": 7,
         "title": "Alarm Systems",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Dec 28, 2026",
         "isMandatory": true
       },
       {
@@ -100320,16 +100320,16 @@
     "name": "MOHAMMED ALI MOHAMMED ALAMRI",
     "position": "SITE SECURITY SUPERVISOR",
     "project": "MGS3 Package 10/14 Secondment",
-    "completedCount": 8,
-    "missingCount": 8,
+    "completedCount": 9,
+    "missingCount": 7,
     "totalMandatory": 16,
-    "complianceRate": 50,
+    "complianceRate": 56,
     "courses": [
       {
         "sn": 1,
         "title": "Basic Principles of Security",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Dec 28, 2026",
         "isMandatory": true
       },
       {
@@ -100371,7 +100371,7 @@
         "sn": 7,
         "title": "Alarm Systems",
         "status": "Completed",
-        "date": "Dec 22, 2026",
+        "date": "Dec 28, 2026",
         "isMandatory": true
       },
       {
@@ -100568,16 +100568,16 @@
     "name": "ABDULMAJEED BAKHEET SAFEER ALTHIYABI",
     "position": "SECURITY GUARD",
     "project": "MGS3 Package 10/14 Secondment",
-    "completedCount": 7,
-    "missingCount": 5,
+    "completedCount": 9,
+    "missingCount": 3,
     "totalMandatory": 12,
-    "complianceRate": 58,
+    "complianceRate": 75,
     "courses": [
       {
         "sn": 1,
         "title": "Basic Principles of Security",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Dec 28, 2026",
         "isMandatory": true
       },
       {
@@ -100618,8 +100618,8 @@
       {
         "sn": 7,
         "title": "Alarm Systems",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Dec 28, 2026",
         "isMandatory": true
       },
       {
@@ -100816,16 +100816,16 @@
     "name": "OTHMAN SAER DEFALLAH ALZAEDI",
     "position": "SECURITY GUARD",
     "project": "MGS3 Package 10/14 Secondment",
-    "completedCount": 0,
-    "missingCount": 12,
+    "completedCount": 4,
+    "missingCount": 8,
     "totalMandatory": 12,
-    "complianceRate": 0,
+    "complianceRate": 33,
     "courses": [
       {
         "sn": 1,
         "title": "Basic Principles of Security",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Dec 28, 2026",
         "isMandatory": true
       },
       {
@@ -100866,8 +100866,8 @@
       {
         "sn": 7,
         "title": "Alarm Systems",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Dec 28, 2026",
         "isMandatory": true
       },
       {
@@ -100887,8 +100887,8 @@
       {
         "sn": 10,
         "title": "Writing Reports",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Dec 27, 2026",
         "isMandatory": true
       },
       {
@@ -100915,8 +100915,8 @@
       {
         "sn": 14,
         "title": "Protecting a Crime Scene",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Dec 27, 2026",
         "isMandatory": true
       },
       {
