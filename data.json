@@ -624,7 +624,7 @@
     "name": "MUNERAH AJAB ALNAIMI",
     "position": "SR. SECURITY COORDINATOR",
     "project": "Plant, Machinery & Vehicles",
-    "completedCount": 3,
+    "completedCount": 5,
     "missingCount": 0,
     "totalMandatory": 0,
     "complianceRate": 0,
@@ -674,8 +674,8 @@
       {
         "sn": 7,
         "title": "Alarm Systems",
-        "status": "Optional / N/A",
-        "date": "-",
+        "status": "Completed (Optional)",
+        "date": "Dec 28, 2026",
         "isMandatory": false
       },
       {
@@ -695,8 +695,8 @@
       {
         "sn": 10,
         "title": "Writing Reports",
-        "status": "Optional / N/A",
-        "date": "-",
+        "status": "Completed (Optional)",
+        "date": "Dec 27, 2026",
         "isMandatory": false
       },
       {
@@ -9428,10 +9428,10 @@
     "name": "HASSAN ABDULLMAJEED AHMED ALSAMAIL",
     "position": "SECURITY MANAGER",
     "project": "Security",
-    "completedCount": 4,
-    "missingCount": 8,
+    "completedCount": 6,
+    "missingCount": 6,
     "totalMandatory": 10,
-    "complianceRate": 20,
+    "complianceRate": 40,
     "courses": [
       {
         "sn": 1,
@@ -9450,8 +9450,8 @@
       {
         "sn": 3,
         "title": "Customer Services",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Dec 29, 2026",
         "isMandatory": true
       },
       {
@@ -9478,8 +9478,8 @@
       {
         "sn": 7,
         "title": "Alarm Systems",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Dec 28, 2026",
         "isMandatory": true
       },
       {
@@ -45884,10 +45884,10 @@
     "name": "MOHAMMED KHALIL IBRAHIM ALAWWAS",
     "position": "SECURITY GUARD",
     "project": "OMPP2- SA2",
-    "completedCount": 12,
-    "missingCount": 2,
+    "completedCount": 13,
+    "missingCount": 1,
     "totalMandatory": 12,
-    "complianceRate": 83,
+    "complianceRate": 92,
     "courses": [
       {
         "sn": 1,
@@ -45955,8 +45955,8 @@
       {
         "sn": 10,
         "title": "Writing Reports",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Dec 27, 2026",
         "isMandatory": true
       },
       {
@@ -64856,10 +64856,10 @@
     "name": "Norah almarri",
     "position": "SECURITY COORDINATOR",
     "project": "Security",
-    "completedCount": 2,
-    "missingCount": 6,
+    "completedCount": 3,
+    "missingCount": 5,
     "totalMandatory": 8,
-    "complianceRate": 25,
+    "complianceRate": 38,
     "courses": [
       {
         "sn": 1,
@@ -64906,8 +64906,8 @@
       {
         "sn": 7,
         "title": "Alarm Systems",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Dec 28, 2026",
         "isMandatory": true
       },
       {
@@ -64980,7 +64980,7 @@
     "name": "Fatimah Alsubaiti",
     "position": "SR. SECURITY COORDINATOR",
     "project": "Security",
-    "completedCount": 1,
+    "completedCount": 2,
     "missingCount": 0,
     "totalMandatory": 0,
     "complianceRate": 0,
@@ -65030,8 +65030,8 @@
       {
         "sn": 7,
         "title": "Alarm Systems",
-        "status": "Optional / N/A",
-        "date": "-",
+        "status": "Completed (Optional)",
+        "date": "Dec 28, 2026",
         "isMandatory": false
       },
       {
@@ -101436,10 +101436,10 @@
     "name": "KHALIFAH ALKHALIFAH",
     "position": "SECURITY GUARD",
     "project": "OMPP2- SA2",
-    "completedCount": 3,
-    "missingCount": 9,
+    "completedCount": 4,
+    "missingCount": 8,
     "totalMandatory": 12,
-    "complianceRate": 25,
+    "complianceRate": 33,
     "courses": [
       {
         "sn": 1,
@@ -101507,8 +101507,8 @@
       {
         "sn": 10,
         "title": "Writing Reports",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Dec 27, 2026",
         "isMandatory": true
       },
       {
