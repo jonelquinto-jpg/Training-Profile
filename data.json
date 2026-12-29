@@ -62872,16 +62872,16 @@
     "name": "SULTAN AHMED HAMED ALAMRANI",
     "position": "SECURITY GUARD",
     "project": "KAEC IV Phase 2.2 & 2.3 Infras",
-    "completedCount": 10,
-    "missingCount": 4,
+    "completedCount": 11,
+    "missingCount": 3,
     "totalMandatory": 12,
-    "complianceRate": 67,
+    "complianceRate": 75,
     "courses": [
       {
         "sn": 1,
         "title": "Basic Principles of Security",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Dec 28, 2026",
         "isMandatory": true
       },
       {
@@ -62923,7 +62923,7 @@
         "sn": 7,
         "title": "Alarm Systems",
         "status": "Completed",
-        "date": "Jan 07, 2026",
+        "date": "Dec 28, 2026",
         "isMandatory": true
       },
       {
@@ -63253,7 +63253,7 @@
         "sn": 1,
         "title": "Basic Principles of Security",
         "status": "Completed",
-        "date": "Aug 23, 2026",
+        "date": "Dec 28, 2026",
         "isMandatory": true
       },
       {
@@ -63295,7 +63295,7 @@
         "sn": 7,
         "title": "Alarm Systems",
         "status": "Completed",
-        "date": "Sep 06, 2026",
+        "date": "Dec 28, 2026",
         "isMandatory": true
       },
       {
