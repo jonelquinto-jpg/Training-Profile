@@ -58160,10 +58160,10 @@
     "name": "MOHAMMED THAAR ALADBAS ALANAZI",
     "position": "SHIFT SECURITY SUPERVISOR",
     "project": "Qurain Culture Dist-Secondment",
-    "completedCount": 7,
-    "missingCount": 8,
+    "completedCount": 8,
+    "missingCount": 7,
     "totalMandatory": 15,
-    "complianceRate": 47,
+    "complianceRate": 53,
     "courses": [
       {
         "sn": 1,
@@ -58182,8 +58182,8 @@
       {
         "sn": 3,
         "title": "Customer Services",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Dec 29, 2026",
         "isMandatory": true
       },
       {
@@ -58274,7 +58274,7 @@
         "sn": 16,
         "title": "Security Sense & Body Language",
         "status": "Completed",
-        "date": "Jul 21, 2026",
+        "date": "Dec 29, 2026",
         "isMandatory": true
       }
     ]
@@ -99452,10 +99452,10 @@
     "name": "ABDULKAREEM IBRAHIM ABDULMOHSEN ALHAMED",
     "position": "SECURITY TEAM LEADER",
     "project": "Qurain Culture Dist-Secondment",
-    "completedCount": 7,
-    "missingCount": 8,
+    "completedCount": 8,
+    "missingCount": 7,
     "totalMandatory": 14,
-    "complianceRate": 43,
+    "complianceRate": 50,
     "courses": [
       {
         "sn": 1,
@@ -99474,8 +99474,8 @@
       {
         "sn": 3,
         "title": "Customer Services",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Dec 29, 2026",
         "isMandatory": true
       },
       {
@@ -99566,7 +99566,7 @@
         "sn": 16,
         "title": "Security Sense & Body Language",
         "status": "Completed",
-        "date": "Nov 10, 2026",
+        "date": "Dec 29, 2026",
         "isMandatory": true
       }
     ]
