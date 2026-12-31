@@ -39312,10 +39312,10 @@
     "name": "ABDULLAH EID SHAHIBAN ALRASHDI",
     "position": "SECURITY GUARD",
     "project": "KAPSARC School of PublicPolicy",
-    "completedCount": 11,
-    "missingCount": 3,
+    "completedCount": 12,
+    "missingCount": 2,
     "totalMandatory": 12,
-    "complianceRate": 75,
+    "complianceRate": 83,
     "courses": [
       {
         "sn": 1,
@@ -39384,7 +39384,7 @@
         "sn": 10,
         "title": "Writing Reports",
         "status": "Completed",
-        "date": "Aug 30, 2026",
+        "date": "Dec 27, 2026",
         "isMandatory": true
       },
       {
@@ -39411,8 +39411,8 @@
       {
         "sn": 14,
         "title": "Protecting a Crime Scene",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Dec 27, 2026",
         "isMandatory": true
       },
       {
@@ -51712,10 +51712,10 @@
     "name": "MUTLAQ SAUD MUTLAQ ALHARBI",
     "position": "SECURITY GUARD",
     "project": "KAPSARC School of PublicPolicy",
-    "completedCount": 10,
-    "missingCount": 4,
+    "completedCount": 11,
+    "missingCount": 3,
     "totalMandatory": 12,
-    "complianceRate": 67,
+    "complianceRate": 75,
     "courses": [
       {
         "sn": 1,
@@ -51784,7 +51784,7 @@
         "sn": 10,
         "title": "Writing Reports",
         "status": "Completed",
-        "date": "Aug 30, 2026",
+        "date": "Dec 27, 2026",
         "isMandatory": true
       },
       {
@@ -51811,8 +51811,8 @@
       {
         "sn": 14,
         "title": "Protecting a Crime Scene",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Dec 27, 2026",
         "isMandatory": true
       },
       {
@@ -54936,10 +54936,10 @@
     "name": "AMMAR HASSAN GHULAM ABDULLAH",
     "position": "SECURITY GUARD",
     "project": "KAPSARC School of PublicPolicy",
-    "completedCount": 13,
-    "missingCount": 1,
+    "completedCount": 14,
+    "missingCount": 0,
     "totalMandatory": 12,
-    "complianceRate": 92,
+    "complianceRate": 100,
     "courses": [
       {
         "sn": 1,
@@ -55008,7 +55008,7 @@
         "sn": 10,
         "title": "Writing Reports",
         "status": "Completed",
-        "date": "Aug 30, 2026",
+        "date": "Dec 27, 2026",
         "isMandatory": true
       },
       {
@@ -55035,8 +55035,8 @@
       {
         "sn": 14,
         "title": "Protecting a Crime Scene",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Dec 27, 2026",
         "isMandatory": true
       },
       {
@@ -57292,10 +57292,10 @@
     "name": "MESHAL KHALID JEERI ALNEFAIE",
     "position": "SECURITY GUARD",
     "project": "KAPSARC School of PublicPolicy",
-    "completedCount": 8,
-    "missingCount": 5,
+    "completedCount": 9,
+    "missingCount": 4,
     "totalMandatory": 12,
-    "complianceRate": 58,
+    "complianceRate": 67,
     "courses": [
       {
         "sn": 1,
@@ -57364,7 +57364,7 @@
         "sn": 10,
         "title": "Writing Reports",
         "status": "Completed",
-        "date": "Aug 30, 2026",
+        "date": "Dec 27, 2026",
         "isMandatory": true
       },
       {
@@ -57391,8 +57391,8 @@
       {
         "sn": 14,
         "title": "Protecting a Crime Scene",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Dec 27, 2026",
         "isMandatory": true
       },
       {
@@ -58656,10 +58656,10 @@
     "name": "ABDULMAJEED GHAZI ZAMAA ALOTAIBI",
     "position": "SECURITY GUARD",
     "project": "KAPSARC School of PublicPolicy",
-    "completedCount": 8,
-    "missingCount": 6,
+    "completedCount": 9,
+    "missingCount": 5,
     "totalMandatory": 12,
-    "complianceRate": 50,
+    "complianceRate": 58,
     "courses": [
       {
         "sn": 1,
@@ -58728,7 +58728,7 @@
         "sn": 10,
         "title": "Writing Reports",
         "status": "Completed",
-        "date": "Aug 30, 2026",
+        "date": "Dec 27, 2026",
         "isMandatory": true
       },
       {
@@ -58755,8 +58755,8 @@
       {
         "sn": 14,
         "title": "Protecting a Crime Scene",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Dec 27, 2026",
         "isMandatory": true
       },
       {
@@ -78072,7 +78072,7 @@
         "sn": 10,
         "title": "Writing Reports",
         "status": "Completed",
-        "date": "Aug 30, 2026",
+        "date": "Dec 27, 2026",
         "isMandatory": true
       },
       {
@@ -78100,7 +78100,7 @@
         "sn": 14,
         "title": "Protecting a Crime Scene",
         "status": "Completed",
-        "date": "Dec 20, 2026",
+        "date": "Dec 27, 2026",
         "isMandatory": true
       },
       {
