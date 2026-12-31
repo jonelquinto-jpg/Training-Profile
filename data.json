@@ -2732,10 +2732,10 @@
     "name": "NAIF MAHDI ALBOQAMI",
     "position": "SECURITY GUARD",
     "project": "MGS3 Package 10/14 Secondment",
-    "completedCount": 11,
-    "missingCount": 3,
+    "completedCount": 12,
+    "missingCount": 2,
     "totalMandatory": 12,
-    "complianceRate": 75,
+    "complianceRate": 83,
     "courses": [
       {
         "sn": 1,
@@ -2754,8 +2754,8 @@
       {
         "sn": 3,
         "title": "Customer Services",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Dec 29, 2026",
         "isMandatory": true
       },
       {
@@ -2846,7 +2846,7 @@
         "sn": 16,
         "title": "Security Sense & Body Language",
         "status": "Completed",
-        "date": "Dec 16, 2026",
+        "date": "Dec 29, 2026",
         "isMandatory": true
       }
     ]
@@ -5336,10 +5336,10 @@
     "name": "MOATAZ NABIL FARAHAT",
     "position": "SECURITY GUARD",
     "project": "MGS3 Package 10/14 Secondment",
-    "completedCount": 11,
-    "missingCount": 3,
+    "completedCount": 12,
+    "missingCount": 2,
     "totalMandatory": 12,
-    "complianceRate": 75,
+    "complianceRate": 83,
     "courses": [
       {
         "sn": 1,
@@ -5359,7 +5359,7 @@
         "sn": 3,
         "title": "Customer Services",
         "status": "Completed",
-        "date": "Jun 11, 2026",
+        "date": "Dec 29, 2026",
         "isMandatory": true
       },
       {
@@ -5449,8 +5449,8 @@
       {
         "sn": 16,
         "title": "Security Sense & Body Language",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Dec 29, 2026",
         "isMandatory": true
       }
     ]
@@ -5584,10 +5584,10 @@
     "name": "SALEH MOHAMMED ALZAHRANI",
     "position": "SHIFT SECURITY SUPERVISOR",
     "project": "MGS3 Package 10/14 Secondment",
-    "completedCount": 13,
-    "missingCount": 3,
+    "completedCount": 14,
+    "missingCount": 2,
     "totalMandatory": 15,
-    "complianceRate": 80,
+    "complianceRate": 87,
     "courses": [
       {
         "sn": 1,
@@ -5606,8 +5606,8 @@
       {
         "sn": 3,
         "title": "Customer Services",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Dec 29, 2026",
         "isMandatory": true
       },
       {
@@ -5698,7 +5698,7 @@
         "sn": 16,
         "title": "Security Sense & Body Language",
         "status": "Completed",
-        "date": "Aug 31, 2026",
+        "date": "Dec 29, 2026",
         "isMandatory": true
       }
     ]
@@ -7343,7 +7343,7 @@
         "sn": 3,
         "title": "Customer Services",
         "status": "Completed",
-        "date": "Oct 05, 2026",
+        "date": "Dec 29, 2026",
         "isMandatory": true
       },
       {
@@ -7434,7 +7434,7 @@
         "sn": 16,
         "title": "Security Sense & Body Language",
         "status": "Completed",
-        "date": "Dec 16, 2026",
+        "date": "Dec 29, 2026",
         "isMandatory": true
       }
     ]
@@ -10544,10 +10544,10 @@
     "name": "BASSAM MAJED RASHAD SHALDOOM",
     "position": "SECURITY GUARD",
     "project": "MGS3 Package 10/14 Secondment",
-    "completedCount": 11,
-    "missingCount": 3,
+    "completedCount": 12,
+    "missingCount": 2,
     "totalMandatory": 12,
-    "complianceRate": 75,
+    "complianceRate": 83,
     "courses": [
       {
         "sn": 1,
@@ -10567,7 +10567,7 @@
         "sn": 3,
         "title": "Customer Services",
         "status": "Completed",
-        "date": "Jun 10, 2026",
+        "date": "Dec 29, 2026",
         "isMandatory": true
       },
       {
@@ -10657,8 +10657,8 @@
       {
         "sn": 16,
         "title": "Security Sense & Body Language",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Dec 29, 2026",
         "isMandatory": true
       }
     ]
@@ -13272,10 +13272,10 @@
     "name": "AHMED SAEED AHMED ALSHEHRI",
     "position": "SECURITY GUARD",
     "project": "MGS3 Package 10/14 Secondment",
-    "completedCount": 9,
-    "missingCount": 4,
+    "completedCount": 10,
+    "missingCount": 3,
     "totalMandatory": 12,
-    "complianceRate": 67,
+    "complianceRate": 75,
     "courses": [
       {
         "sn": 1,
@@ -13295,7 +13295,7 @@
         "sn": 3,
         "title": "Customer Services",
         "status": "Completed",
-        "date": "Jun 10, 2026",
+        "date": "Dec 29, 2026",
         "isMandatory": true
       },
       {
@@ -13385,8 +13385,8 @@
       {
         "sn": 16,
         "title": "Security Sense & Body Language",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Dec 29, 2026",
         "isMandatory": true
       }
     ]
@@ -14264,10 +14264,10 @@
     "name": "RIZK MURAYZEY HAMED ALSUBHI",
     "position": "SECURITY GUARD",
     "project": "MGS3 Package 10/14 Secondment",
-    "completedCount": 11,
-    "missingCount": 2,
+    "completedCount": 13,
+    "missingCount": 0,
     "totalMandatory": 12,
-    "complianceRate": 83,
+    "complianceRate": 100,
     "courses": [
       {
         "sn": 1,
@@ -14286,8 +14286,8 @@
       {
         "sn": 3,
         "title": "Customer Services",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Dec 29, 2026",
         "isMandatory": true
       },
       {
@@ -14377,8 +14377,8 @@
       {
         "sn": 16,
         "title": "Security Sense & Body Language",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Dec 29, 2026",
         "isMandatory": true
       }
     ]
@@ -14636,10 +14636,10 @@
     "name": "SAAD MAHMOUD MOHAMMED FALLATAH",
     "position": "SITE SECURITY SUPERVISOR",
     "project": "MGS3 Package 10/14 Secondment",
-    "completedCount": 12,
-    "missingCount": 4,
+    "completedCount": 13,
+    "missingCount": 3,
     "totalMandatory": 16,
-    "complianceRate": 75,
+    "complianceRate": 81,
     "courses": [
       {
         "sn": 1,
@@ -14658,8 +14658,8 @@
       {
         "sn": 3,
         "title": "Customer Services",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Dec 29, 2026",
         "isMandatory": true
       },
       {
@@ -14750,7 +14750,7 @@
         "sn": 16,
         "title": "Security Sense & Body Language",
         "status": "Completed",
-        "date": "Dec 16, 2026",
+        "date": "Dec 29, 2026",
         "isMandatory": true
       }
     ]
@@ -20216,10 +20216,10 @@
     "name": "NABIL MOHAMMED MAOSA HAZAZI",
     "position": "SECURITY GUARD",
     "project": "MGS3 Package 10/14 Secondment",
-    "completedCount": 11,
-    "missingCount": 3,
+    "completedCount": 13,
+    "missingCount": 1,
     "totalMandatory": 12,
-    "complianceRate": 75,
+    "complianceRate": 92,
     "courses": [
       {
         "sn": 1,
@@ -20238,8 +20238,8 @@
       {
         "sn": 3,
         "title": "Customer Services",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Dec 29, 2026",
         "isMandatory": true
       },
       {
@@ -20329,8 +20329,8 @@
       {
         "sn": 16,
         "title": "Security Sense & Body Language",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Dec 29, 2026",
         "isMandatory": true
       }
     ]
@@ -22347,7 +22347,7 @@
         "sn": 3,
         "title": "Customer Services",
         "status": "Completed",
-        "date": "Dec 01, 2026",
+        "date": "Dec 29, 2026",
         "isMandatory": true
       },
       {
@@ -22438,7 +22438,7 @@
         "sn": 16,
         "title": "Security Sense & Body Language",
         "status": "Completed",
-        "date": "Dec 16, 2026",
+        "date": "Dec 29, 2026",
         "isMandatory": true
       }
     ]
@@ -25548,10 +25548,10 @@
     "name": "MANSOUR SUWAYLIM ALHEWAITY",
     "position": "SECURITY GUARD",
     "project": "MGS3 Package 10/14 Secondment",
-    "completedCount": 10,
-    "missingCount": 3,
+    "completedCount": 12,
+    "missingCount": 1,
     "totalMandatory": 12,
-    "complianceRate": 75,
+    "complianceRate": 92,
     "courses": [
       {
         "sn": 1,
@@ -25570,8 +25570,8 @@
       {
         "sn": 3,
         "title": "Customer Services",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Dec 29, 2026",
         "isMandatory": true
       },
       {
@@ -25661,8 +25661,8 @@
       {
         "sn": 16,
         "title": "Security Sense & Body Language",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Dec 29, 2026",
         "isMandatory": true
       }
     ]
@@ -31151,7 +31151,7 @@
         "sn": 3,
         "title": "Customer Services",
         "status": "Completed",
-        "date": "Dec 01, 2026",
+        "date": "Dec 29, 2026",
         "isMandatory": true
       },
       {
@@ -31242,7 +31242,7 @@
         "sn": 16,
         "title": "Security Sense & Body Language",
         "status": "Completed",
-        "date": "Dec 16, 2026",
+        "date": "Dec 29, 2026",
         "isMandatory": true
       }
     ]
@@ -42063,7 +42063,7 @@
         "sn": 3,
         "title": "Customer Services",
         "status": "Completed",
-        "date": "Dec 01, 2026",
+        "date": "Dec 29, 2026",
         "isMandatory": true
       },
       {
@@ -42154,7 +42154,7 @@
         "sn": 16,
         "title": "Security Sense & Body Language",
         "status": "Completed",
-        "date": "Nov 30, 2026",
+        "date": "Dec 29, 2026",
         "isMandatory": true
       }
     ]
@@ -43427,7 +43427,7 @@
         "sn": 3,
         "title": "Customer Services",
         "status": "Completed",
-        "date": "Oct 05, 2026",
+        "date": "Dec 29, 2026",
         "isMandatory": true
       },
       {
@@ -43518,7 +43518,7 @@
         "sn": 16,
         "title": "Security Sense & Body Language",
         "status": "Completed",
-        "date": "Dec 16, 2026",
+        "date": "Dec 29, 2026",
         "isMandatory": true
       }
     ]
@@ -43528,10 +43528,10 @@
     "name": "ABDULRAHMAN HILAL ASEFF ALOTAIBI",
     "position": "SECURITY GUARD",
     "project": "MGS3 Package 10/14 Secondment",
-    "completedCount": 12,
-    "missingCount": 2,
+    "completedCount": 13,
+    "missingCount": 1,
     "totalMandatory": 12,
-    "complianceRate": 83,
+    "complianceRate": 92,
     "courses": [
       {
         "sn": 1,
@@ -43551,7 +43551,7 @@
         "sn": 3,
         "title": "Customer Services",
         "status": "Completed",
-        "date": "Dec 01, 2026",
+        "date": "Dec 29, 2026",
         "isMandatory": true
       },
       {
@@ -43641,8 +43641,8 @@
       {
         "sn": 16,
         "title": "Security Sense & Body Language",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Dec 29, 2026",
         "isMandatory": true
       }
     ]
@@ -57416,10 +57416,10 @@
     "name": "HASSAN MOHAMMED ASOAN ALAMMARI",
     "position": "SECURITY GUARD",
     "project": "KAEC IV Phase 2.2 & 2.3 Infras",
-    "completedCount": 8,
-    "missingCount": 4,
+    "completedCount": 9,
+    "missingCount": 3,
     "totalMandatory": 12,
-    "complianceRate": 67,
+    "complianceRate": 75,
     "courses": [
       {
         "sn": 1,
@@ -57438,8 +57438,8 @@
       {
         "sn": 3,
         "title": "Customer Services",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Dec 29, 2026",
         "isMandatory": true
       },
       {
@@ -57530,7 +57530,7 @@
         "sn": 16,
         "title": "Security Sense & Body Language",
         "status": "Completed",
-        "date": "Jul 15, 2026",
+        "date": "Dec 29, 2026",
         "isMandatory": true
       }
     ]
@@ -74179,7 +74179,7 @@
         "sn": 3,
         "title": "Customer Services",
         "status": "Completed",
-        "date": "Oct 05, 2026",
+        "date": "Dec 29, 2026",
         "isMandatory": true
       },
       {
@@ -74270,7 +74270,7 @@
         "sn": 16,
         "title": "Security Sense & Body Language",
         "status": "Completed",
-        "date": "Dec 16, 2026",
+        "date": "Dec 29, 2026",
         "isMandatory": true
       }
     ]
@@ -74900,10 +74900,10 @@
     "name": "WALEED OUDAH SALIM ALHAWITI",
     "position": "SECURITY GUARD",
     "project": "MGS3 Package 10/14 Secondment",
-    "completedCount": 9,
-    "missingCount": 5,
+    "completedCount": 11,
+    "missingCount": 3,
     "totalMandatory": 12,
-    "complianceRate": 58,
+    "complianceRate": 75,
     "courses": [
       {
         "sn": 1,
@@ -74922,8 +74922,8 @@
       {
         "sn": 3,
         "title": "Customer Services",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Dec 29, 2026",
         "isMandatory": true
       },
       {
@@ -75013,8 +75013,8 @@
       {
         "sn": 16,
         "title": "Security Sense & Body Language",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Dec 29, 2026",
         "isMandatory": true
       }
     ]
@@ -77031,7 +77031,7 @@
         "sn": 3,
         "title": "Customer Services",
         "status": "Completed",
-        "date": "Oct 05, 2026",
+        "date": "Dec 29, 2026",
         "isMandatory": true
       },
       {
@@ -77122,7 +77122,7 @@
         "sn": 16,
         "title": "Security Sense & Body Language",
         "status": "Completed",
-        "date": "Oct 05, 2026",
+        "date": "Dec 29, 2026",
         "isMandatory": true
       }
     ]
@@ -78248,10 +78248,10 @@
     "name": "MALAK SULAIMAN SWELEEM ALSHARARI",
     "position": "SECURITY GUARD",
     "project": "MGS3 Package 10/14 Secondment",
-    "completedCount": 8,
-    "missingCount": 5,
+    "completedCount": 9,
+    "missingCount": 4,
     "totalMandatory": 12,
-    "complianceRate": 58,
+    "complianceRate": 67,
     "courses": [
       {
         "sn": 1,
@@ -78271,7 +78271,7 @@
         "sn": 3,
         "title": "Customer Services",
         "status": "Completed",
-        "date": "Jun 13, 2026",
+        "date": "Dec 29, 2026",
         "isMandatory": true
       },
       {
@@ -78361,8 +78361,8 @@
       {
         "sn": 16,
         "title": "Security Sense & Body Language",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Dec 29, 2026",
         "isMandatory": true
       }
     ]
@@ -78744,10 +78744,10 @@
     "name": "SAAED SAAD MASFER ALGHAMDI",
     "position": "SECURITY GUARD",
     "project": "MGS3 Package 10/14 Secondment",
-    "completedCount": 5,
-    "missingCount": 8,
+    "completedCount": 7,
+    "missingCount": 6,
     "totalMandatory": 12,
-    "complianceRate": 33,
+    "complianceRate": 50,
     "courses": [
       {
         "sn": 1,
@@ -78766,8 +78766,8 @@
       {
         "sn": 3,
         "title": "Customer Services",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Dec 29, 2026",
         "isMandatory": true
       },
       {
@@ -78857,8 +78857,8 @@
       {
         "sn": 16,
         "title": "Security Sense & Body Language",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Dec 29, 2026",
         "isMandatory": true
       }
     ]
@@ -79240,10 +79240,10 @@
     "name": "MOHAMMAD ALI AWAAD SHAWEESH",
     "position": "SECURITY GUARD",
     "project": "MGS3 Package 10/14 Secondment",
-    "completedCount": 9,
-    "missingCount": 4,
+    "completedCount": 10,
+    "missingCount": 3,
     "totalMandatory": 12,
-    "complianceRate": 67,
+    "complianceRate": 75,
     "courses": [
       {
         "sn": 1,
@@ -79263,7 +79263,7 @@
         "sn": 3,
         "title": "Customer Services",
         "status": "Completed",
-        "date": "Jun 10, 2026",
+        "date": "Dec 29, 2026",
         "isMandatory": true
       },
       {
@@ -79353,8 +79353,8 @@
       {
         "sn": 16,
         "title": "Security Sense & Body Language",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Dec 29, 2026",
         "isMandatory": true
       }
     ]
@@ -79736,10 +79736,10 @@
     "name": "BANDAR AWAD OUDAH ALHAWITI",
     "position": "SECURITY GUARD",
     "project": "MGS3 Package 10/14 Secondment",
-    "completedCount": 11,
-    "missingCount": 2,
+    "completedCount": 12,
+    "missingCount": 1,
     "totalMandatory": 12,
-    "complianceRate": 83,
+    "complianceRate": 92,
     "courses": [
       {
         "sn": 1,
@@ -79759,7 +79759,7 @@
         "sn": 3,
         "title": "Customer Services",
         "status": "Completed",
-        "date": "Jun 13, 2026",
+        "date": "Dec 29, 2026",
         "isMandatory": true
       },
       {
@@ -79849,8 +79849,8 @@
       {
         "sn": 16,
         "title": "Security Sense & Body Language",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Dec 29, 2026",
         "isMandatory": true
       }
     ]
@@ -86331,7 +86331,7 @@
         "sn": 3,
         "title": "Customer Services",
         "status": "Completed",
-        "date": "Dec 01, 2026",
+        "date": "Dec 29, 2026",
         "isMandatory": true
       },
       {
@@ -86422,7 +86422,7 @@
         "sn": 16,
         "title": "Security Sense & Body Language",
         "status": "Completed",
-        "date": "Dec 16, 2026",
+        "date": "Dec 29, 2026",
         "isMandatory": true
       }
     ]
@@ -87199,7 +87199,7 @@
         "sn": 3,
         "title": "Customer Services",
         "status": "Completed",
-        "date": "Dec 01, 2026",
+        "date": "Dec 29, 2026",
         "isMandatory": true
       },
       {
@@ -87290,7 +87290,7 @@
         "sn": 16,
         "title": "Security Sense & Body Language",
         "status": "Completed",
-        "date": "Nov 30, 2026",
+        "date": "Dec 29, 2026",
         "isMandatory": true
       }
     ]
@@ -97344,10 +97344,10 @@
     "name": "TAIL ABDULLATIF ABDULLAH ALYAMANI",
     "position": "SECURITY GUARD",
     "project": "MGS3 Package 10/14 Secondment",
-    "completedCount": 13,
-    "missingCount": 1,
+    "completedCount": 14,
+    "missingCount": 0,
     "totalMandatory": 12,
-    "complianceRate": 92,
+    "complianceRate": 100,
     "courses": [
       {
         "sn": 1,
@@ -97367,7 +97367,7 @@
         "sn": 3,
         "title": "Customer Services",
         "status": "Completed",
-        "date": "Jun 10, 2026",
+        "date": "Dec 29, 2026",
         "isMandatory": true
       },
       {
@@ -97457,8 +97457,8 @@
       {
         "sn": 16,
         "title": "Security Sense & Body Language",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Dec 29, 2026",
         "isMandatory": true
       }
     ]
@@ -100320,10 +100320,10 @@
     "name": "MOHAMMED ALI MOHAMMED ALAMRI",
     "position": "SITE SECURITY SUPERVISOR",
     "project": "MGS3 Package 10/14 Secondment",
-    "completedCount": 9,
-    "missingCount": 7,
+    "completedCount": 10,
+    "missingCount": 6,
     "totalMandatory": 16,
-    "complianceRate": 56,
+    "complianceRate": 63,
     "courses": [
       {
         "sn": 1,
@@ -100342,8 +100342,8 @@
       {
         "sn": 3,
         "title": "Customer Services",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Dec 29, 2026",
         "isMandatory": true
       },
       {
@@ -100434,7 +100434,7 @@
         "sn": 16,
         "title": "Security Sense & Body Language",
         "status": "Completed",
-        "date": "Dec 16, 2026",
+        "date": "Dec 29, 2026",
         "isMandatory": true
       }
     ]
@@ -100568,10 +100568,10 @@
     "name": "ABDULMAJEED BAKHEET SAFEER ALTHIYABI",
     "position": "SECURITY GUARD",
     "project": "MGS3 Package 10/14 Secondment",
-    "completedCount": 9,
-    "missingCount": 3,
+    "completedCount": 10,
+    "missingCount": 2,
     "totalMandatory": 12,
-    "complianceRate": 75,
+    "complianceRate": 83,
     "courses": [
       {
         "sn": 1,
@@ -100590,8 +100590,8 @@
       {
         "sn": 3,
         "title": "Customer Services",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Dec 29, 2026",
         "isMandatory": true
       },
       {
@@ -100682,7 +100682,7 @@
         "sn": 16,
         "title": "Security Sense & Body Language",
         "status": "Completed",
-        "date": "Dec 16, 2026",
+        "date": "Dec 29, 2026",
         "isMandatory": true
       }
     ]
@@ -100816,10 +100816,10 @@
     "name": "OTHMAN SAER DEFALLAH ALZAEDI",
     "position": "SECURITY GUARD",
     "project": "MGS3 Package 10/14 Secondment",
-    "completedCount": 4,
-    "missingCount": 8,
+    "completedCount": 6,
+    "missingCount": 6,
     "totalMandatory": 12,
-    "complianceRate": 33,
+    "complianceRate": 50,
     "courses": [
       {
         "sn": 1,
@@ -100838,8 +100838,8 @@
       {
         "sn": 3,
         "title": "Customer Services",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Dec 29, 2026",
         "isMandatory": true
       },
       {
@@ -100929,8 +100929,8 @@
       {
         "sn": 16,
         "title": "Security Sense & Body Language",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Dec 29, 2026",
         "isMandatory": true
       }
     ]
