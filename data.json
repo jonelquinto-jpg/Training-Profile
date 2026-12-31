@@ -56052,10 +56052,10 @@
     "name": "KHALID SALAH OTHMAN ALHZANY",
     "position": "SECURITY GUARD",
     "project": "THE AVENUES RIYADH PH-1 MALL",
-    "completedCount": 11,
-    "missingCount": 1,
+    "completedCount": 12,
+    "missingCount": 0,
     "totalMandatory": 12,
-    "complianceRate": 92,
+    "complianceRate": 100,
     "courses": [
       {
         "sn": 1,
@@ -56074,8 +56074,8 @@
       {
         "sn": 3,
         "title": "Customer Services",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Dec 29, 2026",
         "isMandatory": true
       },
       {
@@ -65848,10 +65848,10 @@
     "name": "MASOUD MUHAMAD FHAD ALDAWSARIU",
     "position": "SECURITY GUARD",
     "project": "DIRIYAH SUNDRY-DISWL",
-    "completedCount": 13,
-    "missingCount": 1,
+    "completedCount": 14,
+    "missingCount": 0,
     "totalMandatory": 12,
-    "complianceRate": 92,
+    "complianceRate": 100,
     "courses": [
       {
         "sn": 1,
@@ -65870,8 +65870,8 @@
       {
         "sn": 3,
         "title": "Customer Services",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Dec 29, 2026",
         "isMandatory": true
       },
       {
@@ -68948,10 +68948,10 @@
     "name": "ABDULLAH HADI HAMED ALRASHEED",
     "position": "SECURITY GUARD",
     "project": "KSP CP6-Common Indirect Costs",
-    "completedCount": 10,
-    "missingCount": 2,
+    "completedCount": 11,
+    "missingCount": 1,
     "totalMandatory": 12,
-    "complianceRate": 83,
+    "complianceRate": 92,
     "courses": [
       {
         "sn": 1,
@@ -69033,8 +69033,8 @@
       {
         "sn": 12,
         "title": "Seizure and Power of Arrest",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Dec 30, 2026",
         "isMandatory": true
       },
       {
@@ -77876,10 +77876,10 @@
     "name": "MUSALLI MESFER JABER ALYAMI",
     "position": "SECURITY GUARD",
     "project": "KSP CP6-Common Indirect Costs",
-    "completedCount": 10,
-    "missingCount": 3,
+    "completedCount": 11,
+    "missingCount": 2,
     "totalMandatory": 12,
-    "complianceRate": 75,
+    "complianceRate": 83,
     "courses": [
       {
         "sn": 1,
@@ -77898,8 +77898,8 @@
       {
         "sn": 3,
         "title": "Customer Services",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Dec 29, 2026",
         "isMandatory": true
       },
       {
@@ -77955,7 +77955,7 @@
         "sn": 11,
         "title": "Search or Inspection",
         "status": "Completed",
-        "date": "Dec 21, 2026",
+        "date": "Dec 30, 2026",
         "isMandatory": true
       },
       {
@@ -83332,10 +83332,10 @@
     "name": "THAAR MUSHARRI THAAR ALSUBAIE",
     "position": "SECURITY GUARD",
     "project": "DGII - Infrastructure Package",
-    "completedCount": 12,
-    "missingCount": 1,
+    "completedCount": 13,
+    "missingCount": 0,
     "totalMandatory": 12,
-    "complianceRate": 92,
+    "complianceRate": 100,
     "courses": [
       {
         "sn": 1,
@@ -83354,8 +83354,8 @@
       {
         "sn": 3,
         "title": "Customer Services",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Dec 29, 2026",
         "isMandatory": true
       },
       {
@@ -95732,10 +95732,10 @@
     "name": "SAEED ALI ABDULLAH ALQAHTANI",
     "position": "SECURITY GUARD",
     "project": "DGII - Infrastructure Package",
-    "completedCount": 12,
-    "missingCount": 1,
+    "completedCount": 13,
+    "missingCount": 0,
     "totalMandatory": 12,
-    "complianceRate": 92,
+    "complianceRate": 100,
     "courses": [
       {
         "sn": 1,
@@ -95845,8 +95845,8 @@
       {
         "sn": 16,
         "title": "Security Sense & Body Language",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Dec 29, 2026",
         "isMandatory": true
       }
     ]
@@ -95980,10 +95980,10 @@
     "name": "SAAD ALI ABDULLAH ALHARTHI",
     "position": "SECURITY GUARD",
     "project": "THE AVENUES RIYADH PH-1 MALL",
-    "completedCount": 9,
-    "missingCount": 3,
+    "completedCount": 11,
+    "missingCount": 1,
     "totalMandatory": 12,
-    "complianceRate": 75,
+    "complianceRate": 92,
     "courses": [
       {
         "sn": 1,
@@ -96065,8 +96065,8 @@
       {
         "sn": 12,
         "title": "Seizure and Power of Arrest",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Dec 30, 2026",
         "isMandatory": true
       },
       {
@@ -96093,8 +96093,8 @@
       {
         "sn": 16,
         "title": "Security Sense & Body Language",
-        "status": "MISSING",
-        "date": "-",
+        "status": "Completed",
+        "date": "Dec 29, 2026",
         "isMandatory": true
       }
     ]
